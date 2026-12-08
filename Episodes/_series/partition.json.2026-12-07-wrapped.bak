@@ -1,0 +1,341 @@
+{
+    "value":  [
+                  {
+                      "ep":  1,
+                      "title_en":  "Invasion and Flight",
+                      "title_pl":  "Inwazja i ucieczka",
+                      "folder":  "01-Invasion-and-Flight",
+                      "first_page":  "1-1",
+                      "last_page":  "2-2",
+                      "first_entry":  null,
+                      "last_entry":  null,
+                      "en_words":  2735,
+                      "pl_words":  2109
+                  },
+                  {
+                      "ep":  2,
+                      "title_en":  "Winter Quarters",
+                      "title_pl":  "Zimowe kwatery",
+                      "folder":  "02-Winter-Quarters",
+                      "first_page":  "2-3",
+                      "last_page":  "2-15",
+                      "first_entry":  [
+                                          12,
+                                          15
+                                      ],
+                      "last_entry":  [
+                                         1,
+                                         29
+                                     ],
+                      "en_words":  2666,
+                      "pl_words":  2021
+                  },
+                  {
+                      "ep":  3,
+                      "title_en":  "South to the Vaucluse",
+                      "title_pl":  "Na południe, do Vaucluse",
+                      "folder":  "03-South-to-the-Vaucluse",
+                      "first_page":  "2-15",
+                      "last_page":  "2-26",
+                      "first_entry":  [
+                                          1,
+                                          30
+                                      ],
+                      "last_entry":  [
+                                         3,
+                                         23
+                                     ],
+                      "en_words":  2556,
+                      "pl_words":  1954
+                  },
+                  {
+                      "ep":  4,
+                      "title_en":  "The Storm Breaks",
+                      "title_pl":  "Wybucha burza",
+                      "folder":  "04-The-Storm-Breaks",
+                      "first_page":  "2-26",
+                      "last_page":  "2-39",
+                      "first_entry":  [
+                                          3,
+                                          24
+                                      ],
+                      "last_entry":  [
+                                         5,
+                                         27
+                                     ],
+                      "en_words":  3052,
+                      "pl_words":  2389
+                  },
+                  {
+                      "ep":  5,
+                      "title_en":  "The Fall of France",
+                      "title_pl":  "Upadek Francji",
+                      "folder":  "05-The-Fall-of-France",
+                      "first_page":  "2-39",
+                      "last_page":  "2-49",
+                      "first_entry":  [
+                                          5,
+                                          28
+                                      ],
+                      "last_entry":  [
+                                         7,
+                                         1
+                                     ],
+                      "en_words":  2728,
+                      "pl_words":  2103
+                  },
+                  {
+                      "ep":  6,
+                      "title_en":  "Behind the Wire",
+                      "title_pl":  "Za drutami",
+                      "folder":  "06-Behind-the-Wire",
+                      "first_page":  "2-49",
+                      "last_page":  "2-60",
+                      "first_entry":  [
+                                          7,
+                                          2
+                                      ],
+                      "last_entry":  [
+                                         7,
+                                         24
+                                     ],
+                      "en_words":  2718,
+                      "pl_words":  2052
+                  },
+                  {
+                      "ep":  7,
+                      "title_en":  "Uncertain Ground",
+                      "title_pl":  "Niepewny grunt",
+                      "folder":  "07-Uncertain-Ground",
+                      "first_page":  "2-60",
+                      "last_page":  "2-73",
+                      "first_entry":  [
+                                          7,
+                                          25
+                                      ],
+                      "last_entry":  [
+                                         9,
+                                         2
+                                     ],
+                      "en_words":  2846,
+                      "pl_words":  2190
+                  },
+                  {
+                      "ep":  8,
+                      "title_en":  "September 1940 (working title)",
+                      "title_pl":  "Wrzesień 1940 (tytuł roboczy)",
+                      "folder":  "08-September-1940",
+                      "first_page":  "2-73",
+                      "last_page":  "2-84",
+                      "first_entry":  [
+                                          9,
+                                          3
+                                      ],
+                      "last_entry":  [
+                                         9,
+                                         29
+                                     ],
+                      "en_words":  2955,
+                      "pl_words":  2292
+                  },
+                  {
+                      "ep":  9,
+                      "title_en":  "Hendaye and Rumors",
+                      "title_pl":  "Hendaye i plotki",
+                      "folder":  "09-Hendaye-and-Rumors",
+                      "first_page":  "2-84",
+                      "last_page":  "2-96",
+                      "first_entry":  [
+                                          9,
+                                          30
+                                      ],
+                      "last_entry":  [
+                                         11,
+                                         11
+                                     ],
+                      "en_words":  2679,
+                      "pl_words":  2054
+                  },
+                  {
+                      "ep":  10,
+                      "title_en":  "Waiting for the Ship (working title)",
+                      "title_pl":  "Czekając na statek (tytuł roboczy)",
+                      "folder":  "10-Waiting-for-the-Ship",
+                      "first_page":  "2-96",
+                      "last_page":  "3-1",
+                      "first_entry":  [
+                                          11,
+                                          12
+                                      ],
+                      "last_entry":  [
+                                         1,
+                                         17
+                                     ],
+                      "en_words":  3050,
+                      "pl_words":  2370
+                  },
+                  {
+                      "ep":  11,
+                      "title_en":  "Passage to Africa",
+                      "title_pl":  "Przeprawa do Afryki",
+                      "folder":  "11-Passage-to-Africa",
+                      "first_page":  "3-2",
+                      "last_page":  "3-14",
+                      "first_entry":  [
+                                          1,
+                                          20
+                                      ],
+                      "last_entry":  [
+                                         3,
+                                         15
+                                     ],
+                      "en_words":  2824,
+                      "pl_words":  2215
+                  },
+                  {
+                      "ep":  12,
+                      "title_en":  "News From Home (working title)",
+                      "title_pl":  "Wieści z kraju (tytuł roboczy)",
+                      "folder":  "12-News-From-Home",
+                      "first_page":  "3-14",
+                      "last_page":  "3-26",
+                      "first_entry":  [
+                                          3,
+                                          16
+                                      ],
+                      "last_entry":  [
+                                         4,
+                                         18
+                                     ],
+                      "en_words":  2735,
+                      "pl_words":  2192
+                  },
+                  {
+                      "ep":  13,
+                      "title_en":  "May 1941 (working title)",
+                      "title_pl":  "Maj 1941 (tytuł roboczy)",
+                      "folder":  "13-May-1941",
+                      "first_page":  "3-27",
+                      "last_page":  "3-38",
+                      "first_entry":  [
+                                          4,
+                                          19
+                                      ],
+                      "last_entry":  [
+                                         5,
+                                         31
+                                     ],
+                      "en_words":  2728,
+                      "pl_words":  2158
+                  },
+                  {
+                      "ep":  14,
+                      "title_en":  "Barbarossa and Paderewski",
+                      "title_pl":  "Barbarossa i Paderewski",
+                      "folder":  "14-Barbarossa-and-Paderewski",
+                      "first_page":  "3-39",
+                      "last_page":  "3-48",
+                      "first_entry":  [
+                                          6,
+                                          1
+                                      ],
+                      "last_entry":  [
+                                         7,
+                                         3
+                                     ],
+                      "en_words":  2711,
+                      "pl_words":  2158
+                  },
+                  {
+                      "ep":  15,
+                      "title_en":  "Damascus and the Polish-Soviet Pact",
+                      "title_pl":  "Damaszek i układ polsko-sowiecki",
+                      "folder":  "15-Damascus-and-the-Polish-Soviet-Pact",
+                      "first_page":  "3-48",
+                      "last_page":  "3-60",
+                      "first_entry":  [
+                                          7,
+                                          5
+                                      ],
+                      "last_entry":  [
+                                         8,
+                                         19
+                                     ],
+                      "en_words":  2688,
+                      "pl_words":  2129
+                  },
+                  {
+                      "ep":  16,
+                      "title_en":  "Fuzeau\u0027s Departure",
+                      "title_pl":  "Odjazd Fuzeau",
+                      "folder":  "16-Fuzeaus-Departure",
+                      "first_page":  "3-62",
+                      "last_page":  "3-74",
+                      "first_entry":  [
+                                          8,
+                                          20
+                                      ],
+                      "last_entry":  [
+                                         10,
+                                         18
+                                     ],
+                      "en_words":  3013,
+                      "pl_words":  2425
+                  },
+                  {
+                      "ep":  17,
+                      "title_en":  "Arrest and the Sahara",
+                      "title_pl":  "Areszt i Sahara",
+                      "folder":  "17-Arrest-and-the-Sahara",
+                      "first_page":  "3-76",
+                      "last_page":  "3-86",
+                      "first_entry":  [
+                                          10,
+                                          19
+                                      ],
+                      "last_entry":  [
+                                         11,
+                                         24
+                                     ],
+                      "en_words":  2764,
+                      "pl_words":  2219
+                  },
+                  {
+                      "ep":  18,
+                      "title_en":  "Winter in the Desert (working title)",
+                      "title_pl":  "Zima na pustyni (tytuł roboczy)",
+                      "folder":  "18-Winter-in-the-Desert",
+                      "first_page":  "3-86",
+                      "last_page":  "3-96",
+                      "first_entry":  [
+                                          11,
+                                          25
+                                      ],
+                      "last_entry":  [
+                                         12,
+                                         22
+                                     ],
+                      "en_words":  2624,
+                      "pl_words":  2135
+                  },
+                  {
+                      "ep":  19,
+                      "title_en":  "Christmas and the Hunger Strike",
+                      "title_pl":  "Boże Narodzenie i strajk głodowy",
+                      "folder":  "19-Christmas-and-the-Hunger-Strike",
+                      "first_page":  "3-96",
+                      "last_page":  "3-108",
+                      "first_entry":  [
+                                          12,
+                                          24
+                                      ],
+                      "last_entry":  [
+                                         1,
+                                         30
+                                     ],
+                      "en_words":  2976,
+                      "pl_words":  2410
+                  }
+              ],
+    "Count":  19
+}

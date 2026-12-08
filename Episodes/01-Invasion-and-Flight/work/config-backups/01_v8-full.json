@@ -1,0 +1,616 @@
+{
+ "ep": 1,
+ "version": "v8",
+ "O": 71.12,
+ "outdir": "lab/video/ep1",
+ "opener": "lab/video/opener/opener_en_proof.mp4",
+ "opener_audio": "lab/video/opener/opener_en_proof.mp4",
+ "pages": "lab/video/ep1/pages_pl.json",
+ "notebook": "Archival-Images/nb1",
+ "zoom": {
+  "cameo": 1.4,
+  "tight": 1.9
+ },
+ "anchors": [
+  [
+   0,
+   0
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   16,
+   12
+  ],
+  [
+   22,
+   17
+  ],
+  [
+   30,
+   23
+  ],
+  [
+   32,
+   25
+  ],
+  [
+   39,
+   31
+  ],
+  [
+   43,
+   34
+  ],
+  [
+   51,
+   39
+  ],
+  [
+   64,
+   51
+  ],
+  [
+   67,
+   54
+  ],
+  [
+   77,
+   62
+  ],
+  [
+   79,
+   64
+  ],
+  [
+   83,
+   67
+  ],
+  [
+   94,
+   76
+  ],
+  [
+   105,
+   84
+  ],
+  [
+   108,
+   87
+  ],
+  [
+   122,
+   98
+  ],
+  [
+   127,
+   103
+  ],
+  [
+   134,
+   108
+  ]
+ ],
+ "pauses": [
+  {
+   "en": 31,
+   "pl": 23,
+   "len": 4.0,
+   "kind": "beat"
+  },
+  {
+   "en": 41,
+   "pl": 32,
+   "len": 4.0,
+   "kind": "beat"
+  },
+  {
+   "en": 105,
+   "pl": 84,
+   "len": 6.4,
+   "kind": "chapter",
+   "split": {
+    "en": 2.6,
+    "pl": 1.8
+   }
+  },
+  {
+   "en": 107,
+   "pl": 86,
+   "len": 6.4,
+   "kind": "chapter"
+  },
+  {
+   "en": 123,
+   "pl": 100,
+   "len": 4.0,
+   "kind": "beat"
+  }
+ ],
+ "images": {
+  "nypl": {
+   "file": "Episodes/01-Invasion-and-Flight/archival-images/nypl-58049-warsaw-bombing-graves.jpg",
+   "crop": [
+    47,
+    30,
+    470,
+    317
+   ],
+   "en": "Warsaw after the bombing, September 1939 · New York Public Library",
+   "pl": "Warszawa po bombardowaniu, wrzesień 1939 · New York Public Library",
+   "rotate": 0
+  },
+  "stuka": {
+   "file": "Archival-Images/ep01/thumbs/E1-L2__Bundesarchiv-Bild-183-1987-1210-502-Polen-Stukas.jpg",
+   "crop": null,
+   "en": "Junkers Ju 87 \"Stuka\" dive bombers, Poland 1939 · Bundesarchiv, Bild 183-1987-1210-502 (CC BY-SA 3.0 de)",
+   "pl": "Junkersy Ju 87 (Stuki), Polska 1939 · Bundesarchiv, Bild 183-1987-1210-502 (CC BY-SA 3.0 de)",
+   "rotate": 0
+  },
+  "ruins": {
+   "file": "Archival-Images/ep01/thumbs/E1-L3__A-testimony-of-senseless-Polish-destruction-German-invasion-of-Poland-1939-33633762104.jpg",
+   "crop": null,
+   "en": "Destruction in Poland, September 1939 · Wikimedia Commons",
+   "pl": "Zniszczenia w Polsce, wrzesień 1939 · Wikimedia Commons",
+   "rotate": 0
+  },
+  "ba10": {
+   "file": "Archival-Images/ep01/thumbs/E1-L4__BA-10-Lublin-1939.jpg",
+   "crop": null,
+   "en": "Soviet armoured cars in eastern Poland, September 1939 · Wikimedia Commons",
+   "pl": "Sowieckie samochody pancerne we wschodniej Polsce, wrzesień 1939 · Wikimedia Commons",
+   "rotate": 0
+  },
+  "iwm": {
+   "file": "Archival-Images/ep01/thumbs/E1-L5__The-Nazi-soviet-Invasion-of-Poland-1939-HU106377.jpg",
+   "crop": null,
+   "en": "Polish soldiers and civilians, September 1939 · Imperial War Museum HU 106377 (public domain)",
+   "pl": "Żołnierze i cywile, wrzesień 1939 · Imperial War Museum HU 106377",
+   "rotate": 0
+  },
+  "paris": {
+   "file": "Archival-Images/nb1/crops/s128_W_i1.jpg",
+   "crop": null,
+   "en": "Paris-soir, 2 September 1939 · clipping kept in the notebook",
+   "pl": "Paris-soir, 2 września 1939 · wycinek z zeszytu",
+   "rotate": -90
+  },
+  "nac239": {
+   "file": "Episodes/01-Invasion-and-Flight/archival-images/coetquidan-camp-general-view-NAC-18-239.jpg",
+   "crop": null,
+   "en": "Coëtquidan camp, general view · Narodowe Archiwum Cyfrowe 18-239",
+   "pl": "Obóz w Coëtquidan, widok ogólny · Narodowe Archiwum Cyfrowe 18-239",
+   "rotate": 0
+  },
+  "ph1": {
+   "file": "Archival-Images/nb1/crops/s013_L_i1.jpg",
+   "crop": null,
+   "en": "Photograph pasted into Stefan's notebook",
+   "pl": "Fotografia wklejona do zeszytu Stefana",
+   "rotate": 0
+  },
+  "ph2": {
+   "file": "Archival-Images/nb1/crops/s013_L_i2.jpg",
+   "crop": null,
+   "en": "Photograph pasted into Stefan's notebook",
+   "pl": "Fotografia wklejona do zeszytu Stefana",
+   "rotate": 0
+  },
+  "clip": {
+   "file": "Archival-Images/nb1/crops/s033_W_i1.jpg",
+   "crop": null,
+   "en": "Newspaper clipping in the notebook: Christmas Eve 1939 at the camp",
+   "pl": "Wycinek z gazety w zeszycie: Wigilia 1939 w obozie",
+   "rotate": 0
+  }
+ },
+ "events": [
+  {
+   "key": "nypl",
+   "en": [
+    2,
+    2
+   ],
+   "pl": [
+    1,
+    1
+   ]
+  },
+  {
+   "key": "stuka",
+   "en": [
+    15,
+    15
+   ],
+   "pl": [
+    11,
+    11
+   ]
+  },
+  {
+   "key": "ruins",
+   "en": [
+    16,
+    16
+   ],
+   "pl": [
+    13,
+    13
+   ]
+  },
+  {
+   "key": "ba10",
+   "en": [
+    30,
+    31
+   ],
+   "pl": [
+    23,
+    23
+   ],
+   "pause": 0
+  },
+  {
+   "key": "paris",
+   "en": [
+    79,
+    80
+   ],
+   "pl": [
+    64,
+    65
+   ]
+  },
+  {
+   "key": "nac239",
+   "en": [
+    83,
+    84
+   ],
+   "pl": [
+    67,
+    68
+   ]
+  },
+  {
+   "key": "ph1",
+   "en": [
+    106,
+    106
+   ],
+   "pl": [
+    85,
+    85
+   ]
+  },
+  {
+   "key": "ph2",
+   "en": [
+    107,
+    107
+   ],
+   "pl": [
+    86,
+    86
+   ]
+  },
+  {
+   "key": "clip",
+   "en": [
+    122,
+    123
+   ],
+   "pl": [
+    98,
+    100
+   ],
+   "pause": 4
+  }
+ ],
+ "tears": {
+  "pause": 1,
+  "key": "iwm",
+  "closeup": 0
+ },
+ "closeups": [
+  {
+   "en": [
+    39,
+    41
+   ],
+   "pl": [
+    31,
+    32
+   ]
+  },
+  {
+   "en": [
+    104,
+    105
+   ],
+   "pl": [
+    83,
+    84
+   ]
+  },
+  {
+   "en": [
+    124,
+    126
+   ],
+   "pl": [
+    101,
+    102
+   ]
+  },
+  {
+   "en": [
+    134,
+    138
+   ],
+   "pl": [
+    108,
+    112
+   ]
+  }
+ ],
+ "title_lines": {
+  "en": [
+   [
+    "Stefan's Diary",
+    30,
+    [
+     240,
+     228,
+     200
+    ]
+   ],
+   [
+    "Episode 1  ·  Invasion and Flight",
+    22,
+    [
+     225,
+     210,
+     180
+    ]
+   ],
+   [
+    "September – December 1939",
+    19,
+    [
+     210,
+     196,
+     168
+    ]
+   ]
+  ],
+  "pl": [
+   [
+    "Pamiętnik Stefana",
+    30,
+    [
+     240,
+     228,
+     200
+    ]
+   ],
+   [
+    "Odcinek 1  ·  Inwazja i ucieczka",
+    22,
+    [
+     225,
+     210,
+     180
+    ]
+   ],
+   [
+    "wrzesień – grudzień 1939",
+    19,
+    [
+     210,
+     196,
+     168
+    ]
+   ]
+  ]
+ },
+ "title_box": [
+  660,
+  590,
+  1250,
+  700
+ ],
+ "credit_lines": [
+  [
+   "Credits / Źródła",
+   26,
+   [
+    240,
+    228,
+    200
+   ]
+  ],
+  [
+   "Footage: War Department Film Bulletin No. 48 (1943), US National Archives, via USHMM",
+   15,
+   [
+    225,
+    210,
+    180
+   ]
+  ],
+  [
+   "Photographs: New York Public Library; Bundesarchiv (Bild 183-1987-1210-502, CC BY-SA 3.0 de); Imperial War Museum (HU 106377);",
+   15,
+   [
+    225,
+    210,
+    180
+   ]
+  ],
+  [
+   "Narodowe Archiwum Cyfrowe (18-239); Wikimedia Commons; photographs and clippings from Stefan Pisulewski's notebook",
+   15,
+   [
+    225,
+    210,
+    180
+   ]
+  ],
+  [
+   "Music: Chopin nocturnes, Musopen (CC0); Kalinka, Janpolski, Victor 1910; Romanian, Polish and French recordings 1916-1923,",
+   15,
+   [
+    225,
+    210,
+    180
+   ]
+  ],
+  [
+   "public domain via the Library of Congress National Jukebox and the Internet Archive",
+   15,
+   [
+    225,
+    210,
+    180
+   ]
+  ],
+  [
+   "Diary of Stefan Pisulewski, 1939-1942",
+   15,
+   [
+    225,
+    210,
+    180
+   ]
+  ]
+ ],
+ "music": {
+  "xf": 3.0,
+  "tracks": {
+   "f55": "music/beds/Chopin_Bed_Nocturne in F minor_ Op. 55 no. 1.mp3",
+   "kal": "music/Kalinka_Janpolski_1910_LOC.mp3",
+   "g37": "music/beds/Chopin_Bed_Nocturne Op. 37 no. 2 in G major.mp3",
+   "e9": "music/beds/Chopin_Bed_Nocturne in E flat major_ Op. 9 no. 2.mp3",
+   "hor": "music/Romanian_Hora_Bucovina_Laicu_1921_LOC.mp3",
+   "doi": "music/Romanian_Doina_Moskowitz_1916_LOC.mp3",
+   "sin": "music/Romanian_SinaHoraMars_OrchRegala_1918_LOC.mp3",
+   "jt": "music/French_Jteveux_GeorgesMilton_Pathe_1923.mp3",
+   "car": "music/Polish_Carol_AniolPasterzomMowil_Rydel_1919_LOC.mp3",
+   "e62": "music/beds/Chopin_Bed_Nocturne in E major_ Op. 62 no. 2.mp3",
+   "n552": "music/beds/Chopin_Bed_Nocturne in E flat major_ Op. 55 no. 2.mp3",
+   "n482": "music/beds/Chopin_Bed_Nocturne in F sharp minor_ Op. 48 no. 2.mp3"
+  },
+  "cues": [
+   {
+    "en": [
+     0,
+     30
+    ],
+    "tracks": [
+     "f55"
+    ],
+    "fade_in": 4.0
+   },
+   {
+    "en": [
+     30,
+     33
+    ],
+    "tracks": [
+     "kal"
+    ],
+    "filter": true,
+    "end_after_pause": [
+     0,
+     1.8
+    ],
+    "fade_out": 5.0
+   },
+   {
+    "en": [
+     33,
+     39
+    ],
+    "tracks": [
+     "g37"
+    ],
+    "start_after_pause": [
+     0,
+     0.8
+    ]
+   },
+   {
+    "en": [
+     39,
+     43
+    ],
+    "tracks": [
+     "e9"
+    ]
+   },
+   {
+    "en": [
+     43,
+     79
+    ],
+    "tracks": [
+     "hor",
+     "doi",
+     "sin"
+    ],
+    "gain": 0.5,
+    "filter": true,
+    "level": true,
+    "end_shift": -4.0
+   },
+   {
+    "en": [
+     79,
+     83
+    ],
+    "tracks": [
+     "jt"
+    ],
+    "gain": 0.65,
+    "filter": true,
+    "level": true,
+    "start_shift": -4.0
+   },
+   {
+    "en": [
+     83,
+     122
+    ],
+    "tracks": [
+     "n552",
+     "n482"
+    ]
+   },
+   {
+    "en": [
+     122,
+     134
+    ],
+    "tracks": [
+     "car"
+    ],
+    "gain": 0.55,
+    "filter": true,
+    "level": true
+   },
+   {
+    "en": [
+     134,
+     139
+    ],
+    "tracks": [
+     "e62"
+    ],
+    "fade_out": 4.0
+   }
+  ]
+ }
+}

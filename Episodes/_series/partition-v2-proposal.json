@@ -1,0 +1,146 @@
+[
+ {
+  "ep": 2,
+  "words": 2666,
+  "ends_at": "spans 2-14->2-15",
+  "next_starts": "January 28, 1940, Sunday A trip to Coetquidan",
+  "_snip": "January 28, 1940, Sunday A trip to Coetquidan",
+  "_page": "2-14"
+ },
+ {
+  "ep": 3,
+  "words": 2556,
+  "ends_at": "spans 2-26->2-27",
+  "next_starts": "Sunday, March 24, 1940 — Easter. Early in the",
+  "_snip": "Sunday, March 24, 1940 — Easter. Early in the",
+  "_page": "2-26"
+ },
+ {
+  "ep": 4,
+  "words": 3052,
+  "ends_at": "spans 2-39->2-40",
+  "next_starts": "May 28, 1940, Tuesday We travel through Lyon,",
+  "_snip": "May 28, 1940, Tuesday We travel through Lyon,",
+  "_page": "2-39"
+ },
+ {
+  "ep": 5,
+  "words": 2728,
+  "ends_at": "spans 2-49->2-50",
+  "next_starts": "July 2, 1940, Tuesday A company of black sold",
+  "_snip": "July 2, 1940, Tuesday A company of black sold",
+  "_page": "2-49"
+ },
+ {
+  "ep": 6,
+  "words": 2718,
+  "ends_at": "spans 2-60->2-61",
+  "next_starts": "July 25, Thursday At 6 o'clock the seven of u",
+  "_snip": "July 25, Thursday At 6 o'clock the seven of u",
+  "_page": "2-60"
+ },
+ {
+  "ep": 7,
+  "words": 2846,
+  "ends_at": "spans 2-73->2-74",
+  "next_starts": "September 3, Tuesday I do my laundry, and in ",
+  "_snip": "September 3, Tuesday I do my laundry, and in ",
+  "_page": "2-73"
+ },
+ {
+  "ep": 8,
+  "words": 2716,
+  "ends_at": "spans 2-84->2-85",
+  "next_starts": "September 30, 1940, Monday In the afternoon o",
+  "_snip": "September 30, 1940, Monday In the afternoon o",
+  "_page": "2-84"
+ },
+ {
+  "ep": 9,
+  "words": 2679,
+  "ends_at": "spans 2-96->2-97",
+  "next_starts": "November 12, 1940, Tuesday",
+  "_snip": "November 12, 1940, Tuesday",
+  "_page": "2-96"
+ },
+ {
+  "ep": 10,
+  "words": 2828,
+  "ends_at": "spans 3-2->3-3",
+  "next_starts": "January 20, 1941. Oran In the evening the sai",
+  "_snip": "January 20, 1941. Oran In the evening the sai",
+  "_page": "3-2"
+ },
+ {
+  "ep": 11,
+  "words": 2824,
+  "ends_at": "spans 3-14->3-15",
+  "next_starts": "March 16, 1941, Sunday At the Polish Holy Mas",
+  "_snip": "March 16, 1941, Sunday At the Polish Holy Mas",
+  "_page": "3-14"
+ },
+ {
+  "ep": 12,
+  "words": 2735,
+  "ends_at": "edge 3-26|3-27",
+  "next_starts": "April 19, 1941, Saturday We are still living ",
+  "_snip": "April 19, 1941, Saturday We are still living ",
+  "_page": "3-27"
+ },
+ {
+  "ep": 13,
+  "words": 2728,
+  "ends_at": "edge 3-38|3-39",
+  "next_starts": "June 1, 1941, Sunday As usual, with a service",
+  "_snip": "June 1, 1941, Sunday As usual, with a service",
+  "_page": "3-39"
+ },
+ {
+  "ep": 14,
+  "words": 2711,
+  "ends_at": "spans 3-48->3-50",
+  "next_starts": "July 5, 1941, Saturday On the day of Ignacy P",
+  "_snip": "July 5, 1941, Saturday On the day of Ignacy P",
+  "_page": "3-48"
+ },
+ {
+  "ep": 15,
+  "words": 2688,
+  "ends_at": "edge 3-60|3-62",
+  "next_starts": "August 20, 1941, Wednesday The shirt thieves,",
+  "_snip": "August 20, 1941, Wednesday The shirt thieves,",
+  "_page": "3-62"
+ },
+ {
+  "ep": 16,
+  "words": 3013,
+  "ends_at": "edge 3-74|3-76",
+  "next_starts": "October 19, 1941, Sunday The singing in churc",
+  "_snip": "October 19, 1941, Sunday The singing in churc",
+  "_page": "3-76"
+ },
+ {
+  "ep": 17,
+  "words": 2764,
+  "ends_at": "spans 3-86->3-88",
+  "next_starts": "November 25, 1941, Tuesday The food is very p",
+  "_snip": "November 25, 1941, Tuesday The food is very p",
+  "_page": "3-86"
+ },
+ {
+  "ep": 18,
+  "words": 2624,
+  "ends_at": "spans 3-96->3-98",
+  "next_starts": "December 24, 1941, Wednesday, Christmas Eve F",
+  "_snip": "December 24, 1941, Wednesday, Christmas Eve F",
+  "_page": "3-96"
+ },
+ {
+  "ep": 19,
+  "words": 2976,
+  "ends_at": "end",
+  "next_starts": "",
+  "_snip": "",
+  "_page": ""
+ }
+]

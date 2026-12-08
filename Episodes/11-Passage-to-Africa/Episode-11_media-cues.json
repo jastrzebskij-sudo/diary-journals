@@ -1,0 +1,261 @@
+[
+    {
+        "chunk_id":  "e11en000",
+        "also_chunks":  [
+                            "e11en008",
+                            "e11en009"
+                        ],
+        "cue":  "Oran arrival / harbour and citadel",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://www.loc.gov/item/2004707572/",
+        "licence":  "Library of Congress; rights text not read; image likely c.1890s (unverified)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e11en001",
+        "also_chunks":  [
+                            "e11en002",
+                            "e11en003"
+                        ],
+        "cue":  "Smuggled ashore as sailors; Oran quay/cargo ship",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT: period Oran quay / freighter photo (ECPAD, Gallica, IWM)",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e11en010",
+        "also_chunks":  [
+                            "e11en011",
+                            "e11en012",
+                            "e11en013",
+                            "e11en014",
+                            "e11en016",
+                            "e11en017",
+                            "e11en018",
+                            "e11en019"
+                        ],
+        "cue":  "Map: Oran-Marnia-Oujda-Tlemcen-Saida, flight along the railway",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "https://gallica.bnf.fr/ark:/12148/btv1b53028989b",
+        "licence":  "BnF Gallica, Carte de l Algerie 1876 rev. 1882 (age PD; Gallica reuse terms to check)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e11en015",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "In-journal photo: group in Oran (Fatyga, Wolk, Zarychta, Pisulewski)",
+        "type":  "portrait",
+        "have":  "in-journal: page 3-3 scan (Images\\3-3.jpg)",
+        "candidate_url":  null,
+        "licence":  "family journal",
+        "risk":  "none",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e11en019",
+        "also_chunks":  [
+                            "e11en020",
+                            "e11en021",
+                            "e11en022",
+                            "e11en023"
+                        ],
+        "cue":  "Culvert, Sidi Bemuki station, Oujda railway",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT: Oujda/Marnia railway or station postcard (Gallica, Europeana)",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e11en024",
+        "also_chunks":  [
+                            "e11en026",
+                            "e11en027",
+                            "e11en028"
+                        ],
+        "cue":  "Tlemcen under escort; commander gives pass",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Tlemcen",
+        "licence":  "Commons category, unverified; browse for pre-1950 items",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e11en035",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "French film about Emilia Plater",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  "https://festiwalgdynia.pl/?p=25836",
+        "licence":  "Kossak painting listing; image rights unverified; film still NEED-AGENT",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e11en039",
+        "also_chunks":  [
+                            "e11en063"
+                        ],
+        "cue":  "British bombardment of Genoa (9 Feb); Force H",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://www.rmg.co.uk/collections/objects/rmgc-object-12167",
+        "licence":  "RMG painting by Norman Wilkinson (d.1971); RMG licensing required; real photo NEED-AGENT",
+        "risk":  "restricted",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e11en054",
+        "also_chunks":  [
+                            "e11en041",
+                            "e11en042",
+                            "e11en043"
+                        ],
+        "cue":  "Italian-German armistice commission; German saboteurs in chains",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT: armistice commission Algeria/Turin (Bundesarchiv, ECPAD)",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e11en065",
+        "also_chunks":  [
+                            "e11en066",
+                            "e11en067"
+                        ],
+        "cue":  "Night train Oran to Saida",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "https://gallica.bnf.fr/ark:/12148/btv1b53060286t",
+        "licence":  "BnF Gallica railway map Arzew-Saida 1881 (age PD; reuse terms to check)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e11en067",
+        "also_chunks":  [
+                            "e11en068",
+                            "e11en069",
+                            "e11en070",
+                            "e11en071"
+                        ],
+        "cue":  "Arrival in Saida; barracks; First African Company",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "https://gallica.bnf.fr/ark:/12148/btv1b8439501t",
+        "licence":  "BnF Gallica Plan de Saida 1886 (age PD); period photo NEED-AGENT",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e11en072",
+        "also_chunks":  [
+                            "e11en074",
+                            "e11en081",
+                            "e11en091",
+                            "e11en112",
+                            "e11en113",
+                            "e11en114"
+                        ],
+        "cue":  "In-journal Saida photos (chapel, returning from church, Zarychta, Grzegorzewski, Kosinski, Dziadkowiec)",
+        "type":  "portrait",
+        "have":  "in-journal: pages 3-9, 3-11, 3-14 scans",
+        "candidate_url":  null,
+        "licence":  "family journal",
+        "risk":  "none",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e11en073",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Rumour: Rydz-Smigly commands Polish army in Egypt",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT: NAC portrait (audiovis.nac.gov.pl)",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e11en076",
+        "also_chunks":  [
+                            "e11en073"
+                        ],
+        "cue":  "Polish troops in Africa / Eden greets Polish troops (date inferred)",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\11-Passage-to-Africa\\clips\\candidates-polish\\ep11_1_ia-poland-forever_1941_eden-greets-polish-troops-north-africa_trim.mp4",
+        "candidate_url":  "https://archive.org/details/32884PolandForever",
+        "licence":  "Internet Archive Poland Forever; rights unverified; fit inferred",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e11en096",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Germans march into Bulgaria; Bulgaria joins Tripartite Pact",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://encyclopedia.ushmm.org/content/en/photo/signing-of-the-tripartite-pact",
+        "licence":  "USHMM page (credit Library of Congress); no rights statement on page",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e11en103",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Narvik veteran talks; Polish Podhale Brigade",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:The_Polish_Army_in_Norway,_1940_HU93734.jpg",
+        "licence":  "IWM photo on Commons; licence per Commons file page to confirm",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e11en115",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Lend-Lease passed; outro clip; FDR signing still",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\11-Passage-to-Africa\\clips\\candidates\\ep11_outro_1_nara-universal_1941-03-11_lend-lease-passed.mp4",
+        "candidate_url":  "https://archive.org/details/1941-03-11_Lend-Lease_Bill_Passed",
+        "licence":  "NARA Universal Newsreel, no restrictions stated; IA public domain tag",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e11en000",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Intro: Tobruk attacked and captured by Australians 21-22 Jan",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\11-Passage-to-Africa\\clips\\candidates\\ep11_intro_1_awm_1941-01-21_tobruk-attack-aftermath.mp4",
+        "candidate_url":  "https://www.awm.gov.au/collection/F01063",
+        "licence":  "AWM F01063, copyright expired, Public Domain Mark 1.0",
+        "risk":  "clear",
+        "priority":  1
+    }
+]

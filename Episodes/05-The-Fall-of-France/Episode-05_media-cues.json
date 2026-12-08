@@ -1,0 +1,360 @@
+[
+    {
+        "chunk_id":  "e05en000",
+        "also_chunks":  [
+                            "e05en001",
+                            "e05en002",
+                            "e05en003",
+                            "e05en004"
+                        ],
+        "cue":  "Intro newsreel: Dunkirk evacuation / Belgian surrender (28 May)",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\05-The-Fall-of-France\\clips\\candidates\\ep05_intro_1_nara-wwf-divide-and-conquer_1940-05-28_dunkirk-evacuation.mp4",
+        "candidate_url":  "https://archive.org/details/whywefightdivideandconguer",
+        "licence":  "US Army/Signal Corps 1943 = US Gov work; IA copy tagged PD/CC0; foreign newsreel inside unverified",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en000",
+        "also_chunks":  [
+                            "e05en001",
+                            "e05en002",
+                            "e05en003"
+                        ],
+        "cue":  "Belgian evacuees\u0027 train meets Polish troop train at Vierzon",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Archival-Images\\ep04\\thumbs\\E4-L1__Belgian-refugees-during-the-Battle-of-Belgium.jpg (also E4-L1__British-troops-and-Belgian-refugees...F4422.jpg; thumbs only, full-res not confirmed)",
+        "candidate_url":  "https://encyclopedia.ushmm.org/content/en/film/defeat-of-belgium",
+        "licence":  "not stated on page; likely NARA-origin PD but unverified",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en006",
+        "also_chunks":  [
+                            "e05en007"
+                        ],
+        "cue":  "Palace of Versailles seen from the vehicle; column passes it (29 May)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Palace_of_Versailles",
+        "licence":  "varies per file; unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en007",
+        "also_chunks":  [
+                            "e05en008"
+                        ],
+        "cue":  "Capitulation of Belgium (news at quarters, 29 May)",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Archival-Images\\ep04\\thumbs\\E4-L1__Belgische-Propaganda-Poster-Van-Koning-Leopold-III-met-opschrifft-28-Mei-1940-Halt-Sir.jpg (thumb; poster meaning must be checked before use)",
+        "candidate_url":  "https://encyclopedia.ushmm.org/content/en/film/defeat-of-belgium",
+        "licence":  "not stated on page",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en008",
+        "also_chunks":  [
+                            "e05en009",
+                            "e05en026"
+                        ],
+        "cue":  "Polish tank platoon, tanks, driver, issue of equipment (30 May - 9 Jun)",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Archival-Images\\ep02\\thumbs\\L7__1-Pulk-Czogow-Wojska-Polskiego-we-Francji-czolgi-Renault-podczas-postoju-NAC-18-.jpg and L3__Ciagniki-opancerzone-Renault-UE-1931-Wojska-Polskiego-we-Francji-NAC-18-252-2.jpg (held as Ep2 thumbs; vehicle type is not confirmed as Stefan\u0027s, caption generically)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:10_Brygada_Kawalerii_Pancernej_we_Francji",
+        "licence":  "Public domain per Commons metadata (unknown photographer, 1940); verify PD basis; NAC Datka items PD",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en016",
+        "also_chunks":  [
+                            "e05en017"
+                        ],
+        "cue":  "First time he fires a cannon (2 Jun)",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Archival-Images\\ep02\\thumbs\\L3__Szkolenie-polskiej-artylerii-we-Francji-zaprzeg-z-armata-75-mm-Schneider-NAC-18-.jpg (held thumb; towed 75 mm, not a tank gun)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Polish_Army_in_France_(1939-1940)",
+        "licence":  "Public domain per Commons metadata (Datka/NAC)",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e05en022",
+        "also_chunks":  [
+                            "e05en039"
+                        ],
+        "cue":  "German air raid on Versailles and the airfield beside the camp (3 Jun)",
+        "type":  "newsreel",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e05en025",
+        "also_chunks":  [
+                            "e05en009"
+                        ],
+        "cue":  "Unit identity: 10th Armoured Cavalry Brigade (chaplain, general confession)",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:10_Brygada_Kawalerii_Pancernej_we_Francji",
+        "licence":  "Public domain per Commons metadata; both are modern drawings, not period images",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en027",
+        "also_chunks":  [
+                            "e05en028"
+                        ],
+        "cue":  "Paris being evacuated; cars fleeing (10 Jun)",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\05-The-Fall-of-France\\images\\archival\\paris-occupation-208-PP-10A-3.jpg (shows German occupation of Paris, 14 Jun, NOT the evacuation - mismatch)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-083-01,_Frankreich,_franz%C3%B6sische_Fl%C3%BCchtlinge.jpg",
+        "licence":  "CC BY-SA 3.0 de per Commons metadata; attribution \u0027Bundesarchiv, Bild 146-1971-083-01 / Tritschler / CC-BY-SA 3.0 de\u0027",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en029",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Italy declares war on the Allies (10 Jun)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Dichiarazione_di_guerra_a_Piazza_Venezia_(10_giugno_1940).jpg",
+        "licence":  "Public domain per Commons metadata (unknown author); verify PD basis. IWM film COI 574 \u002710 Giugno Anno XVIII\u0027 exists but is not available online (IWM attribution, contact needed) = restricted",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en031",
+        "also_chunks":  [
+                            "e05en033",
+                            "e05en034",
+                            "e05en035",
+                            "e05en036",
+                            "e05en037",
+                            "e05en038",
+                            "e05en040",
+                            "e05en041",
+                            "e05en044",
+                            "e05en045",
+                            "e05en052",
+                            "e05en053",
+                            "e05en054"
+                        ],
+        "cue":  "Route map: Versailles - Paris bypass - Dijon area - Roanne - Saint-Just/Saint-Etienne - Le Puy - Avignon - Ales/Florac - Toulouse - Perpignan - Port-Vendres",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "https://www.naturalearthdata.com/about/terms-of-use/",
+        "licence":  "Natural Earth states public domain (terms not re-read here: unverified)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en034",
+        "also_chunks":  [
+                            "e05en035",
+                            "e05en036"
+                        ],
+        "cue":  "Rail transport round Paris, deserted suburban stations; near capture by Germans east of Dijon",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Archival-Images\\ep04\\thumbs\\E4-L3__Bundesarchiv-Bild-121-0411-Frankreich-Kriegssch-den-zerst-rte-Waggons.jpg and E4-L3__6th-Panzer-Div-1940-HU111379.jpg (held thumbs; HU = IWM number, IWM licence applies)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Battle_of_France_in_1940",
+        "licence":  "CC BY-SA 3.0 de typical for Bundesarchiv; not re-verified here",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en037",
+        "also_chunks":  [
+                            "e05en038",
+                            "e05en039"
+                        ],
+        "cue":  "Defence of Dijon / Roanne; Italian planes bomb (mid-June)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en040",
+        "also_chunks":  [
+                            "e05en041",
+                            "e05en043"
+                        ],
+        "cue":  "Arrested by French authorities; tanks handed over (Toy/Saint-Just, Monistrol)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:10_Brygada_Kawalerii_Pancernej_we_Francji",
+        "licence":  "Public domain per Commons metadata; verify PD basis",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e05en042",
+        "also_chunks":  [
+                            "e05en058"
+                        ],
+        "cue":  "News that equipment is handed over and the Polish army goes to England; 1,900 men sailed from Port-Vendres 5 hours earlier",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\05-The-Fall-of-France\\clips\\candidates-polish\\ep05_1_ia-poland-forever_1940-06_polish-navy-and-submarine-reach-britain_trim.mp4",
+        "candidate_url":  "https://archive.org/search?query=poland+forever+1940",
+        "licence":  "unverified",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en042",
+        "also_chunks":  [
+                            "e05en058"
+                        ],
+        "cue":  "Contemporary newspaper: Sikorski flown to London, Churchill \u0027conquer or die together\u0027 promise, Polish troops evacuated",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://dynamic-rsnz.natlib.govt.nz/newspapers/WT19400730.2.102",
+        "licence":  "CC BY-NC-SA 4.0 per Stuff Ltd note on page (non-commercial OK; attribution + share-alike)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en044",
+        "also_chunks":  [
+                            "e05en052",
+                            "e05en053",
+                            "e05en054",
+                            "e05en055"
+                        ],
+        "cue":  "Journey Le Puy - Avignon - Ales - Florac - Millau - Toulouse (Polish consulate) - Foix - Perpignan",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e05en054",
+        "also_chunks":  [
+                            "e05en057",
+                            "e05en059",
+                            "e05en060"
+                        ],
+        "cue":  "Port-Vendres harbour on the Mediterranean by the Spanish border",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Port-Vendres.jpg",
+        "licence":  "Public domain per Commons metadata read 2026-12-05 (Image-Candidates.md)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en060",
+        "also_chunks":  [
+                            "e05en061",
+                            "e05en062"
+                        ],
+        "cue":  "Ships in port: 3 French destroyers, 3 merchant ships, Yugoslav freighter Petar; stragglers waiting on harbour square",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en067",
+        "also_chunks":  [
+                            "e05en057"
+                        ],
+        "cue":  "Newspapers report armistice; France loses three quarters of territory incl. Paris and Atlantic coast",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\05-The-Fall-of-France\\clips\\candidates\\ep05_outro_1_nara-wwf-divide-and-conquer_1940-06-22_fall-of-france-armistice.mp4",
+        "candidate_url":  "https://archive.org/details/whywefightdivideandconguer",
+        "licence":  "US Gov work; foreign newsreel inside unverified",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en067",
+        "also_chunks":  [
+                            "e05en057"
+                        ],
+        "cue":  "Armistice signed in the Compiegne railway car (22 Jun)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Armistice_of_22_June_1940",
+        "licence":  "CC BY-SA 3.0 de per Commons metadata; attribution \u0027Bundesarchiv, Bild \u003cno.\u003e / CC-BY-SA 3.0 de\u0027",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en085",
+        "also_chunks":  [
+                            "e05en086",
+                            "e05en087",
+                            "e05en088"
+                        ],
+        "cue":  "Camp 10 km from the port on the beach; gendarmes shove arrivals (29 Jun); barracks, sand, fleas",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Archival-Images\\ep04\\thumbs\\E4-L4__22NUM1PH2-24-Correspond-la-photographie-27-Fi-124-du-fonds-Chauvin-Arriv-e-des-soldats.jpg and E4-L4__BramRetirada2.jpg (held thumbs; Barcares 1939 per ep04 notes, wrong camp)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Camp_de_concentration_d%27Argel%C3%A8s-sur-Mer",
+        "licence":  "CC BY-SA 4.0 per Commons metadata (author Albert Belloc); share-alike; caption must state 1939 Spanish refugees, same beach",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e05en089",
+        "also_chunks":  [
+                            "e05en090",
+                            "e05en091",
+                            "e05en092"
+                        ],
+        "cue":  "Neighbouring compounds: Poles, \u0027communists\u0027, Spaniards, women and children behind triple wire",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Camp_de_concentration_d%27Argel%C3%A8s-sur-Mer",
+        "licence":  "CC BY-SA 4.0 per Commons metadata",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en097",
+        "also_chunks":  [
+                            "e05en094",
+                            "e05en098"
+                        ],
+        "cue":  "Hymn \u0027Boze, cos Polske\u0027 sung in the little beach church (30 Jun)",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Bo%C5%BCe,_co%C5%9B_Polsk%C4%99.ogg",
+        "licence":  "Public domain per Commons metadata",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e05en013",
+        "also_chunks":  [
+                            "e05en014",
+                            "e05en015"
+                        ],
+        "cue":  "Bathing in a stream in the park of a beautiful palace near Chateaufort (1 Jun)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none",
+        "risk":  "none-found",
+        "priority":  3
+    }
+]

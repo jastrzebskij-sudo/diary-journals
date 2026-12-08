@@ -1,0 +1,38 @@
+{
+ "lang": "pl",
+ "segs": [
+  {
+   "k": 0,
+   "a": 92,
+   "b": 92,
+   "n0": 1119.52,
+   "n1": 1137.76,
+   "o0": 1119.52,
+   "o1": 1133.84,
+   "dur": 18.24,
+   "wav": "D:\Claude\Projects\Diary\Episodes\01-Invasion-and-Flight\audio\refs\ep01_pl_v8_fix0.wav"
+  },
+  {
+   "k": 1,
+   "a": 95,
+   "b": 96,
+   "n0": 1158.08,
+   "n1": 1195.12,
+   "o0": 1154.16,
+   "o1": 1179.28,
+   "dur": 37.04,
+   "wav": "D:\Claude\Projects\Diary\Episodes\01-Invasion-and-Flight\audio\refs\ep01_pl_v8_fix1.wav"
+  },
+  {
+   "k": 2,
+   "a": 103,
+   "b": 103,
+   "n0": 1260.88,
+   "n1": 1278.44,
+   "o0": 1245.04,
+   "o1": 1256.92,
+   "dur": 17.56,
+   "wav": "D:\Claude\Projects\Diary\Episodes\01-Invasion-and-Flight\audio\refs\ep01_pl_v8_fix2.wav"
+  }
+ ]
+}

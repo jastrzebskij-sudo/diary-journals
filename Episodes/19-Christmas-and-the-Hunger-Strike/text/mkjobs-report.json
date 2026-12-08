@@ -1,0 +1,45 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [
+   "51",
+   "53",
+   "54",
+   "55"
+  ],
+  "dates_prepended": 0,
+  "items": 111,
+  "digits_left": [
+   "e19en007"
+  ],
+  "longest": 506,
+  "first": "December twenty-fourth, nineteen forty.-one, Wednesday, Christmas Eve From morning the weather is ve",
+  "last": ", End of the First Notebook of Stefan Pisulewski's Diary,",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [
+   "51",
+   "54",
+   "55"
+  ],
+  "dates_prepended": 0,
+  "items": 80,
+  "digits_left": [
+   "e19pl066"
+  ],
+  "longest": 429,
+  "first": "dwudziestego czwartego grudnia tysiąc dziewięćset czterdziestego. pierwszego roku Środa Wigilja Bard",
+  "last": "(Koniec Zeszytu Pierwszego Pamiętników Stefana Pisulewskiego)",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

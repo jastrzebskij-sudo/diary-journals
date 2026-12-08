@@ -1,0 +1,235 @@
+[
+    {
+        "chunk_id":  "e06en000",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Intro newsreel stand-in: Hitler plans invasion of Britain, summer 1940 (16 Jul)",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\06-Behind-the-Wire\\clips\\candidates\\ep06_intro_1_nara-wwf-battle-of-britain_1940-07-16_hitler-invasion-plan-summer-1940.mp4",
+        "candidate_url":  "https://archive.org/details/gov.archives.arc.36070",
+        "licence":  "NARA/US Army film; IA tag CC0; low-res; alteration allowed",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e06en000",
+        "also_chunks":  [
+                            "e06en017"
+                        ],
+        "cue":  "Intro/early insert: Royal Navy attack on the French fleet, Mers-el-Kebir (3 Jul)",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\06-Behind-the-Wire\\clips\\candidates\\ep06_intro_2_ina-actualites-mondiales_1940-07-03_mers-el-kebir.mp4",
+        "candidate_url":  "https://archive.org/details/AFE85000143",
+        "licence":  "RIGHTS UNCLEAR: IA uploader tags CC0, INA original; Jim must decide; add propaganda caveat",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e06en000",
+        "also_chunks":  [
+                            "e06en001",
+                            "e06en002",
+                            "e06en003"
+                        ],
+        "cue":  "Beach camp at Argeles (establishing: sand, barracks, sea)",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Archival-Images\\ep04\\thumbs\\E4-L4__22NUM1PH2-24-Correspond-la-photographie-27-Fi-124-du-fonds-Chauvin-Arriv-e-des-soldats.jpg and E4-L4__BramRetirada2.jpg (held thumbs; Barcares 1939, wrong camp per ep04 notes)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Camp_de_concentration_d%27Argel%C3%A8s-sur-Mer",
+        "licence":  "CC BY-SA 4.0 per Commons metadata (author Albert Belloc, Feb-Apr 1939); caption as 1939",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e06en000",
+        "also_chunks":  [
+                            "e06en001",
+                            "e06en002",
+                            "e06en003",
+                            "e06en004",
+                            "e06en005",
+                            "e06en006",
+                            "e06en007",
+                            "e06en008",
+                            "e06en009",
+                            "e06en063",
+                            "e06en064",
+                            "e06en075"
+                        ],
+        "cue":  "Company of \u0027black soldiers from Sudan\u0027 (French colonial tirailleurs) in the camp: hair, wine, dances, photographed",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:26e_r%C3%A9giment_de_tirailleurs_s%C3%A9n%C3%A9galais",
+        "licence":  "per file; unverified. ECPAD images are restricted",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e06en011",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Rumour: Russia seizes Bessarabia and Bukovina from Romania (and Subcarpathian Rus from Hungary: not true)",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Soviet_occupation_of_Bessarabia_and_Northern_Bukovina",
+        "licence":  "CC BY-SA 3.0 / CC BY-SA 4.0 per Commons metadata (share-alike, attribution)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e06en013",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Cork oak, bark that grows back (13 Jul walk)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Quercus_suber",
+        "licence":  "per file; unverified",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e06en017",
+        "also_chunks":  [
+                            "e06en018",
+                            "e06en019"
+                        ],
+        "cue":  "News of the British attack on the French fleet: Bretagne exploding, Strasbourg breaking out under fire",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Attack_on_Mers_El_Kebir",
+        "licence":  "CC BY-SA 3.0 per Commons metadata (Jacques Mulard); share-alike; \u0027Mogador 03-07-1940.jpg\u0027 tagged PD with a jurisdiction caveat: verify",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e06en018",
+        "also_chunks":  [
+                            "e06en019"
+                        ],
+        "cue":  "Map/graphic of the attack at Mers-el-Kebir; French reaction poster \u0027N\u0027oubliez pas Oran\u0027",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Attack_on_Mers_El_Kebir",
+        "licence":  "map CC BY-SA 3.0; poster tagged Public domain per Commons metadata (verify)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e06en023",
+        "also_chunks":  [
+                            "e06en024"
+                        ],
+        "cue":  "Ship in Port-Vendres that could take them to Algiers; civilian clothes (5-6 Jul)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Port-Vendres.jpg",
+        "licence":  "Public domain per Commons metadata (modern view)",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e06en053",
+        "also_chunks":  [
+                            "e06en054",
+                            "e06en055",
+                            "e06en056",
+                            "e06en057"
+                        ],
+        "cue":  "Death of Platoon Sgt Sum by French 75 mm friendly fire; wounded driver in French Red Cross hospital",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:10_Brygada_Kawalerii_Pancernej_we_Francji",
+        "licence":  "Public domain per Commons metadata; verify PD basis",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e06en058",
+        "also_chunks":  [
+                            "e06en059"
+                        ],
+        "cue":  "Passports made without visas (11 Jul)",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Polish_Army_in_France_(1939-1940)",
+        "licence":  "CC0 per Commons metadata",
+        "risk":  "clear",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e06en069",
+        "also_chunks":  [
+                            "e06en070",
+                            "e06en071"
+                        ],
+        "cue":  "Spanish Republican airman and others complain about Franco (14 Jul)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Camp_de_concentration_d%27Argel%C3%A8s-sur-Mer",
+        "licence":  "CC BY-SA 4.0 per Commons metadata (Belloc, 1939)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e06en073",
+        "also_chunks":  [
+                            "e06en076",
+                            "e06en077",
+                            "e06en078"
+                        ],
+        "cue":  "Trips to Perpignan to shop; Hotel Ambasador (16-18 Jul)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e06en080",
+        "also_chunks":  [
+                            "e06en081"
+                        ],
+        "cue":  "Roosevelt radio address: Germans claim something new, only the tyranny of the pharaohs (19 Jul)",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://millercenter.org/node/1621",
+        "licence":  "Audio offered with MP3 download; page says copyright Miller Center / UVA; original is a 1940 US presidential broadcast (US Government work, my assumption) - verify with NARA before use. Text: https://www.presidency.ucsb.edu/documents/radio-address-the-democratic-national-convention-accepting-the-nomination (confirms \u0027tyranny\u0027 and \u0027pharaohs\u0027 wording)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e06en087",
+        "also_chunks":  [
+                            "e06en088",
+                            "e06en089",
+                            "e06en090",
+                            "e06en091",
+                            "e06en092",
+                            "e06en093"
+                        ],
+        "cue":  "Mountain hike (23 Jul) to a peak with a tower without stairs; sea in the distance",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Tour_de_la_Massane",
+        "licence":  "CC BY-SA 3.0 / 4.0 per Commons metadata (share-alike); modern photos",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e06en105",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Outro newsreel: Battle of Britain begins, Channel air battles (10 Jul)",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\06-Behind-the-Wire\\clips\\candidates\\ep06_outro_1_nara-wwf-battle-of-britain_1940-07-10_channel-air-battles-begin.mp4",
+        "candidate_url":  "https://archive.org/details/gov.archives.arc.36070",
+        "licence":  "NARA/US Army film; IA tag CC0; low-res",
+        "risk":  "clear",
+        "priority":  1
+    }
+]

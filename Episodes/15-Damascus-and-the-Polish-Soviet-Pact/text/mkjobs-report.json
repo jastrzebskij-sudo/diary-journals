@@ -1,0 +1,32 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 35,
+  "items": 111,
+  "digits_left": [],
+  "longest": 512,
+  "first": "July fifth, nineteen forty.-one, Saturday. On the day of Ignacy Paderewski's funeral, as the radio r",
+  "last": "ture for the Sahara is once more current, and that the workshop men are to leave by September first.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 112,
+  "digits_left": [],
+  "longest": 293,
+  "first": "piątego lipca tysiąc dziewięćset czterdziestego. pierwszego roku Sobota",
+  "last": "ieści że wyjazd na Saharę znów jest aktualny i że do pierwszego września mają wyjechać warsztatowcy.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

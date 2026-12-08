@@ -1,0 +1,44 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [
+   "13",
+   "14",
+   "15",
+   "19"
+  ],
+  "dates_prepended": 2,
+  "items": 129,
+  "digits_left": [],
+  "longest": 269,
+  "first": "Sunday, March twenty-fourth, nineteen forty. — Easter.",
+  "last": "essional soldiers receive an advance of one hundred francs. Departure from Oranzh at about eight P M",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [
+   "13",
+   "14",
+   "15",
+   "19"
+  ],
+  "dates_prepended": 0,
+  "items": 94,
+  "digits_left": [],
+  "longest": 328,
+  "first": "dwudziestego czwartego marca tysiąc dziewięćset czterdziestego roku Niedziela. Wielkanoc.",
+  "last": "Wyjazd z Oranże około godziny dwudziestej.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 104,
+  "unmatched": [
+   "2-39: 28 V 40 Wtorek"
+  ]
+ }
+}

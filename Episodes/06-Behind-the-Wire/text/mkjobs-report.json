@@ -1,0 +1,48 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [
+   "marker: (photograph)"
+  ],
+  "pagenums": [
+   "26",
+   "27",
+   "29"
+  ],
+  "dates_prepended": 2,
+  "items": 106,
+  "digits_left": [
+   "e06en054"
+  ],
+  "longest": 384,
+  "first": "July second, nineteen forty, Tuesday. A company of black soldiers from Sudan arrives at the camp. Bl",
+  "last": "Lieutenant Osiecki released ten of us for a hike in the mountains the next day.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [
+   "marker: (zdjęcie)"
+  ],
+  "pagenums": [
+   "26",
+   "27",
+   "29"
+  ],
+  "dates_prepended": 0,
+  "items": 70,
+  "digits_left": [
+   "e06pl043"
+  ],
+  "longest": 303,
+  "first": "drugiego lipca tysiąc dziewięćset czterdziestego roku Wtorek. Do obozu przybywa kompania murzynów z ",
+  "last": "Porucznik Osiecki zwolnił nas dziesięć na wycieczkę w góry w dniu jutrzejszym.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 2,
+  "unmatched": []
+ }
+}

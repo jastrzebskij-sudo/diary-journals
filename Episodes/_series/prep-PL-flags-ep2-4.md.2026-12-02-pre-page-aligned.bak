@@ -1,0 +1,140 @@
+# Flags for spoken text, Episodes 2-5 (answer each in one line; put your answer on a new line starting `A:`)
+Page refs like "2-6" = notebook 2, page 6; each flag links the original page scan(s) (to check the transcription against the handwriting) and the line(s) in the episode's `script-PL.txt` (relative to this folder; line numbers as of 2026-11-30). Episodes were re-scoped on 2026-11-30, so flags are grouped under the NEW episode that contains the text; the numbers in the flag text itself are notebook pages. Reviewed replacements: `NN-*/prep-PL-replacements.tsv`. Spoken-form job files: `lab\jobs\epNN_pl2.json`. Original (pre-rescope) version: `prep-PL-flags-ep2-4.md.2026-11-30.bak`.
+
+## Global (all episodes)
+- "40" after a day/month read as year 1940; month written as a word ("1 luty 1940 r.", "1 Maj", "1 Czerwiec", "1 lipiec", "2 lipiec") kept nominative: "pierwszy luty..." OK, or "pierwszego lutego"?
+  Examples: see the date headings in any script, e.g. `03-South-to-the-Vaucluse/script-PL.txt` (lines with "1 luty"), `06-Behind-the-Wire/script-PL.txt`.
+- Brackets/gaps: none in Ep2 pages (Ep3-4 gaps are listed under their episodes).
+- pronunciation watchlist (v2 sections) adds only the corrections-pl.tsv spellings, applied; no other respells proposed.
+
+## Episode 2: Winter Quarters (pages 2-3 → 2-15)
+- 2-6: "z plut. żandarm. zamkowej" read "z plutonu żandarmerii zamkowej"; "plut. zaw." as "plutonowy zawodowy" - OK?
+  Original page scans: [2-6](../Images/2-6.jpg)
+  Context (script-PL.txt): [02 L59](02-Winter-Quarters/script-PL.txt#L59)
+- A: OK
+- 2-7 photo captions ("Stoją od lewej ..."): expanded (kpr.->kapral, bomb.->bombardier); are captions narrated at all?
+  Original page scans: [2-7](../Images/2-7.jpg)
+  Context (script-PL.txt): [02 L69](02-Winter-Quarters/script-PL.txt#L69), [02 L73](02-Winter-Quarters/script-PL.txt#L73), [02 L77](02-Winter-Quarters/script-PL.txt#L77)
+- A: Captions to photos should be voiced, and should be in subtitles. 
+- Times: 2-7 22³⁰, 2-15 7³⁰ 14⁴⁵, 2-18 3³⁰ 4¹⁵, 2-9 "7-45", 2-11 "20-30": "dwudziestej drugiej trzydzieści" style, or "wpół do ..."?
+  Original page scans: [2-7](../Images/2-7.jpg), [2-15](../Images/2-15.jpg), [2-18](../Images/2-18.jpg), [2-9](../Images/2-9.jpg), [2-11](../Images/2-11.jpg)
+  Context (script-PL.txt): [02 L81](02-Winter-Quarters/script-PL.txt#L81), [03 L11](03-South-to-the-Vaucluse/script-PL.txt#L11), [03 L55](03-South-to-the-Vaucluse/script-PL.txt#L55), [02 L99](02-Winter-Quarters/script-PL.txt#L99), [02 L137](02-Winter-Quarters/script-PL.txt#L137)
+- A: Prefer the literal (additive) time over reductive time. "Trzecia trzydzesci" over "wpol do"
+- 2-11 caption "fot. Bożenko" -> "fotografował Bożenko"; OK or "fotografia Bożenki"?
+  Original page scans: [2-11](../Images/2-11.jpg)
+  Context (script-PL.txt): [02 L91](02-Winter-Quarters/script-PL.txt#L91), [02 L139](02-Winter-Quarters/script-PL.txt#L139)
+- A: "fotografował Bożenko"
+- 2-11/2-12 "w sile 15 | dywizji" (page break): "piętnastu dywizji" OK?
+  Original page scans: [2-11](../Images/2-11.jpg), [2-12](../Images/2-12.jpg)
+  Context (script-PL.txt): [02 L141](02-Winter-Quarters/script-PL.txt#L141)
+- A: OK
+- 2-15 "Ireny C." / "Irenki C." (2-15, 2-20, 2-21): initial left as written; narrate "Ce" or drop?
+  Original page scans: [2-15](../Images/2-15.jpg), [2-20](../Images/2-20.jpg), [2-21](../Images/2-21.jpg)
+  Context (script-PL.txt): [02 L103](02-Winter-Quarters/script-PL.txt#L103), [02 L115](02-Winter-Quarters/script-PL.txt#L115), [02 L194](02-Winter-Quarters/script-PL.txt#L194), [03 L63](03-South-to-the-Vaucluse/script-PL.txt#L63), [03 L79](03-South-to-the-Vaucluse/script-PL.txt#L79), [03 L99](03-South-to-the-Vaucluse/script-PL.txt#L99)
+- A: Narrate "Ce". It's the first letter of the surname. 
+
+## Episode 3: South to the Vaucluse (pages 2-15 → 2-28)
+- 2-20 end: lone "10" after "piszę do por." - stray page number, not decided.
+  Original page scans: [2-20](../Images/2-20.jpg)
+  Context (script-PL.txt): [03 L95](03-South-to-the-Vaucluse/script-PL.txt#L95)
+- A: It's stray. Ignore and keep the preceding and following sentences together. 
+- 2-17 "do 2131km": unclear; chose literal "dwóch tysięcy stu trzydziestu jeden kilometrów". What is it?
+  Original page scans: [2-17](../Images/2-17.jpg)
+  Context (script-PL.txt): [03 L43](03-South-to-the-Vaucluse/script-PL.txt#L43)
+- A: The preceding words indicate leaving for St. Cecile, so the number seems to indicate the distance of travel to be undertaken. 
+- 2-17 "Rano komp. Poszła" -> "kompania poszła"; "odległej 2 km" -> "dwa kilometry" OK?
+  Original page scans: [2-17](../Images/2-17.jpg)
+  Context (script-PL.txt): [03 L37](03-South-to-the-Vaucluse/script-PL.txt#L37), [03 L31](03-South-to-the-Vaucluse/script-PL.txt#L31)
+- A: OK.
+- 2-19 "jako nadterm." -> "nadterminowego"; 2-20 "mianowany kpr." -> "kapralem" OK?
+  Original page scans: [2-19](../Images/2-19.jpg), [2-20](../Images/2-20.jpg)
+  Context (script-PL.txt): [03 L59](03-South-to-the-Vaucluse/script-PL.txt#L59), [03 L79](03-South-to-the-Vaucluse/script-PL.txt#L79)
+- A: Seems OK. 
+- 2-21 "dodatek P.A.T." -> "Pe A Te" (Pathé newsreel?); 2-21 ends mid-sentence "z kpr z mojej" (continues 2-22, Ep3).
+  Original page scans: [2-21](../Images/2-21.jpg), [2-22](../Images/2-22.jpg)
+  Context (script-PL.txt): [03 L105](03-South-to-the-Vaucluse/script-PL.txt#L105), [03 L117](03-South-to-the-Vaucluse/script-PL.txt#L117)
+- "Pe-A Te" seems right. 
+- Stray page numbers, not decided: 2-24 "12", 2-26 "13", 2-28 "14", 2-30 "15", 2-36 "18".
+  Original page scans: [2-24](../Images/2-24.jpg), [2-26](../Images/2-26.jpg), [2-28](../Images/2-28.jpg), [2-30](../Images/2-30.jpg), [2-36](../Images/2-36.jpg)
+  Context (script-PL.txt): [03 L183](03-South-to-the-Vaucluse/script-PL.txt#L183), [03 L221](03-South-to-the-Vaucluse/script-PL.txt#L221), [04 L11](04-The-Storm-Breaks/script-PL.txt#L11), [04 L52](04-The-Storm-Breaks/script-PL.txt#L52)
+- A: These all seem like stray page numbers. Ignore - but verify against coresponsing Notebook 1 pages for the relevant dates. 
+- Gaps: 2-28 "musiałem jechać do ......" ; 2-30 "Orange na k-... i pojechał" - how to narrate?
+  Original page scans: [2-28](../Images/2-28.jpg), [2-30](../Images/2-30.jpg)
+  Context (script-PL.txt): [03 L247](03-South-to-the-Vaucluse/script-PL.txt#L247), [04 L41](04-The-Storm-Breaks/script-PL.txt#L41)
+- A: I think the first ..... is intended to mean "to find a bathroom" - can we add an intentional bit of static here like a skip in the recording? The "Orange na" I suspect means finding a prostitute. Another bit of static to cover up the break in the narrative should be fine. 
+- 2-22 starts mid-sentence ("kompanii robimy Auto Stop") - whole page kept in Ep3 as assigned.
+  Original page scans: [2-22](../Images/2-22.jpg)
+  Context (script-PL.txt): [03 L117](03-South-to-the-Vaucluse/script-PL.txt#L117)
+- A: The scene should start at the beginning of that sentence. 
+- 2-22 "o godz. 2430" (superscript lost): "dwudziestej czwartej trzydzieści" or 2:30?; 2-31 "21⁴⁵" read "dwudziestej pierwszej czterdzieści pięć".
+  Original page scans: [2-22](../Images/2-22.jpg), [2-31](../Images/2-31.jpg)
+  Context (script-PL.txt): [03 L123](03-South-to-the-Vaucluse/script-PL.txt#L123), [04 L59](04-The-Storm-Breaks/script-PL.txt#L59)
+- A: 24:30 is what it says on 25 II 40, this is 30 past midnight, and an understandable disambiguation of the specific time in place of zero-thirty. On 2 Maj 1940 it is 21:45, or 9:54 PM. Let's keep to military time unless it is otherwise indicated. . 
+- "Ste/S-te Cecile" -> "Sainte Cecile" (2-22, 2-28, 2-30 struck-through "St̶e̶", 2-36): OK?
+  Original page scans: [2-22](../Images/2-22.jpg), [2-28](../Images/2-28.jpg), [2-30](../Images/2-30.jpg), [2-36](../Images/2-36.jpg)
+  Context (script-PL.txt): [03 L53](03-South-to-the-Vaucluse/script-PL.txt#L53), [03 L117](03-South-to-the-Vaucluse/script-PL.txt#L117), [03 L123](03-South-to-the-Vaucluse/script-PL.txt#L123)
+- A: Seems correct. 
+- 2-23 "po 5 miesięcznej przerwie" -> "pięciomiesięcznej"; "podoficera służb. komp." -> "służbowego kompanii" OK?
+  Original page scans: [2-23](../Images/2-23.jpg)
+  Context (script-PL.txt): [03 L133](03-South-to-the-Vaucluse/script-PL.txt#L133)
+- A: OK! Well done!
+- 2-27 "kwatery 23", 2-28 "kw. 46": cardinal "dwadzieścia trzy"/"czterdzieści sześć" (like H-barracks) or ordinal; "kw." = "kwaterze"?
+  Original page scans: [2-27](../Images/2-27.jpg), [2-28](../Images/2-28.jpg)
+  Context (script-PL.txt): [03 L223](03-South-to-the-Vaucluse/script-PL.txt#L223), [04 L7](04-The-Storm-Breaks/script-PL.txt#L7)
+- A: "Kwaterze" for the S4 (27/III/Tuesday)
+- 2-26 "Zyrkiewicz" kept (not in corrections); "Harbowski" -> "Habowski" applied.
+  Original page scans: [2-26](../Images/2-26.jpg)
+  Context (script-PL.txt): [03 L209](03-South-to-the-Vaucluse/script-PL.txt#L209)
+- A: "Zyr-Kiev-itch"
+
+## Episode 4: The Storm Breaks (pages 2-28 → 2-39)
+- 2-29 "mjst Haze" -> "majster Haze" (guess); 2-29 "Lagarde Paol." left as written - expand (Paréol)?
+  Original page scans: [2-29](../Images/2-29.jpg)
+  Context (script-PL.txt): [04 L13](04-The-Storm-Breaks/script-PL.txt#L13), [04 L28](04-The-Storm-Breaks/script-PL.txt#L28)
+- A: Both seem OK. 
+- 2-30 "czołg nr 68086": one number "sześćdziesiąt osiem tysięcy osiemdziesiąt sześć" or digit by digit?
+  Original page scans: [2-30](../Images/2-30.jpg)
+  Context (script-PL.txt): [04 L47](04-The-Storm-Breaks/script-PL.txt#L47)
+- A: Digit by digit, or 68-0-86
+- Stray page numbers, not decided: 2-37 "19", 2-50 "25".
+  Original page scans: [2-37](../Images/2-37.jpg), [2-50](../Images/2-50.jpg)
+  Context (script-PL.txt): [04 L127](04-The-Storm-Breaks/script-PL.txt#L127)
+- A: 19 is stray. Looks like before the 19 there is also a stray 18, as part of the date "18 17 V 40 Piatek", so ignore that 18, and the lone 19. The lone 25 should also be ignored. 
+
+## Episode 5: The Fall of France (pages 2-40 → 2-51)
+- 2-41 "kpł." (3x) read as "kapitan" (company commander); alternative "kapłan" - which?
+  Original page scans: [2-41](../Images/2-41.jpg)
+  Context (script-PL.txt): [05 L20](05-The-Fall-of-France/script-PL.txt#L20)
+- A: "kapłan"/chaplain". 
+- 2-42 "spowiedzi 10 Br. Kaw. panc." -> dative "dziesiątej Brygadzie Kawalerii Pancernej" OK?
+  Original page scans: [2-42](../Images/2-42.jpg)
+  Context (script-PL.txt): [05 L29](05-The-Fall-of-France/script-PL.txt#L29)
+- A: OK, nicely done!
+- 2-43 "na odcinku 30 km 1 kmp." -> "trzydziestu kilometrów pierwszej kompanii" (source elliptical) OK?
+  Original page scans: [2-43](../Images/2-43.jpg)
+  Context (script-PL.txt): [05 L42](05-The-Fall-of-France/script-PL.txt#L42)
+- A: - In standard military doctrine, a single infantry company (_kompania_, ~100–150 men) normally defends a front of only **1 to 1.5 km**. By writing _"na odcinku 30 km 1 kmp"_, the author is emphasizing how **severely undermanned and stretched thin** they were—tasking a single company with holding a 30-kilometer stretch of front around the city.
+- 2-43 "S<sup>te</sup> Just pod S<sup>te</sup>Etienne" -> "Saint Just pod Saint Etienne" (proposal); 2-44 "S<sup>u</sup> Cecile" -> "Sainte Cecile".
+  Original page scans: [2-43](../Images/2-43.jpg), [2-44](../Images/2-44.jpg)
+  Context (script-PL.txt): [05 L43](05-The-Fall-of-France/script-PL.txt#L43), [05 L50](05-The-Fall-of-France/script-PL.txt#L50)
+- A: Saint Justine, it must be a smaller location near St. Etienne
+- 2-44 "za godz. jedziemy" (no number) -> "za godzinę"; "pod zabur ros." -> "zabur rosyjski" (slip kept).
+  Original page scans: [2-44](../Images/2-44.jpg)
+  Context (script-PL.txt): [05 L48](05-The-Fall-of-France/script-PL.txt#L48), [05 L49](05-The-Fall-of-France/script-PL.txt#L49)
+- A: both seem correct. 
+- 2-45 two entries dated "25 VI 40" (Wtorek and Środa): both read "dwudziestego piątego"; second perhaps 26 VI?
+  Original page scans: [2-45](../Images/2-45.jpg)
+  Context (script-PL.txt): [05 L54](05-The-Fall-of-France/script-PL.txt#L54), [05 L57](05-The-Fall-of-France/script-PL.txt#L57)
+- A: Yes, these seem to be in the original this way. Let's keep as per the original. 
+- 2-46 "¾" -> "trzy czwarte"; "O.P.R." -> "O Pe Er" (meaning?); "(zaw. broni)" -> "zawieszenia broni".
+  Original page scans: [2-46](../Images/2-46.jpg)
+  Context (script-PL.txt): [05 L64](05-The-Fall-of-France/script-PL.txt#L64), [05 L69](05-The-Fall-of-France/script-PL.txt#L69)
+- A: Keep it as "Oh, Pee, Arr", it's probably some sort of shorthand for disciplinary labor for the entire company due to the misbehavior of several soldiers. 
+- 2-47 "10³⁰" -> "dziesiątej trzydzieści"; "O godz. 9 | załadowaliśmy" (page break) -> "godzinie dziewiątej".
+  Original page scans: [2-47](../Images/2-47.jpg)
+  Context (script-PL.txt): [05 L80](05-The-Fall-of-France/script-PL.txt#L80)
+- A: "godzinie dziewiątej" is correct.
+- 2-49 "Sodecki" -> "Sadecki" (corrections); "1 p. skarpet" -> "jednej pary skarpet"; 2-50 "½ cm" -> "pół centymetra".
+  Original page scans: [2-49](../Images/2-49.jpg), [2-50](../Images/2-50.jpg)
+  Context (script-PL.txt): [05 L92](05-The-Fall-of-France/script-PL.txt#L92), [05 L97](05-The-Fall-of-France/script-PL.txt#L97)
+- A: Agreed.

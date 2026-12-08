@@ -1,0 +1,294 @@
+[
+    {
+        "chunk_id":  "e02en000",
+        "also_chunks":  [
+                            "e02en001",
+                            "e02en010",
+                            "e02en011",
+                            "e02en128"
+                        ],
+        "cue":  "Coetquidan camp overview / entrance sign",
+        "type":  "archival-photo",
+        "have":  "Episodes\\01-Invasion-and-Flight\\images\\archival\\coetquidan-camp-general-view-NAC-18-239.jpg",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Camp_de_Coetquidan_-_napis_przy_wej%C5%9Bciu_do_obozu_NAC_18-238-22.jpg",
+        "licence":  "Public domain per Commons (NAC, C. Datka); confirm on szukajwarchiwach",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e02en000",
+        "also_chunks":  [
+                            "e02en013",
+                            "e02en028",
+                            "e02en060",
+                            "e02en115",
+                            "e02en130"
+                        ],
+        "cue":  "Locator map: Coetquidan, Guer, Comblessac, Campeneac, Augan, Rennes, Angers, Paris",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "build own map from Natural Earth (public domain) or OSM (attribution)",
+        "licence":  "Natural Earth PD / OSM ODbL",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e02en002",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Transport from Belgium welcomed by band; Polish soldiers in France",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L1__Zolnierze-Wojska-Polskiego-we-Francji-Czeslaw-Datka-NAC-18-245-1.jpg (thumb)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Zolnierze_Wojska_Polskiego_we_Francji_-_Czeslaw_Datka_-_NAC_18-245-1.jpg",
+        "licence":  "Public domain per Commons (NAC); date only Oct 1939-Apr 1940",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e02en007",
+        "also_chunks":  [
+                            "e02en008",
+                            "e02en120"
+                        ],
+        "cue":  "High Mass in camp church, band concert on the square (17 Dec); Polish priest Mass (21 Jan)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief A: NAC Datka series / audiovis.nac.gov.pl",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e02en014",
+        "also_chunks":  [
+                            "e02en015",
+                            "e02en016"
+                        ],
+        "cue":  "Christmas Eve 1939: Raczkiewicz portrait for nativity play before the President",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief B: Commons Category Wladyslaw Raczkiewicz (not opened)",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e02en015",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Sikorski among soldiers of Polish Army in France (visit to camp)",
+        "type":  "archival-photo",
+        "have":  "Episodes\\01-Invasion-and-Flight\\images\\archival\\sikorski-visit-coetquidan-camp-NAC-18-242.jpg (visit date not confirmed as Christmas)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_Sikorski_among_soldiers_of_Polish_Army_in_France,_1940.jpg",
+        "licence":  "Commons: public domain (claimed), unknown author, before May 1940; verify",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e02en017",
+        "also_chunks":  [
+                            "e02en018",
+                            "e02en019"
+                        ],
+        "cue":  "Christmas Eve supper: sprats, fish, army kitchen",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L9__Auguste-Mallet-cuisinier-aux-armees-janvier-1940.jpg (thumb)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Auguste_Mallet_cuisinier_aux_arm%C3%A9es,_janvier_1940.jpg",
+        "licence":  "Public domain per Commons; French army origin, provenance not verified",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e02en020",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Performance with French soldiers and artists from Paris Radio",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief C: Radio-Paris / Polish radio Dec 1939",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e02en022",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Transport from Romania; Bucharest acquaintance",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Bratianu_si_Magheru2.jpg",
+        "licence":  "Public domain per Commons (Image-Candidates.md, read 2026-12-05); reuse of Ep1 candidate",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e02en036",
+        "also_chunks":  [
+                            "e02en067",
+                            "e02en076",
+                            "e02en078"
+                        ],
+        "cue":  "Castle gendarmes / Castle Company, his home unit",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Narcyz_Witczak-Witaczy%C5%84ski_-_Oddzia%C5%82_Przyboczny_na_placu_Zamkowym_(107-960-3).jpg",
+        "licence":  "Public domain per Commons (NAC 107-960-3, 1926-29); caption must say predecessor unit",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e02en037",
+        "also_chunks":  [
+                            "e02en038",
+                            "e02en099",
+                            "e02en104"
+                        ],
+        "cue":  "Transfer to Armoured Forces Battalion; Renault armoured carriers",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L3__Ciagniki-opancerzone-Renault-UE-1931-Wojska-Polskiego-we-Francji-NAC-18-252-2.jpg (thumb)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Ciagniki_opancerzone_Renault_UE_1931_Wojska_Polskiego_we_Francji_NAC_18-252-2.jpg",
+        "licence":  "Public domain per Commons (NAC, C. Datka)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e02en054",
+        "also_chunks":  [
+                            "e02en055",
+                            "e02en056",
+                            "e02en058",
+                            "e02en059",
+                            "e02en060"
+                        ],
+        "cue":  "Nativity play tour to villages; manor house; Guer; Comblessac school",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief D: Commons photos Guer / Comblessac / Brittany manor",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e02en064",
+        "also_chunks":  [
+                            "e02en065",
+                            "e02en126"
+                        ],
+        "cue":  "Morning exercises: Polish infantry drill with MAS 36 rifles",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\L3__Cwiczenia-piechoty-polskiej-we-Francji-zolnierze-z-karabinami-MAS-36-NAC-18-250-.jpg",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Cwiczenia_piechoty_polskiej_we_Francji_-_zolnierze_z_karabinami_MAS_36_NAC_18-250-17.jpg",
+        "licence":  "Public domain per Commons (NAC 18-250-17)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e02en073",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Camp newsletter picture of nativity play before President",
+        "type":  "document",
+        "have":  "Archival-Images\\nb1\\crops\\s033_W_i1.jpg (already used at e02en015)",
+        "candidate_url":  null,
+        "licence":  "family material; check newspaper publisher rights",
+        "risk":  "none",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e02en084",
+        "also_chunks":  [
+                            "e02en086"
+                        ],
+        "cue":  "Plane crash at Campeneac bridge: French trainer aircraft (generic stand-in)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief D: generic French trainer 1940 (Commons)",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e02en095",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Rumour Germans attacked Holland; 15 divisions; Mechelen incident context",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "own map; footage NEED-AGENT brief E (Open Beelden / Universal Newsreel Jan 1940)",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e02en097",
+        "also_chunks":  [
+                            "e02en103"
+                        ],
+        "cue":  "First snow, frost, coal shortage; winter army scenes Jan 1940",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\CTX__French-D2-tank-January-1940-01.jpg (thumb); CTX__25mm-antitank-gun-in-French-service-January-1940.jpg (thumb)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:French_D2_tank,_January_1940_01.jpg",
+        "licence":  "Public domain per Commons; verify snow visible",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e02en102",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "French artillery on range; old-type French tanks (Renault FT)",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L3__Szkolenie-polskiej-artylerii-we-Francji-zaprzeg-z-armata-75-mm-Schneider-NAC-18-.jpg; thumbs\\L7__Chars-Renault-FT-du-29e-bataillon-de-chars-de-combat-septembre-1939.jpg (thumbs)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Chars_Renault_FT_du_29e_bataillon_de_chars_de_combat,_septembre_1939.jpg",
+        "licence":  "Public domain per Commons; manifest.csv vs credits.csv disagree on whether fetched",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e02en126",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Flags raised before exercises",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L9__Drapeau-du-5e-genie-lors-d-une-prise-d-arme-janvier-1940.jpg (thumb)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Drapeau_du_5e_g%C3%A9nie_lors_d%27une_prise_d%27arme_-_janvier_1940.jpg",
+        "licence":  "Public domain per Commons; French unit",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e02en115",
+        "also_chunks":  [
+                            "e02en116"
+                        ],
+        "cue":  "Campeneac billet: enormous hall with medieval fireplace (possible Chateau de Trecesson - unverified inference)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief D: Commons Chateau de Trecesson / Campeneac",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e02en013",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Angers (seat of Polish government in exile)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "optional modern Commons photo or map pin",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  3
+    }
+]

@@ -1,0 +1,3392 @@
+{
+ "episode": 2,
+ "lang": "en",
+ "version": "v11",
+ "generated": "2026-12-08",
+ "total_seconds": 1463.3,
+ "opener": 43.0,
+ "speech_starts": 45.0,
+ "credits_start": 1448.3,
+ "alignment_ratio_original": 0.915,
+ "chunks": [
+  {
+   "id": "e02en000",
+   "index": 0,
+   "lang": "en",
+   "paragraph": 0,
+   "audio_start": 0,
+   "audio_end": 13.34,
+   "master_start": 45.0,
+   "master_end": 58.34,
+   "original": "December 15, 1939. Warrant Officer Czapiński caught the first louse. I enrolled in the drama circle and was given the role of Kacper, one of the Three Kings.",
+   "source_pl_approx": "15/XII/1939. Chorąży Czapiński złapał pierwszą wszę. Zapisuję się do kółka dramatycznego i otrzymuję rolę Kacpra, jednego z Trzech Króli.",
+   "spoken": "December fifteenth, nineteen thirty-nine. Warrant Officer Czapiński caught the first louse. Eye enrolled in the drama circle and was given the role of Kacper, one of the Three Kings.",
+   "respellings": [
+    "15 1939 → fifteenth nineteen thirty nine"
+   ],
+   "heard": "December 15, 1939. Warrant officer Czapinski caught the first louse. I enrolled in the drama circle and was given the role of Casper, one of the three kings.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107000,
+   "on_screen": [
+    {
+     "t": 45.0,
+     "state": "avatar → journal transition"
+    },
+    {
+     "t": 47.2,
+     "state": "avatar + journal 13R"
+    },
+    {
+     "t": 51.0,
+     "state": "avatar + journal 13R + title lower-third"
+    }
+   ]
+  },
+  {
+   "id": "e02en001",
+   "index": 1,
+   "lang": "en",
+   "paragraph": 0,
+   "audio_start": 14.04,
+   "audio_end": 18.42,
+   "master_start": 59.04,
+   "master_end": 63.42,
+   "original": "Walczak got hold of a bottle of delicious wine from somewhere.",
+   "source_pl_approx": "Zapisuję się do kółka dramatycznego i otrzymuję rolę Kacpra, jednego z Trzech Króli. Walczak skądś zdobywa butelkę pysznego wina.",
+   "spoken": "Walczak got hold of a bottle of delicious wine from somewhere.",
+   "respellings": [],
+   "heard": "Valchak got hold of a bottle of delicious wine from somewhere.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107001,
+   "on_screen": [
+    {
+     "t": 59.04,
+     "state": "avatar + journal 13R + title lower-third"
+    },
+    {
+     "t": 61.0,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en002",
+   "index": 2,
+   "lang": "en",
+   "paragraph": 1,
+   "audio_start": 19.52,
+   "audio_end": 27.95,
+   "master_start": 64.52,
+   "master_end": 72.95,
+   "original": "December 16. A transport arrives from Belgium (about 150 men); we welcome them with a band.",
+   "source_pl_approx": "16.XII. Przybywa transport z Belgii (około 150 ludzi) witamy orkiestrą. Otrzymuję zaproszenie na święta do Lilie od jakiegoś p. Budynka Stanisława którego przypadkowo spotkałem w kafeice i po pijanemu podałem mu adres.",
+   "spoken": "December sixteenth. A transport arrives from Belgium, about one hundred fifty men,; we welcome them with a band.",
+   "respellings": [
+    "16 → sixteenth",
+    "150 → one hundred fifty"
+   ],
+   "heard": "December 16th. A transport arrives from Belgium, about 150 men. We welcome them with a band.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107002,
+   "on_screen": [
+    {
+     "t": 64.52,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en003",
+   "index": 3,
+   "lang": "en",
+   "paragraph": 1,
+   "audio_start": 28.65,
+   "audio_end": 42.81,
+   "master_start": 73.65,
+   "master_end": 87.81,
+   "original": "I receive an invitation to spend the holidays in Lille from a certain Mr. Stanisław Budynek, whom I happened to meet in a café and, while drunk, gave him my address. I don't know what to do.",
+   "source_pl_approx": "Budynka Stanisława którego przypadkowo spotkałem w kafeice i po pijanemu podałem mu adres. Nie wiem co mam zrobić. ¶ Na zebraniu kółka dramatycznego zmieniono mi rolę na Baltazara.",
+   "spoken": "Eye receive an invitation to spend the holidays in Lille from a certain Mister Stanisław Budynek, whom eye happened to meet in a café and, while drunk, gave him my address. Eye don't know what to do.",
+   "respellings": [
+    "Mr → Mister"
+   ],
+   "heard": "I receive an invitation to spend the holidays in Lille from a certain Mr. Stanislaw Budynek, whom I happened to meet in a cafe and, while drunk, gave him my address. I don't know what to do.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107003,
+   "on_screen": [
+    {
+     "t": 73.65,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en004",
+   "index": 4,
+   "lang": "en",
+   "paragraph": 2,
+   "audio_start": 43.91,
+   "audio_end": 47.86,
+   "master_start": 88.91,
+   "master_end": 92.86,
+   "original": "At the drama circle meeting my role was changed to Balthazar.",
+   "source_pl_approx": "Na zebraniu kółka dramatycznego zmieniono mi rolę na Baltazara.",
+   "spoken": "At the drama circle meeting my role was changed to Balthazar.",
+   "respellings": [],
+   "heard": "At the drama circle meeting my role was changed to Baltazar.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107004,
+   "on_screen": [
+    {
+     "t": 88.91,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en005",
+   "index": 5,
+   "lang": "en",
+   "paragraph": 3,
+   "audio_start": 48.96,
+   "audio_end": 60.01,
+   "master_start": 93.96,
+   "master_end": 105.01,
+   "original": "I wrote back to Mr. Budynek that I would not be coming for the holidays. We arranged ourselves a magnificent bath in little tubs used for carrying coal.",
+   "source_pl_approx": "Na zebraniu kółka dramatycznego zmieniono mi rolę na Baltazara. ¶ Odpisałem p. Budynkowi że na święta nie pojadę. Urządziliśmy sobie wspaniałą kąpiel w wanienkach od noszenia węgla.",
+   "spoken": "Eye wrote back to Mister Budynek that eye would not be coming for the holidays. We arranged ourselves a magnificent bath in little tubs used for carrying coal.",
+   "respellings": [
+    "Mr → Mister"
+   ],
+   "heard": "I wrote back to Mr. Budinek that I would not be coming for the holidays. We arranged ourselves a magnificent bath in little tubs used for carrying coal.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107005,
+   "on_screen": [
+    {
+     "t": 93.96,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en006",
+   "index": 6,
+   "lang": "en",
+   "paragraph": 3,
+   "audio_start": 60.71,
+   "audio_end": 64.3,
+   "master_start": 105.71,
+   "master_end": 109.3,
+   "original": "Second Lieutenant Łowczowski lent me 50 francs.",
+   "source_pl_approx": "Urządziliśmy sobie wspaniałą kąpiel w wanienkach od noszenia węgla. Pan ppor. Łowczowski pożyczył mi 50 franków.",
+   "spoken": "Second Lieutenant Łowczowski lent me fifty francs.",
+   "respellings": [
+    "50 → fifty"
+   ],
+   "heard": "2nd Lieutenant Wawczowski land me 50 francs.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107208,
+   "on_screen": [
+    {
+     "t": 105.71,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en007",
+   "index": 7,
+   "lang": "en",
+   "paragraph": 4,
+   "audio_start": 65.4,
+   "audio_end": 76.79,
+   "master_start": 110.4,
+   "master_end": 121.79,
+   "original": "December 17, Sunday ¶ I got up in good spirits, singing. I was at High Mass in church. The band played and the priest gave an uplifting sermon.",
+   "source_pl_approx": "17 XII Niedziela ¶ Wstałem w dobrym humorze ze śpiewem. Byłem w kościele na sumie. Grała orkiestra i ksiądz wygłosił podniosłe kazanie.",
+   "spoken": "December seventeenth, Sunday. Eye got up in good spirits, singing. Eye was at High Mass in church. The band played and the priest gave an uplifting sermon.",
+   "respellings": [
+    "17 → seventeenth"
+   ],
+   "heard": "December 17th Sunday, I got up in good spirits, singing. I was at high mass in church. The band played and the priest gave an uplifting sermon.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107108,
+   "on_screen": [
+    {
+     "t": 110.4,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en008",
+   "index": 8,
+   "lang": "en",
+   "paragraph": 4,
+   "audio_start": 77.49,
+   "audio_end": 91.2,
+   "master_start": 122.49,
+   "master_end": 136.2,
+   "original": "After the service the band gave a concert on the square. In the afternoon Gołębiowski and Szpak visited me, not counting the regular guests, Corporal Pawłowski and Corporal Matyjasik.",
+   "source_pl_approx": "Grała orkiestra i ksiądz wygłosił podniosłe kazanie. Po nabożeństwie orkiestra koncertowała na placu. Po południu odwiedził mnie Gołębiowski i Szpak nie licząc stałych gości plut. Pawłowskiego i Matyjasika.",
+   "spoken": "After the service the band gave a concert on the square. In the afternoon Gołębiowski and Szpak visited me, not counting the regular guests, Corporal Pawłowski and Corporal Matyjasik.",
+   "respellings": [],
+   "heard": "After the service the band gave a concert on the square. In the afternoon Gołębiowski and Szpak visited me, not counting the regular guests, Corporal Pawłowski and Corporal Matyjaszczik.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107008,
+   "on_screen": [
+    {
+     "t": 122.49,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en009",
+   "index": 9,
+   "lang": "en",
+   "paragraph": 4,
+   "audio_start": 91.9,
+   "audio_end": 106.7,
+   "master_start": 136.9,
+   "master_end": 151.7,
+   "original": "There was also another corporal whose surname I don't know, a sailor, a solid fellow. We had food and drink beyond counting. The frost was quite severe and our coal ration was greatly reduced.",
+   "source_pl_approx": "Pawłowskiego i Matyjasika. Był jeszcze jeden plut. którego nazwiska nie znam marynarz równy chłop. Żarcia i picia mamy bez liku. Mróz dosyć duży a węgiel nam bardzo ograniczyli.",
+   "spoken": "There was also another corporal whose surname eye don't know, a sailor, a solid fellow. We had food and drink beyond counting. The frost was quite severe and our coal ration was greatly reduced.",
+   "respellings": [],
+   "heard": "There was also another corporal whose surname I don't know. A sailor, a solid fellow. We had food and drink beyond counting. The frost was quite severe, and our coal ration was greatly reduced.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107009,
+   "on_screen": [
+    {
+     "t": 136.9,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en010",
+   "index": 10,
+   "lang": "en",
+   "paragraph": 5,
+   "audio_start": 107.8,
+   "audio_end": 113.45,
+   "master_start": 152.8,
+   "master_end": 158.45,
+   "original": "December 18, Monday ¶ A transport of about 1000 men arrived.",
+   "source_pl_approx": "18 XII Poniedziałek ¶ Przyszedł transport około 1000 ludzi.",
+   "spoken": "December eighteenth, Monday. A transport of about a thousand men arrived.",
+   "respellings": [
+    "18 → eighteenth",
+    "1000 → a thousand"
+   ],
+   "heard": "December 18th, Monday. A transport of about a thousand men arrived.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 108569,
+   "on_screen": [
+    {
+     "t": 152.8,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en011",
+   "index": 11,
+   "lang": "en",
+   "paragraph": 6,
+   "audio_start": 114.55,
+   "audio_end": 131.77,
+   "master_start": 159.55,
+   "master_end": 176.77,
+   "original": "I took charge of 3 barracks in the H.81 area, ¶ 79, 77. Besides, my godmother sent me a package containing a sweater, a wool scarf, socks, gloves, chocolate, and cigarettes.",
+   "source_pl_approx": "Objąłem 3 baraki w rejonie H.81, ¶ 79, 77. Pozatem chrzestna mama przysłała mi paczkę która zawierała sfetr, szal wełniany skarpetki rękawiczki czekoladę i papierosy.",
+   "spoken": "I took charge of three barracks in area H:81, 79 and 77. Besides, my godmother sent me a package containing a sweater, a wool scarf, socks, gloves, chocolate, and cigarettes.",
+   "respellings": [
+    "3 → three",
+    "the → area",
+    "area → ∅",
+    "∅ → and"
+   ],
+   "heard": "I took charge of three barracks in area H, 81, 79 and 77. Besides, my godmother sent me a package containing a sweater, a wool scarf, socks, gloves, chocolate and cigarettes.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 108625,
+   "on_screen": [
+    {
+     "t": 159.55,
+     "state": "avatar + journal 13R"
+    }
+   ]
+  },
+  {
+   "id": "e02en012",
+   "index": 12,
+   "lang": "en",
+   "paragraph": 7,
+   "audio_start": 132.87,
+   "audio_end": 144.87,
+   "master_start": 177.87,
+   "master_end": 189.87,
+   "original": "December 19, 1939, Tuesday ¶ I received a package from one of the conscripts, from the Polish Women's Circle, from Mrs. Marja Wojciechowska.",
+   "source_pl_approx": "19 XII Wtorek ¶ Dostałem paczkę od jednego z poborowych z koła polek od pani Wojciechowskiej Marji.",
+   "spoken": "December nineteenth, nineteen thirty-nine, Tuesday. Eye received a package from one of the conscripts, from the Polish Women's Circle, from Missus Marja Wojciechowska.",
+   "respellings": [
+    "19 1939 → nineteenth nineteen thirty nine",
+    "Mrs → Missus"
+   ],
+   "heard": "December 19, 1939 Tuesday. I received a package from one of the conscripts from the Polish Women's Circle from Mrs. Maria Wojciechowska.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107012,
+   "on_screen": [
+    {
+     "t": 177.87,
+     "state": "avatar + journal 13R"
+    },
+    {
+     "t": 180.38,
+     "state": "avatar + journal 14L"
+    }
+   ]
+  },
+  {
+   "id": "e02en013",
+   "index": 13,
+   "lang": "en",
+   "paragraph": 8,
+   "audio_start": 145.97,
+   "audio_end": 160.21,
+   "master_start": 190.97,
+   "master_end": 205.21,
+   "original": "December 20, 21, 22, 1939. Nothing important to note. We go to rehearsals at the cinema. Pawłowski and Matyjasek left for Angers.",
+   "source_pl_approx": "20, 21, 22 XII Nic ważnego do zanotowania. Chodzimy na pruby do kina. Pawłowski i Matyjasek wyjechali do Angers.",
+   "spoken": "December twentieth, twenty-one, twenty-two, nineteen thirty-nine. Nothing important to note. We go to rehearsals at the cinema. Pawłowski and Matyjasek left for Ahn-zhay.",
+   "respellings": [
+    "20 21 22 1939 → twentieth twenty one twenty two nineteen thirty nine",
+    "Angers → Ahn zhay"
+   ],
+   "heard": "December 20th, 21, 22, 1939. Nothing important to note. We go to rehearsals at the cinema. Pawłowski and Matyasek left for Anzhai.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107013,
+   "on_screen": [
+    {
+     "t": 190.97,
+     "state": "avatar + journal 14L"
+    }
+   ]
+  },
+  {
+   "id": "e02en014",
+   "index": 14,
+   "lang": "en",
+   "paragraph": 9,
+   "audio_start": 161.31,
+   "audio_end": 166.45,
+   "master_start": 206.31,
+   "master_end": 211.45,
+   "original": "December 23, 1939 - Christmas Eve",
+   "source_pl_approx": "23 XII 1939 r Wigilja ¶ Odgrywamy jasełka w kasynie oficerskim w obecności",
+   "spoken": "December twenty-third, nineteen thirty-nine. Christmas Eve.",
+   "respellings": [
+    "23 1939 → twenty third nineteen thirty nine"
+   ],
+   "heard": "December 23, 1939 Christmas Eve",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 108061,
+   "on_screen": [
+    {
+     "t": 206.31,
+     "state": "journal 14L dimmed + PHOTO CARD ph4 (s018_L_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en015",
+   "index": 15,
+   "lang": "en",
+   "paragraph": 9,
+   "audio_start": 167.15,
+   "audio_end": 178.99,
+   "master_start": 212.15,
+   "master_end": 223.99,
+   "original": "We perform the nativity play (jasełka) at the officers' casino in the presence of President Raczkiewicz, General Sikorski, and members of the government; we gave them a surprise.",
+   "source_pl_approx": "23 XII 1939 r Wigilja ¶ Odgrywamy jasełka w kasynie oficerskim w obecności p. prezyd. Raczkiewicza gen. Sikorskiego z członkami rządu, zrobiliśmy im niespodziankę.",
+   "spoken": "We perform the nativity play (jasełka) at the officers' casino in the presence of President Raczkiewicz, General Shikorski, and members of the government; we gave them a surprise.",
+   "respellings": [
+    "Sikorski → Shikorski"
+   ],
+   "heard": "We performed the Nativity Play, jasełka, at the officer's casino in the presence of President Raczkiewicz, General Sikorski and members of the government. We gave them a surprise.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107015,
+   "on_screen": [
+    {
+     "t": 212.15,
+     "state": "journal 14L dimmed + PHOTO CARD ph6 (s033_W_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en016",
+   "index": 16,
+   "lang": "en",
+   "paragraph": 10,
+   "audio_start": 180.09,
+   "audio_end": 190.62,
+   "master_start": 225.09,
+   "master_end": 235.62,
+   "original": "Afterward we performed it again in the Administrative Company at the Assembly Station, and then had Christmas Eve supper standing in the recreation-room tearoom.",
+   "source_pl_approx": "Sikorskiego z członkami rządu, zrobiliśmy im niespodziankę. ¶ Następnie odrywaliśmy w Komp. Adm. na Stacji Zbornej i następnie wigilję stojąc w herbaciarni świetlicowej.",
+   "spoken": "Afterward we performed it again in the Administrative Company at the Assembly Station, and then had Christmas Eve supper standing in the recreation-room tearoom.",
+   "respellings": [],
+   "heard": "Afterward we performed it again in the administrative company at the assembly station and then had Christmas Eve supper standing in the recreation room T-room.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107016,
+   "on_screen": [
+    {
+     "t": 225.09,
+     "state": "avatar + journal 14L"
+    }
+   ]
+  },
+  {
+   "id": "e02en017",
+   "index": 17,
+   "lang": "en",
+   "paragraph": 11,
+   "audio_start": 191.72,
+   "audio_end": 199.95,
+   "master_start": 236.72,
+   "master_end": 244.95,
+   "original": "I have never had a Christmas Eve like this one - there were a few tins of sprats, potatoes, fish, and tea.",
+   "source_pl_approx": "na Stacji Zbornej i następnie wigilję stojąc w herbaciarni świetlicowej. ¶ Takiej wigilji to jeszcze nie miałem było parę pudełek szprotek i kartofle ryba i herbata.",
+   "spoken": "Eye have never had a Christmas Eve like this one - there were a few tins of sprats, potatoes, fish, and tea.",
+   "respellings": [],
+   "heard": "I have never had a Christmas Eve like this one. There were a few tins of sprouts, potatoes, fish, and tea.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107017,
+   "on_screen": [
+    {
+     "t": 236.72,
+     "state": "avatar + journal 14L"
+    }
+   ]
+  },
+  {
+   "id": "e02en018",
+   "index": 18,
+   "lang": "en",
+   "paragraph": 11,
+   "audio_start": 200.65,
+   "audio_end": 209.21,
+   "master_start": 245.65,
+   "master_end": 254.21,
+   "original": "It was a fine sight to see a colleague, dressed as the King of England, eating fish while holding it in one hand and a piece of bread in the other.",
+   "source_pl_approx": "Takiej wigilji to jeszcze nie miałem było parę pudełek szprotek i kartofle ryba i herbata. Piękny był widok jak kolega w stroju króla angielskiego jadł rybę trzymając ją w ręce a w drugiej kawał chleba. ¶ Po posiłku bo to nie można nazwać wigilją poszliśmy do kasyna podchorążych i tam odegraliśmy jasełka.",
+   "spoken": "It was a fine sight to see a colleague, dressed as the King of England, eating fish while holding it in one hand and a piece of bread in the other.",
+   "respellings": [],
+   "heard": "It was a fine sight to see a colleague, dressed as the King of England, eating fish while holding it in one hand and a piece of bread in the other.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107018,
+   "on_screen": [
+    {
+     "t": 245.65,
+     "state": "avatar + journal 14L"
+    }
+   ]
+  },
+  {
+   "id": "e02en019",
+   "index": 19,
+   "lang": "en",
+   "paragraph": 12,
+   "audio_start": 210.31,
+   "audio_end": 222.77,
+   "master_start": 255.31,
+   "master_end": 267.77,
+   "original": "After the meal - for it could hardly be called a proper Christmas Eve supper - we went to the officer cadets' casino and performed the nativity play there. At 9 o'clock I was asleep.",
+   "source_pl_approx": "Po posiłku bo to nie można nazwać wigilją poszliśmy do kasyna podchorążych i tam odegraliśmy jasełka. O godz. 9 spałem.",
+   "spoken": "After the meal - for it could hardly be called a proper Christmas Eve supper - we went to the officer cadets' casino and performed the nativity play there. At nine o'clock eye was asleep.",
+   "respellings": [
+    "9 → nine"
+   ],
+   "heard": "After the meal, for it could hardly be called a proper Christmas Eve supper, we went to the officer cadets casino and performed the nativity play there. At 9 o'clock, I was asleep.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107019,
+   "on_screen": [
+    {
+     "t": 255.31,
+     "state": "journal 14L dimmed + PHOTO CARD ph4 (s018_L_i1.jpg), avatar out"
+    },
+    {
+     "t": 260.91,
+     "state": "journal 14R dimmed + PHOTO CARD ph4 (s018_L_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en020",
+   "index": 20,
+   "lang": "en",
+   "paragraph": 13,
+   "audio_start": 223.87,
+   "audio_end": 241.82,
+   "master_start": 268.87,
+   "master_end": 286.82,
+   "original": "December 24, 1939, Sunday ¶ We are putting on a performance at the cinema at 3:30 p.m., and a second one at 8. Taking part ¶ are also French soldiers and artists who came from Paris Radio.",
+   "source_pl_approx": "24 XII 1939 Niedziela ¶ Urządzamy przedstawienie w Kinie o godz. 15³⁰ a drugie o 8. Udział ¶ biorą także francuzi żołnierze i artyści przybyli z radia paryskiego.",
+   "spoken": "December twenty-fourth, nineteen thirty-nine, Sunday. We are putting on a performance at the cinema at three thirty P M, and a second one at eight. Taking part are also French soldiers and artists who came from Paris Radio.",
+   "respellings": [
+    "24 1939 → twenty fourth nineteen thirty nine",
+    "3 30 → three thirty",
+    "8 → eight"
+   ],
+   "heard": "December 24, 1939, Sunday. We are putting on a performance at the cinema at 3.30 p.m. and a second one at 8. Taking part are also French soldiers and artists who came from Paris Radio.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107657,
+   "on_screen": [
+    {
+     "t": 268.87,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en022",
+   "index": 21,
+   "lang": "en",
+   "paragraph": 15,
+   "audio_start": 242.92,
+   "audio_end": 260.55,
+   "master_start": 287.92,
+   "master_end": 305.55,
+   "original": "December 25 - I am busy with performances all afternoon; at 10 a.m. a transport arrived from Romania, among whom was a passing acquaintance from Bucharest, I believe a doctor from the State Forests [administration",
+   "source_pl_approx": "25 XII Całe popołudnie jestem zajęty na przedstawieniach, o godz. 10 rano przybył transport z Rumunii w którym znajdował się jeden przelotny znajomy z Bukaresztu zdaje mi się że dr lasów państwowych.",
+   "spoken": "December twenty-fifth. Eye am busy with performances all afternoon. At ten in the morning a transport arrived from Romania, among whom was a passing acquaintance from Bucharest, eye believe a doctor from the State Forestry Administration.",
+   "respellings": [
+    "25 → twenty fifth",
+    "10 a m → ten in the morning",
+    "Forests → Forestry"
+   ],
+   "heard": "December 25th. I am busy with performances all afternoon. At 10 in the morning a transport arrived from Romania, among whom was a passing acquaintance from Bucharest, I believe a doctor from the State Forestry Administration.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 108504,
+   "on_screen": [
+    {
+     "t": 287.92,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en023",
+   "index": 22,
+   "lang": "en",
+   "paragraph": 16,
+   "audio_start": 261.65,
+   "audio_end": 267.74,
+   "master_start": 306.65,
+   "master_end": 312.74,
+   "original": "December 26 - Second day of the holiday, we are working.",
+   "source_pl_approx": "26 XII Drugi dzień świąt pracujemy.",
+   "spoken": "December twenty-sixth. Second day of the holiday, we are working.",
+   "respellings": [
+    "26 → twenty sixth"
+   ],
+   "heard": "December 26th. Second day of the holiday, we are working.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107161,
+   "on_screen": [
+    {
+     "t": 306.65,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en024",
+   "index": 23,
+   "lang": "en",
+   "paragraph": 17,
+   "audio_start": 268.84,
+   "audio_end": 277.6,
+   "master_start": 313.84,
+   "master_end": 322.6,
+   "original": "December 27 - Nothing important. ¶ December 28 - ditto.",
+   "source_pl_approx": "27 XII Nic ważnego ¶ 28 XII  „   „ ¶ 29 XII Powrót kpr.",
+   "spoken": "December twenty-seventh. Nothing important. December twenty-eighth. Ditto.",
+   "respellings": [
+    "27 → twenty seventh",
+    "28 → twenty eighth"
+   ],
+   "heard": "December 27th Nothing important December 28th Dit to",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107768,
+   "on_screen": [
+    {
+     "t": 313.84,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en025",
+   "index": 24,
+   "lang": "en",
+   "paragraph": 18,
+   "audio_start": 278.7,
+   "audio_end": 293.58,
+   "master_start": 323.7,
+   "master_end": 338.58,
+   "original": "December 29 - Corporal Walczak returns from leave, and on this occasion there is a feast well-lubricated with alcohol, attended by the sergeant major, Warrant Officer Czapiński, and Sergeant Pieszczuchowicz.",
+   "source_pl_approx": "27 XII Nic ważnego ¶ 28 XII  „   „ ¶ 29 XII Powrót kpr. Walczaka z urlopu i z tej okazji uczta zakrapiana alkocholem z udziałem szefa chor. Czapińskiego i sierż. Pieszczuchowicza. Sierżant Winogradzki został za jakieś tam nie wyjaśnione sprawy usunienty ze swego stanowiska.",
+   "spoken": "December twenty-ninth. Corporal Walczak returns from leave, and on this occasion there is a feast well-lubricated with alcohol, attended by the sergeant major, Warrant Officer Czapiński, and Sergeant Pieszczuchowicz.",
+   "respellings": [
+    "29 → twenty ninth"
+   ],
+   "heard": "December 29. Corporal Walczak returns from leave, and on this occasion there is a feast well lubricated with alcohol, attended by the Sergeant Major, Warrant Officer Czapinski and Sergeant Pieszczuchowicz.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107870,
+   "on_screen": [
+    {
+     "t": 323.7,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en026",
+   "index": 25,
+   "lang": "en",
+   "paragraph": 18,
+   "audio_start": 294.28,
+   "audio_end": 299.35,
+   "master_start": 339.28,
+   "master_end": 344.35,
+   "original": "Sergeant Winogradzki was removed from his post over some unexplained matter.",
+   "source_pl_approx": "Sierżant Winogradzki został za jakieś tam nie wyjaśnione sprawy usunienty ze swego stanowiska. ¶ 30 XII Przyjechał do obozu chor. Grzyb st. Sier. Sagański Aleksander, plut.",
+   "spoken": "Sergeant Winogradzki was removed from his post over some unexplained matter.",
+   "respellings": [],
+   "heard": "Sergeant Vinogradski was removed from his post over some unexplained matter.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107026,
+   "on_screen": [
+    {
+     "t": 339.28,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en027",
+   "index": 26,
+   "lang": "en",
+   "paragraph": 19,
+   "audio_start": 300.45,
+   "audio_end": 313.29,
+   "master_start": 345.45,
+   "master_end": 358.29,
+   "original": "December 30 - Warrant Officer Grzyb, Staff Sergeant Aleksander Sagański, Corporal Tadeusz Zegarłowski, and Corporal Miklas arrived at the camp.",
+   "source_pl_approx": "Sagański Aleksander, plut. Zegarłowski Tadeusz i kpr. Miklas. Sagański i Zegarłowski poszli zaraz ze mną do Comblesak do por. Gulina którego zastaliśmy gdy wybierał się do Gieur, przez drogę rozmawialiśmy o wszystkich znajomych.",
+   "spoken": "December thirtieth. Warrant Officer Grzyb, Staff Sergeant Aleksander Sagański, Corporal Tadeusz Zegarłowski, and Corporal Miklas arrived at the camp.",
+   "respellings": [
+    "30 → thirtieth"
+   ],
+   "heard": "December 30th. Warrant Officer Grzyb, Staff Sergeant Aleksander Sagański, Corporal Tadeusz Zegarłowski and Corporal Miklas arrived at the camp.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107872,
+   "on_screen": [
+    {
+     "t": 345.45,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en028",
+   "index": 27,
+   "lang": "en",
+   "paragraph": 19,
+   "audio_start": 313.99,
+   "audio_end": 326.49,
+   "master_start": 358.99,
+   "master_end": 371.49,
+   "original": "Sagański and Zegarłowski went with me right away to Comblessac to see Lieutenant Gulin, whom we caught just as he was setting off for Guer; along the way we talked about all our acquaintances.",
+   "source_pl_approx": "Gulina którego zastaliśmy gdy wybierał się do Gieur, przez drogę rozmawialiśmy o wszystkich znajomych. Po drodze zaopatrzyliśmy się w wino szproty cukier. Zegarłowski i Sagański śpią u mnie. Chor. Grzyb u kolegi a Miklas na sali ogólnej.",
+   "spoken": "Sagański and Zegarłowski went with me right away to Kohn-bleh-sak to see Lieutenant Gulin, whom we caught just as he was setting off for Gair; along the way we talked about all our acquaintances.",
+   "respellings": [
+    "Comblessac → Kohn bleh sak",
+    "Guer → Gair"
+   ],
+   "heard": "Saginsky and Zagarwowski went with me right away to conble sac to see lieutenant Gulin, whom we caught just as he was setting off for Gare. Along the way we talked about all our acquaintances.",
+   "gate_status": "ok",
+   "gate_why": [
+    "omitted: kohn bleh sak to see"
+   ],
+   "seed": 107432,
+   "on_screen": [
+    {
+     "t": 358.99,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en029",
+   "index": 28,
+   "lang": "en",
+   "paragraph": 19,
+   "audio_start": 327.19,
+   "audio_end": 341.61,
+   "master_start": 372.19,
+   "master_end": 386.61,
+   "original": "On the way we stocked up on wine, sprats, and sugar. Zegarłowski and Sagański slept at my place. Warrant Officer Grzyb stayed with a colleague, and Miklas in the general hall.",
+   "source_pl_approx": "Grzyb u kolegi a Miklas na sali ogólnej.",
+   "spoken": "On the way we stocked up on wine, sprats, and sugar. Zegarłowski and Sagański slept at my place. Warrant Officer Grzyb stayed with a colleague, and Miklas in the general hall.",
+   "respellings": [],
+   "heard": "On the way we stocked up on wine, sprats and sugar. Zagarłowski and Sagański slept at my place. Warrant officer Grzyb stayed with a colleague and Miklas in the general hall.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107029,
+   "on_screen": [
+    {
+     "t": 372.19,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en030",
+   "index": 29,
+   "lang": "en",
+   "paragraph": 20,
+   "audio_start": 342.71,
+   "audio_end": 355.62,
+   "master_start": 387.71,
+   "master_end": 400.62,
+   "original": "December 31 - Sagański and Zegarłowski receive packages from the Christmas gift committee. In the afternoon we are at a performance in the cinema hall, I am performing.",
+   "source_pl_approx": "31 XII Sagański i Zegarłowski dostają paczki z komitetu gwiazdkowego. Po południu jesteśmy na przedstawieniu w sali kina ja przedstawiam.",
+   "spoken": "December thirty-first. Sagański and Zegarłowski receive packages from the Christmas gift committee. In the afternoon we are at a performance in the cinema hall, eye am performing.",
+   "respellings": [
+    "31 → thirty first"
+   ],
+   "heard": "December 31st. Saganjski and Zagarwowski receive packages from the Christmas Gift Committee. In the afternoon we are at a performance in the cinema hall. I am performing.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 108077,
+   "on_screen": [
+    {
+     "t": 387.71,
+     "state": "avatar + journal 14R"
+    }
+   ]
+  },
+  {
+   "id": "e02en031",
+   "index": 30,
+   "lang": "en",
+   "paragraph": 20,
+   "audio_start": 356.32,
+   "audio_end": 362.47,
+   "master_start": 401.32,
+   "master_end": 407.47,
+   "original": "In the evening we pool money for 3 liters of wine. We go to sleep at 9:30.",
+   "source_pl_approx": "Po południu jesteśmy na przedstawieniu w sali kina ja przedstawiam. Wieczorem składamy się na 3 litry wina. Idziemy spać o 9³⁰.",
+   "spoken": "In the evening we pool money for three liters of wine. We go to sleep at nine:thirty.",
+   "respellings": [
+    "3 → three",
+    "9 30 → nine thirty"
+   ],
+   "heard": "In the evening we pull money for 3 liters of wine. We go to sleep at 9.30.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107031,
+   "on_screen": [
+    {
+     "t": 401.32,
+     "state": "avatar + journal 14R"
+    },
+    {
+     "t": 401.51,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en032",
+   "index": 31,
+   "lang": "en",
+   "paragraph": 21,
+   "audio_start": 363.57,
+   "audio_end": 377.3,
+   "master_start": 408.57,
+   "master_end": 422.3,
+   "original": "January 1, 1940 - NEW YEAR ¶ After the service we exchange New Year's greetings with acquaintances. For dinner we draw a jug of wine as our ration.",
+   "source_pl_approx": "1 I 1940 NOWY ROK ¶ Po nabożeństwie składamy życzenia znajomym.",
+   "spoken": "January first, nineteen forty. NEW YEAR. After the service we exchange New Year's greetings with acquaintances. For dinner we draw a jug of wine as our ration.",
+   "respellings": [
+    "1 1940 → first nineteen forty"
+   ],
+   "heard": "January 1st, 1940. New Year. After the service we exchange New Year's greetings with acquaintances. For dinner, we draw a jug of wine as our Russian.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107069,
+   "on_screen": [
+    {
+     "t": 408.57,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en033",
+   "index": 32,
+   "lang": "en",
+   "paragraph": 21,
+   "audio_start": 378.0,
+   "audio_end": 389.26,
+   "master_start": 423.0,
+   "master_end": 434.26,
+   "original": "Walczak, whom we call \"Daddy,\" brings pastries and tangerines. Mr. Baranowski visits us. I have only 3 centimes in my pocket.",
+   "source_pl_approx": "1 I 1940 NOWY ROK ¶ Po nabożeństwie składamy życzenia znajomym. Na obiad fasujemy dzban wina. Walczak nazywany przez nas tatuńciem przynosi ciastek i mandarynek. Odwiedza nas pan Baranowski. W kieszeni mam tylko 3 centymy.",
+   "spoken": "Walczak, whom we call \"Daddy,\" brings pastries and tangerines. Mister Baranowski visits us. Eye have only three centimes in my pocket.",
+   "respellings": [
+    "Mr → Mister",
+    "3 → three"
+   ],
+   "heard": "Valchuk, whom we call Daddy, brings pastries and tangerines. Mr. Baranowski visits us. I have only three sentims in my pocket.",
+   "gate_status": "ok",
+   "gate_why": [
+    "first word VALCZAK."
+   ],
+   "seed": 107437,
+   "on_screen": [
+    {
+     "t": 423.0,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en034",
+   "index": 33,
+   "lang": "en",
+   "paragraph": 22,
+   "audio_start": 390.36,
+   "audio_end": 404.66,
+   "master_start": 435.36,
+   "master_end": 449.66,
+   "original": "January 2, 1940 - Corporal Zegarłowski went to Comblessac twice to see Lieutenant Gulin, once alone and once with me, regarding confirmation of his officer-candidate qualification (cenzus).",
+   "source_pl_approx": "2 I Plut. Zegarłowski chodził dwa razy do Comblessac do por. Gulina raz sam a drugi raz ze mną, chodziło o stwierdzenie cenzusu.",
+   "spoken": "January second, nineteen forty. Corporal Zegarłowski went to Kohn-bleh-sak twice to see Lieutenant Gulin, once alone and once with me, regarding confirmation of his officer-candidate qualification (cenzus).",
+   "respellings": [
+    "2 1940 → second nineteen forty",
+    "Comblessac → Kohn bleh sak"
+   ],
+   "heard": "January 2, 1940. Corporal Zagarwowski went to Kornblesak twice to see Lieutenant Gulin, once alone and once with me, regarding confirmation of his officer candidate qualification.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 109495,
+   "on_screen": [
+    {
+     "t": 435.36,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en035",
+   "index": 34,
+   "lang": "en",
+   "paragraph": 22,
+   "audio_start": 405.36,
+   "audio_end": 409.89,
+   "master_start": 450.36,
+   "master_end": 454.89,
+   "original": "The lieutenant confirmed it and gave Zegarłowski 100 francs.",
+   "source_pl_approx": "Gulina raz sam a drugi raz ze mną, chodziło o stwierdzenie cenzusu. Por. stwierdził i dał Zegarłowskiemu 100 franków. Przybył transport w którym znajdował się były st.",
+   "spoken": "The lieutenant confirmed it and gave Zegarłowski one hundred francs.",
+   "respellings": [
+    "100 → one hundred"
+   ],
+   "heard": "The lieutenant confirmed it and gave Zagarwowski on a hundred francs.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107035,
+   "on_screen": [
+    {
+     "t": 450.36,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en036",
+   "index": 35,
+   "lang": "en",
+   "paragraph": 22,
+   "audio_start": 410.59,
+   "audio_end": 423.98,
+   "master_start": 455.59,
+   "master_end": 468.98,
+   "original": "A transport arrived which included former Senior Rifleman Struzik, career Corporal Sieradzki of the castle gendarmerie platoon, Corporal Wojtalik, and Corporal Masłowski.",
+   "source_pl_approx": "strz. Struzik plut. zaw. Sieradzki z plut. żandarm. zamkowej i kpr. Wojtalik, i kpr. Masłowski.",
+   "spoken": "A transport arrived which included former Senior Rifleman Struzik, career Corporal Sieradzki of the castle gendarmerie platoon, Corporal Wojtalik, and Corporal Masłowski.",
+   "respellings": [],
+   "heard": "A transport arrived which included former senior rifleman Strusik, Carrier Corporal Sieradzki of the Castle Gendarmerie Platoon, Corporal Wojtalik and Corporal Masłowski.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107036,
+   "on_screen": [
+    {
+     "t": 455.59,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en037",
+   "index": 36,
+   "lang": "en",
+   "paragraph": 23,
+   "audio_start": 425.08,
+   "audio_end": 440.15,
+   "master_start": 470.08,
+   "master_end": 485.15,
+   "original": "January 3, 1940 - I reported requesting a transfer to an infantry regiment. The colonel did not agree. Sagański was assigned to the Armored Battalion.",
+   "source_pl_approx": "3 I Stawałem do raportu o przeniesienie mnie do pułku piechoty. Pułkow.",
+   "spoken": "January third, nineteen forty. Eye reported requesting a transfer to an infantry regiment. The colonel did not agree. Sagański was assigned to the Armored Battalion.",
+   "respellings": [
+    "3 1940 → third nineteen forty"
+   ],
+   "heard": "January 3, 1940. I reported requesting a transfer to an infantry regiment. The colonel did not agree. Saganskiy was assigned to the armoured battalion.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107175,
+   "on_screen": [
+    {
+     "t": 470.08,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en038",
+   "index": 37,
+   "lang": "en",
+   "paragraph": 23,
+   "audio_start": 440.85,
+   "audio_end": 443.0,
+   "master_start": 485.85,
+   "master_end": 488.0,
+   "original": "Raczkowski to the Heavy Artillery.",
+   "source_pl_approx": "nie zgodził się. Sagański otrzedł do Baonu Pancernego. Raczkowski do Artylerji ciężkiej.",
+   "spoken": "Raczkowski to the Heavy Artillery.",
+   "respellings": [],
+   "heard": "Raczkowski to the Heavy Artillery",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107038,
+   "on_screen": [
+    {
+     "t": 485.85,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en039",
+   "index": 38,
+   "lang": "en",
+   "paragraph": 24,
+   "audio_start": 444.1,
+   "audio_end": 456.04,
+   "master_start": 489.1,
+   "master_end": 501.04,
+   "original": "January 4, 1940, Thursday ¶ Zegarłowski is assigned to the 2nd Infantry Regiment. So are Struzik and Miklas.",
+   "source_pl_approx": "4 I czwartek ¶ Zegarłowski dostaje przydział do 2 pułku",
+   "spoken": "January fourth, nineteen forty, Thursday. Zegarłowski is assigned to the second Infantry Regiment. So are Struzik and Miklas.",
+   "respellings": [
+    "4 1940 → fourth nineteen forty",
+    "2nd → second"
+   ],
+   "heard": "January 4, 1940 Thursday. Zagarwowski is assigned to the 2nd Infantry Regiment. So are Strusik and Miklas.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107039,
+   "on_screen": [
+    {
+     "t": 489.1,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en040",
+   "index": 39,
+   "lang": "en",
+   "paragraph": 24,
+   "audio_start": 456.74,
+   "audio_end": 470.07,
+   "master_start": 501.74,
+   "master_end": 515.07,
+   "original": "Rumors are going around that the Assembly Station is going to be disbanded. Sergeant Winogrodzki was transferred to the 2nd Infantry Regiment, and Staff Sergeant Walter to the 3rd.",
+   "source_pl_approx": "4 I czwartek ¶ Zegarłowski dostaje przydział do 2 pułku p. Tagże Struzik i Miklas. Chodzą pogłoski że Stacja Zborna ma być zlikwidowana. Sierżant Winogrodzki został przeniesiony do 2 p.p. i st. sier. Walter do 3 p.p.",
+   "spoken": "Rumors are going around that the Assembly Station is going to be disbanded. Sergeant Winogrodzki was transferred to the second Infantry Regiment, and Staff Sergeant Walter to the third.",
+   "respellings": [
+    "2nd → second",
+    "3rd → third"
+   ],
+   "heard": "Rumors are going around that the assembly station is going to be disbanded. Sergeant Vinogrodsky was transferred to the 2nd Infantry Regiment and Staff Sergeant Walter to the 3rd.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107040,
+   "on_screen": [
+    {
+     "t": 501.74,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en041",
+   "index": 40,
+   "lang": "en",
+   "paragraph": 24,
+   "audio_start": 470.77,
+   "audio_end": 475.19,
+   "master_start": 515.77,
+   "master_end": 520.19,
+   "original": "We get a new roommate in the person of Sergeant Stanisław Basta.",
+   "source_pl_approx": "Dostajemy współlokatora w osobie sierż. Basty Stanisława.",
+   "spoken": "We get a new roommate in the person of Sergeant Stanisław Basta.",
+   "respellings": [],
+   "heard": "We get a new roommate in the person of Sergeant Stanisław Basta.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107041,
+   "on_screen": [
+    {
+     "t": 515.77,
+     "state": "avatar + journal 15L"
+    }
+   ]
+  },
+  {
+   "id": "e02en042",
+   "index": 41,
+   "lang": "en",
+   "paragraph": 25,
+   "audio_start": 476.29,
+   "audio_end": 480.21,
+   "master_start": 521.29,
+   "master_end": 525.21,
+   "original": "Photo: From our stay in Coetquidan",
+   "source_pl_approx": "Foto: Z POBYTU w Coetquidan ¶ Stoją od lewej kpr.",
+   "spoken": "Photo: From our stay in Kway-kee-dahn",
+   "respellings": [
+    "Coetquidan → Kway kee dahn"
+   ],
+   "heard": "Photo from our stay in Quakey, done.",
+   "gate_status": "ok",
+   "gate_why": [
+    "omitted: kway kee dahn"
+   ],
+   "seed": 107446,
+   "on_screen": [
+    {
+     "t": 521.29,
+     "state": "journal 15L dimmed + PHOTO CARD ph1 (s015_R_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en043",
+   "index": 42,
+   "lang": "en",
+   "paragraph": 26,
+   "audio_start": 481.31,
+   "audio_end": 495.02,
+   "master_start": 526.31,
+   "master_end": 540.02,
+   "original": "Standing from left: Corporal Józef Walczak, Corporal Stanisław Pawłowski, Corporal Matyjasek (gunner). Seated: Corporal Stefan Pisulewski.",
+   "source_pl_approx": "Foto: Z POBYTU w Coetquidan ¶ Stoją od lewej kpr. Walczak Józef plut. Pawłowski Stanisław plut. Matyjasek bomb. Siedzi kpr. Pisulewski Stefan ¶ Foto: Z pobytu w Coetquidan ¶ Stoją od lewej kpr Raczkowski Feliks, ppor.",
+   "spoken": "Standing from left: Corporal Józef Walczak, Corporal Stanisław Pawłowski, Corporal Matyjasek (gunner). Seated: Corporal Stefan Pisulewski.",
+   "respellings": [],
+   "heard": "Standing from left. Corporal Józef Walczak. Corporal Stanisław Pawłowski. Corporal Maty Jasek. Seated corporal Stefan Pisulewski.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107043,
+   "on_screen": [
+    {
+     "t": 526.31,
+     "state": "journal 15L dimmed + PHOTO CARD ph1 (s015_R_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en044",
+   "index": 43,
+   "lang": "en",
+   "paragraph": 27,
+   "audio_start": 496.12,
+   "audio_end": 499.41,
+   "master_start": 541.12,
+   "master_end": 544.41,
+   "original": "Photo: From our stay in Coetquidan",
+   "source_pl_approx": "Pisulewski Stefan ¶ Foto: Z pobytu w Coetquidan ¶ Stoją od lewej kpr Raczkowski Feliks, ppor.",
+   "spoken": "Photo: From our stay in Kway-kee-dahn",
+   "respellings": [
+    "Coetquidan → Kway kee dahn"
+   ],
+   "heard": "Photo from our stay in Kwaki Dan.",
+   "gate_status": "ok",
+   "gate_why": [
+    "omitted: kway kee dahn"
+   ],
+   "seed": 107448,
+   "on_screen": [
+    {
+     "t": 541.12,
+     "state": "journal 15L dimmed + PHOTO CARD ph2 (s015_R_i2.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en045",
+   "index": 44,
+   "lang": "en",
+   "paragraph": 28,
+   "audio_start": 500.51,
+   "audio_end": 512.43,
+   "master_start": 545.51,
+   "master_end": 557.43,
+   "original": "Standing from left: Corporal Feliks Raczkowski, Second Lieutenant Stefan Łowczowski, Corporal Józef Walczak, and Corporal Pisulewski.",
+   "source_pl_approx": "Pisulewski Stefan ¶ Foto: Z pobytu w Coetquidan ¶ Stoją od lewej kpr Raczkowski Feliks, ppor. Łowczowski Stefan, kpr. Walczak Józef i kpr. Pisulewski.",
+   "spoken": "Standing from left: Corporal Feliks Raczkowski, Second Lieutenant Stefan Łowczowski, Corporal Józef Walczak, and Corporal Pisulewski.",
+   "respellings": [],
+   "heard": "standing from left. Corporal Felix Raczkowski, 2nd Lieutenant Stefan Wołowczowski, Corporal Józef Walczak and Corporal Pisulewski.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107045,
+   "on_screen": [
+    {
+     "t": 545.51,
+     "state": "journal 15L dimmed + PHOTO CARD ph2 (s015_R_i2.jpg), avatar out"
+    },
+    {
+     "t": 547.24,
+     "state": "journal 15R dimmed + PHOTO CARD ph2 (s015_R_i2.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en046",
+   "index": 45,
+   "lang": "en",
+   "paragraph": 29,
+   "audio_start": 513.53,
+   "audio_end": 517.2,
+   "master_start": 558.53,
+   "master_end": 562.2,
+   "original": "Photo: From our stay in Coetquidan",
+   "source_pl_approx": "Foto: Z pobytu w Coetquidan ¶ Stoją od lewej kpr Pisulewski, St.",
+   "spoken": "Photo: From our stay in Kway-kee-dahn",
+   "respellings": [
+    "Coetquidan → Kway kee dahn"
+   ],
+   "heard": "Photo from our stay in Quake Ydan",
+   "gate_status": "ok",
+   "gate_why": [
+    "omitted: kway kee dahn"
+   ],
+   "seed": 107450,
+   "on_screen": [
+    {
+     "t": 558.53,
+     "state": "journal 15R dimmed + PHOTO CARD ph3 (s016_L_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en047",
+   "index": 46,
+   "lang": "en",
+   "paragraph": 30,
+   "audio_start": 518.3,
+   "audio_end": 528.25,
+   "master_start": 563.3,
+   "master_end": 573.25,
+   "original": "Standing from left: Corporal Pisulewski, Senior Warrant Officer Wójcicki, Warrant Officer Czapiński, and Corporal Walczak.",
+   "source_pl_approx": "Foto: Z pobytu w Coetquidan ¶ Stoją od lewej kpr Pisulewski, St. Chor Wójcicki, chor Czapiński i kpr Walczak.",
+   "spoken": "Standing from left: Corporal Pisulewski, Senior Warrant Officer Wójcicki, Warrant Officer Czapiński, and Corporal Walczak.",
+   "respellings": [],
+   "heard": "Standing from left, Corporal Pisulewski, Senior Warrant Officer Wójcicki, Warrant Officer Czapinski and Corporal Walczak.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107047,
+   "on_screen": [
+    {
+     "t": 563.3,
+     "state": "journal 15R dimmed + PHOTO CARD ph3 (s016_L_i1.jpg), avatar out"
+    },
+    {
+     "t": 565.2,
+     "state": "journal 16L dimmed + PHOTO CARD ph3 (s016_L_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en048",
+   "index": 47,
+   "lang": "en",
+   "paragraph": 31,
+   "audio_start": 529.35,
+   "audio_end": 543.64,
+   "master_start": 574.35,
+   "master_end": 588.64,
+   "original": "January 5, 1940, Friday ¶ In the evening we throw ourselves a little drinking party. The guests are Corporal Kowalski and Mr. Iwański, commonly known as \"Spirytusik\" (Little Spirit).",
+   "source_pl_approx": "5. I. 40 Piątek ¶ Wieczorem urządzamy sobie małe pijaństwo.",
+   "spoken": "January fifth, nineteen forty, Friday. In the evening we throw ourselves a little drinking party. The guests are Corporal Kowalski and Mister Iwański, commonly known as \"Spirytusik\", Little Spirit.",
+   "respellings": [
+    "5 1940 → fifth nineteen forty",
+    "Mr → Mister"
+   ],
+   "heard": "January 5, 1940, Friday. In the evening we throw ourselves a little drinking party. The guests are Corporal Kowalski and Mr. Ivanski commonly known as Spiritusik. Little Spirit.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107085,
+   "on_screen": [
+    {
+     "t": 574.35,
+     "state": "avatar + journal 16L"
+    }
+   ]
+  },
+  {
+   "id": "e02en049",
+   "index": 48,
+   "lang": "en",
+   "paragraph": 31,
+   "audio_start": 544.34,
+   "audio_end": 557.35,
+   "master_start": 589.34,
+   "master_end": 602.35,
+   "original": "Vodka is not allowed to be sold, but nevertheless Spirytusik managed to get hold of 2 bottles of cognac at 10:30 p.m. Sagański spent the night at my place.",
+   "source_pl_approx": "40 Piątek ¶ Wieczorem urządzamy sobie małe pijaństwo. Gośćmi są p. Kowalski plut. i pan Iwański powszechnie zwany spirytusik. Wódek nie wolno sprzedawać mimo to Spirytusik wydostał 2 butelki koniaku o godz. 22³⁰. Sagański nocował u mnie.",
+   "spoken": "Vodka is not allowed to be sold, but nevertheless Spirytusik managed to get hold of two bottles of cognac at ten thirty P M. Sagański spent the night at my place.",
+   "respellings": [
+    "2 → two",
+    "10 30 → ten thirty"
+   ],
+   "heard": "Vodka is not allowed to be sold, but nevertheless, SpirituSic managed to get hold of two bottles of cognac at 10.30 pm. Sagański spent the night at my place.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107218,
+   "on_screen": [
+    {
+     "t": 589.34,
+     "state": "avatar + journal 16L"
+    }
+   ]
+  },
+  {
+   "id": "e02en050",
+   "index": 49,
+   "lang": "en",
+   "paragraph": 32,
+   "audio_start": 558.45,
+   "audio_end": 564.9,
+   "master_start": 603.45,
+   "master_end": 609.9,
+   "original": "January 6, 1940, Saturday - Epiphany (Three Kings' Day)",
+   "source_pl_approx": "6 I 40 Sobota Trzech Króli ¶ Oddaję barak D 81, 79, 78 komp.",
+   "spoken": "January sixth, nineteen forty. Saturday, Epiphany, Three Kings' Day,",
+   "respellings": [
+    "6 1940 → sixth nineteen forty"
+   ],
+   "heard": "January 6, 1940. Saturday Epiphany, Three Kings Day.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107087,
+   "on_screen": [
+    {
+     "t": 603.45,
+     "state": "avatar + journal 16L"
+    }
+   ]
+  },
+  {
+   "id": "e02en051",
+   "index": 50,
+   "lang": "en",
+   "paragraph": 33,
+   "audio_start": 566.0,
+   "audio_end": 578.45,
+   "master_start": 611.0,
+   "master_end": 623.45,
+   "original": "I hand over barrack D 81, 79, 78 to the Command Company of the Training Regiment. Szczupakowski left for the Motorized Cavalry.",
+   "source_pl_approx": "6 I 40 Sobota Trzech Króli ¶ Oddaję barak D 81, 79, 78 komp. dowodzenia pułku Szkolnego.",
+   "spoken": "Eye hand over barracks D eighty-one seventy-nine seventy-eight to the Command Company of the Training Regiment. Shchoo-pa-kov-skee left for the Motorized Cavalry.",
+   "respellings": [
+    "barrack → barracks",
+    "81 79 78 → eighty one seventy nine seventy eight",
+    "Szczupakowski → Shchoo pa kov skee"
+   ],
+   "heard": "Yes, I hand over barracks D-81, 79-78 to the command company of the training regiment. Shchupakovsky left for the motorized cavalry.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 2090,
+   "on_screen": [
+    {
+     "t": 611.0,
+     "state": "avatar + journal 16L"
+    }
+   ]
+  },
+  {
+   "id": "e02en052",
+   "index": 51,
+   "lang": "en",
+   "paragraph": 33,
+   "audio_start": 579.15,
+   "audio_end": 585.9,
+   "master_start": 624.15,
+   "master_end": 630.9,
+   "original": "I received a postcard from Mr. Stanisław Budynek with New Year's greetings and ¶ an invitation for leave.",
+   "source_pl_approx": "Szczupakowski odszedł do Kawalerji Motorowej. Otrzymałem kartkę pocztową od p. Budynka Stanisława z życzeniami Nowego Roku i ¶ zaproszeniami na urlop.",
+   "spoken": "I received a postcard from Mister Stanisław Budynek with New Year's greetings and an invitation for leave.",
+   "respellings": [
+    "Mr → Mister"
+   ],
+   "heard": "He received a postcard from Mr. Stanisław Budynek with New Year's greetings and an invitation for leave.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 108231,
+   "on_screen": [
+    {
+     "t": 624.15,
+     "state": "avatar + journal 16L"
+    }
+   ]
+  },
+  {
+   "id": "e02en054",
+   "index": 52,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 587.0,
+   "audio_end": 594.87,
+   "master_start": 632.0,
+   "master_end": 639.87,
+   "original": "January 7, 1940, Sunday ¶ We set off with the nativity play to the villages where units are billeted.",
+   "source_pl_approx": "7 I 40 Niedziela ¶ Wyjeżdżamy z Jasełkami na wioski do kwaterujących tam oddziałów.",
+   "spoken": "January seventh, nineteen forty, Sunday. We set off with the nativity play to the villages where units are billeted.",
+   "respellings": [
+    "7 1940 → seventh nineteen forty"
+   ],
+   "heard": "January 7, 1940 Sunday, we set off with the Nativity play to the villages where units are billeted.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107054,
+   "on_screen": [
+    {
+     "t": 632.0,
+     "state": "avatar + journal 16L"
+    },
+    {
+     "t": 633.55,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en055",
+   "index": 53,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 595.57,
+   "audio_end": 603.83,
+   "master_start": 640.57,
+   "master_end": 648.83,
+   "original": "In one locality, whose name I don't remember, we performed the nativity play against the backdrop of a small manor house.",
+   "source_pl_approx": "7 I 40 Niedziela ¶ Wyjeżdżamy z Jasełkami na wioski do kwaterujących tam oddziałów. W jednej miejscowości, której nazwy nie pamiętam odegraliśmy jasełka na tle pałacyku.",
+   "spoken": "In won locality, whose name eye don't remember, we performed the nativity play against the backdrop of a small manor house.",
+   "respellings": [
+    "one → won"
+   ],
+   "heard": "In one locality, whose name I don't remember, we performed the nativity play against the backdrop of a small manor house.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107123,
+   "on_screen": [
+    {
+     "t": 640.57,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en056",
+   "index": 54,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 604.53,
+   "audio_end": 614.77,
+   "master_start": 649.53,
+   "master_end": 659.77,
+   "original": "The manor, once beautiful, is now abandoned; two women live in it, one of whose husband is at the front holding the rank of sergeant.",
+   "source_pl_approx": "W jednej miejscowości, której nazwy nie pamiętam odegraliśmy jasełka na tle pałacyku. Pałacyk niegdyś piękny dziś jest opuszczony mieszka w nim dwie kobiety jednej z nich mąż jest na froncie w randze sierżanta. Po jasełkach p. Bożenko odegrał Strącia i Spirytusik odśpiewał kuplety Koczkodańskie.",
+   "spoken": "The manor, once beautiful, is now abandoned; two women live in it, won of whose husband is at the front holding the rank of sergeant.",
+   "respellings": [
+    "one → won"
+   ],
+   "heard": "The manor, once beautiful, is now abandoned. Two women live in it, one of whose husband is at the front holding the rank of sergeant.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107087,
+   "on_screen": [
+    {
+     "t": 649.53,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en057",
+   "index": 55,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 615.47,
+   "audio_end": 624.8,
+   "master_start": 660.47,
+   "master_end": 669.8,
+   "original": "After the nativity play Mr. Bożenko performed a piece called \"Strąś,\" and Spirytusik sang the \"Koczkodański\" couplets.",
+   "source_pl_approx": "Bożenko odegrał Strącia i Spirytusik odśpiewał kuplety Koczkodańskie. Aleksander grał na harmonji i chór odśpiewał dwie pieśni p. tyt. A jak minie jesień zima wiosna, i marsz do Polski (muzyka",
+   "spoken": "After the nativity play Mister Bożenko performed a piece called \"Strąś,\" and Spirytusik sang the \"Koczkodański\" couplets.",
+   "respellings": [
+    "Mr → Mister"
+   ],
+   "heard": "After the Nativity play Mr. Bożenko performed a piece called Strąś and Spiritu Siksang de Koczkodajnski – Koplec.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107057,
+   "on_screen": [
+    {
+     "t": 660.47,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en058",
+   "index": 56,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 625.5,
+   "audio_end": 638.06,
+   "master_start": 670.5,
+   "master_end": 683.06,
+   "original": "Aleksander played the harmonica and the choir sang two songs, titled \"When Autumn, Winter, Spring Pass\" and \"March to Poland\" (music by Mr. Tychowski).",
+   "source_pl_approx": "A jak minie jesień zima wiosna, i marsz do Polski (muzyka p. Tychowskiego). ¶ Następnie pojechaliśmy do Guer ale nic tam nie odgrywaliśmy bo nie byli powiadomieni o naszym przyjeździe.",
+   "spoken": "Aleksander played the harmonica and the choir sang two songs, titled \"When Autumn, Winter, Spring Pass\" and \"March to Poland\", music by Mister Tychowski,.",
+   "respellings": [
+    "Mr → Mister"
+   ],
+   "heard": "Alexander played the harmonica and the choir sang two songs, titled When Autumn, Winter, Spring Pass, and March to Poland. Music by Mr. Tikowski.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107058,
+   "on_screen": [
+    {
+     "t": 670.5,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en059",
+   "index": 57,
+   "lang": "en",
+   "paragraph": 36,
+   "audio_start": 639.16,
+   "audio_end": 649.65,
+   "master_start": 684.16,
+   "master_end": 694.65,
+   "original": "Then we went to Guer, but we performed nothing there because they had not been informed of our arrival. (In general, Senator Rembieliński is a disaster.)",
+   "source_pl_approx": "Następnie pojechaliśmy do Guer ale nic tam nie odgrywaliśmy bo nie byli powiadomieni o naszym przyjeździe. (W ogóle senator Rembieliński to ofiara). ¶ Z Guer pojechaliśmy do Comblesac i tam to samo odegraliśmy w szkole 11 komp.",
+   "spoken": "Then we went to Gair, but we performed nothing there because they had not been informed of our arrival., In general, Senator Rembieliński is a disaster.,",
+   "respellings": [
+    "Guer → Gair"
+   ],
+   "heard": "Then we went to Gair, but we performed nothing there because they had not been informed of our arrival. In general, Senator Rembielinski is a disaster.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107059,
+   "on_screen": [
+    {
+     "t": 684.16,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en060",
+   "index": 58,
+   "lang": "en",
+   "paragraph": 37,
+   "audio_start": 650.75,
+   "audio_end": 662.21,
+   "master_start": 695.75,
+   "master_end": 707.21,
+   "original": "From Guer we went to Comblessac and performed the same thing there at the school of the 11th Company. The unit billeted there received us very warmly.",
+   "source_pl_approx": "Z Guer pojechaliśmy do Comblesac i tam to samo odegraliśmy w szkole 11 komp. Tam kwaterująca przyjmowała nas bardzo serdecznie. Po przedstawieniu było przyjęcie w kafejce z winem i wódką, czekoladą serem chlebem i ciastkami.",
+   "spoken": "From Gair we went to Kohn-bleh-sak and performed the same thing there at the school. The eleventh Company, the unit billeted there, received us very warmly.",
+   "respellings": [
+    "Guer → Gair",
+    "Comblessac → Kohn bleh sak",
+    "of → ∅",
+    "11th → eleventh"
+   ],
+   "heard": "from Gail we went to con bless suck and Performed the same thing there at the school the 11th company the unit billeted there Received us very warmly",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 108101,
+   "on_screen": [
+    {
+     "t": 695.75,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en061",
+   "index": 59,
+   "lang": "en",
+   "paragraph": 37,
+   "audio_start": 662.91,
+   "audio_end": 677.02,
+   "master_start": 707.91,
+   "master_end": 722.02,
+   "original": "After the performance there was a reception at a café with wine and vodka, chocolate, cheese, bread, and pastries. Aleksander played the harmonica and a tenor from Polish radio sang beautifully.",
+   "source_pl_approx": "Po przedstawieniu było przyjęcie w kafejce z winem i wódką, czekoladą serem chlebem i ciastkami. Aleksander grał na harmonji i tenor polskiego radia pięknie śpiewał. Powracamy ze śpiewem przez całą drogę dopiero w Coetquidan senator zabronił śpiewać przez co ściągnął na siebie oburzenie całego oddziału.",
+   "spoken": "After the performance there was a reception at a café with wine and vodka, chocolat, cheese, bread, and pastries. Aleksander played the harmonica and a tenor from Polish radio sang beautifully.",
+   "respellings": [
+    "chocolate → chocolat"
+   ],
+   "heard": "After the performance there was a reception at a cafe with wine and vodka, chocolate, cheese, bread and pastries. Aleksander played the harmonica and a tenor from Polish radio sang beautifully.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107092,
+   "on_screen": [
+    {
+     "t": 707.91,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en062",
+   "index": 60,
+   "lang": "en",
+   "paragraph": 37,
+   "audio_start": 677.72,
+   "audio_end": 687.4,
+   "master_start": 722.72,
+   "master_end": 732.4,
+   "original": "We returned singing the whole way; only in Coetquidan did the senator forbid singing, which drew the indignation of the whole unit upon him.",
+   "source_pl_approx": "Powracamy ze śpiewem przez całą drogę dopiero w Coetquidan senator zabronił śpiewać przez co ściągnął na siebie oburzenie całego oddziału. Głodni jesteśmy i gdyby nie Walczak który zawsze o nas pamięta i tym razem tagże poszlibyśmy spać głodni.",
+   "spoken": "We returned singing the whole way; only in Kway-kee-dahn did the senator forbid singing, which drew the indignation of the whole unit upon him.",
+   "respellings": [
+    "Coetquidan → Kway kee dahn"
+   ],
+   "heard": "returned singing the whole way. Only in quakey dun did the senator forbid singing, which drew the indignation of the whole unit upon him.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107062,
+   "on_screen": [
+    {
+     "t": 722.72,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en063",
+   "index": 61,
+   "lang": "en",
+   "paragraph": 37,
+   "audio_start": 688.1,
+   "audio_end": 696.3,
+   "master_start": 733.1,
+   "master_end": 741.3,
+   "original": "We are hungry, and if not for Walczak, who always thinks of us, this time too we would have gone to bed hungry.",
+   "source_pl_approx": "Głodni jesteśmy i gdyby nie Walczak który zawsze o nas pamięta i tym razem tagże poszlibyśmy spać głodni.",
+   "spoken": "We are hungry, and if not for Walczak, who always thinks of us, this time too we would have gone to bed hungry.",
+   "respellings": [],
+   "heard": "We are hungry, and if not for Walczak, who always thinks of us. This time too we would have gone to bed hungry.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107063,
+   "on_screen": [
+    {
+     "t": 733.1,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en064",
+   "index": 62,
+   "lang": "en",
+   "paragraph": 38,
+   "audio_start": 697.4,
+   "audio_end": 709.35,
+   "master_start": 742.4,
+   "master_end": 754.35,
+   "original": "January 8, 1940, Monday ¶ It was announced in the order that tomorrow's exercises, from 7 to 7:45 a.m., will be led by Corporal Maciołek.",
+   "source_pl_approx": "8 I 40 Poniedziałek ¶ W rozkazie ogłoszono, że jutro ćwiczenia od godziny 7 do 7-45 rano prowadzi plut. Maciołek.",
+   "spoken": "January eighth, nineteen forty, Monday. It was announced in the order that tomorrow's exercises, from seven to seven forty-five A M, will be led by Corporal Maciołek.",
+   "respellings": [
+    "8 1940 → eighth nineteen forty",
+    "7 → seven",
+    "7 45 → seven forty five"
+   ],
+   "heard": "January 8, 1940 Monday. It was announced in the order that tomorrow's exercises, from 7 to 7.45 am, will be led by Corporal Maciouac.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107064,
+   "on_screen": [
+    {
+     "t": 742.4,
+     "state": "avatar + journal 16R"
+    }
+   ]
+  },
+  {
+   "id": "e02en065",
+   "index": 63,
+   "lang": "en",
+   "paragraph": 39,
+   "audio_start": 710.45,
+   "audio_end": 717.84,
+   "master_start": 755.45,
+   "master_end": 762.84,
+   "original": "January 9, 1940, Tuesday ¶ The announced exercises went generally well.",
+   "source_pl_approx": "9 I Wtorek ¶ Zapowiedziane ćwiczenia odbyły się naogół dobrze.",
+   "spoken": "January ninth, nineteen forty, Tuesday. The announced exercises went generally well.",
+   "respellings": [
+    "9 1940 → ninth nineteen forty"
+   ],
+   "heard": "January 9, 1940. Tuesday. The announced exercises went generally well.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107065,
+   "on_screen": [
+    {
+     "t": 755.45,
+     "state": "avatar + journal 16R"
+    },
+    {
+     "t": 757.74,
+     "state": "avatar + journal 17L"
+    }
+   ]
+  },
+  {
+   "id": "e02en066",
+   "index": 64,
+   "lang": "en",
+   "paragraph": 39,
+   "audio_start": 718.54,
+   "audio_end": 730.24,
+   "master_start": 763.54,
+   "master_end": 775.24,
+   "original": "Rifleman Filipczak or Filipowicz of the Administrative Company returns from leave and said that he lives not far from Miss Irena Ciemniak, and that she sends me her regards.",
+   "source_pl_approx": "9 I Wtorek ¶ Zapowiedziane ćwiczenia odbyły się naogół dobrze. Przyjeżdża z urlopu strzelec komp. Administ. Filipczak czy Filipowicz i mówił, że mieszka nie daleko panny Ireny Ciemniak i że ta przesyła mi ukłony.",
+   "spoken": "Rifleman Filipczak or Filipowicz of the Administrative Company returns from leave and said that he lives not far from Miss Irena Ciemniak, and that she sends me her regards.",
+   "respellings": [],
+   "heard": "Rifleman Filipčak or Filipovič of the administrative company returns from leave and said that he lives not far from Miss Irena Ciemniak and that she sends me her regards.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107167,
+   "on_screen": [
+    {
+     "t": 763.54,
+     "state": "avatar + journal 17L"
+    }
+   ]
+  },
+  {
+   "id": "e02en067",
+   "index": 65,
+   "lang": "en",
+   "paragraph": 39,
+   "audio_start": 730.94,
+   "audio_end": 744.09,
+   "master_start": 775.94,
+   "master_end": 789.09,
+   "original": "Two of Senior Warrant Officer Kołodziejczyk's gendarmes from the Castle arrive. In the evening we have a few drinks; Corporal Orłowski treats us to cognac since he's back from leave.",
+   "source_pl_approx": "Z Zamku przyjeżdża dwu żandarmów st. wach, Kołodziejczyk, Wieczorem popijamy kpr Orłowski stawia koniak bo wrócił z urlopu.",
+   "spoken": "Too of Senior Warrant Officer Kołodziejczyk's gendarmes from the Castle arrive. In the evening we have a few drinks; Corporal Orłowski treats us to cognac since he's back from leave.",
+   "respellings": [
+    "Two → Too"
+   ],
+   "heard": "2 of senior warrant officer, Kołodziejczyk's gendarmes from the castle arrive. In the evening we have a few drinks. Corporal Orłowski treats us to cognac since he's back from leave.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after 10 rounds: LISTEN",
+   "seed": 108411,
+   "on_screen": [
+    {
+     "t": 775.94,
+     "state": "avatar + journal 17L"
+    }
+   ]
+  },
+  {
+   "id": "e02en068",
+   "index": 66,
+   "lang": "en",
+   "paragraph": 40,
+   "audio_start": 745.19,
+   "audio_end": 756.93,
+   "master_start": 790.19,
+   "master_end": 801.93,
+   "original": "January 10, 1940, Wednesday ¶ I receive a letter from Senior Warrant Officer Zarychta along with 30 francs, 20 for me and 10 for Staff Sergeant Kurnik.",
+   "source_pl_approx": "10 I Środa ¶ Otrzymuję list od st.",
+   "spoken": "January tenth, nineteen forty, Wednesday. Eye receive a letter from Senior Warrant Officer Zarychta along with thirty francs, twenty for me and ten for Staff Sergeant Kurnik.",
+   "respellings": [
+    "10 1940 → tenth nineteen forty",
+    "30 → thirty",
+    "20 → twenty",
+    "10 → ten"
+   ],
+   "heard": "January 10, 1940 Wednesday, I receive a letter from Senior Warrant Officer Zarichta along with 30 francs, 20 for me and 10 for Staff Sergeant Kornik.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107068,
+   "on_screen": [
+    {
+     "t": 790.19,
+     "state": "avatar + journal 17L"
+    }
+   ]
+  },
+  {
+   "id": "e02en069",
+   "index": 67,
+   "lang": "en",
+   "paragraph": 40,
+   "audio_start": 757.63,
+   "audio_end": 760.99,
+   "master_start": 802.63,
+   "master_end": 805.99,
+   "original": "In the evening I have a lot of work with the storeroom.",
+   "source_pl_approx": "10 I Środa ¶ Otrzymuję list od st. wach. Zarychty i 30 franków, 20 dla mnie a 10 dla st. sier. Kurnika. Wieczorem mam dużo roboty z magazynem.",
+   "spoken": "In the evening eye have a lot of work with the storeroom.",
+   "respellings": [],
+   "heard": "In the evening I have a lot of work with the storeroom.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107069,
+   "on_screen": [
+    {
+     "t": 802.63,
+     "state": "avatar + journal 17L"
+    }
+   ]
+  },
+  {
+   "id": "e02en070",
+   "index": 68,
+   "lang": "en",
+   "paragraph": 41,
+   "audio_start": 762.09,
+   "audio_end": 768.17,
+   "master_start": 807.09,
+   "master_end": 813.17,
+   "original": "January 11, 1940, Thursday ¶ Nothing important to note.",
+   "source_pl_approx": "11 I Czwartek ¶ Nic ważnego do zanotowania.",
+   "spoken": "January eleventh, nineteen forty, Thursday. Nothing important to note.",
+   "respellings": [
+    "11 1940 → eleventh nineteen forty"
+   ],
+   "heard": "January 11, 1940, Thursday. Nothing important to note.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107171,
+   "on_screen": [
+    {
+     "t": 807.09,
+     "state": "avatar + journal 17L"
+    }
+   ]
+  },
+  {
+   "id": "e02en071",
+   "index": 69,
+   "lang": "en",
+   "paragraph": 42,
+   "audio_start": 769.27,
+   "audio_end": 779.81,
+   "master_start": 814.27,
+   "master_end": 824.81,
+   "original": "January 12, 1940, Friday ¶ I receive a postcard from Senior Warrant Officer Zarychta and a rather warm letter from Miss Irena Ciemniak.",
+   "source_pl_approx": "12 I Piątek ¶ Otrzymuję kartkę od st.",
+   "spoken": "January twelfth, nineteen forty, Friday. Eye receive a postcard from Senior Warrant Officer Zarychta and a rather warm letter from Miss Irena Ciemniak.",
+   "respellings": [
+    "12 1940 → twelfth nineteen forty"
+   ],
+   "heard": "January 12, 1940, Friday. I receive a postcard from senior warrant officer Zarichta and a rather warm letter from Miss Irena Ciemniak.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107071,
+   "on_screen": [
+    {
+     "t": 814.27,
+     "state": "avatar + journal 17L"
+    }
+   ]
+  },
+  {
+   "id": "e02en072",
+   "index": 70,
+   "lang": "en",
+   "paragraph": 42,
+   "audio_start": 780.51,
+   "audio_end": 787.02,
+   "master_start": 825.51,
+   "master_end": 832.02,
+   "original": "Lieutenant Colonel Hoffbauer promised me he would send me back to a regiment, but I don't know which one.",
+   "source_pl_approx": "12 I Piątek ¶ Otrzymuję kartkę od st. wach. Zarychty i list od panny Ireny Ciemniak dość serdeczny. Pan ppłk. Hofbaura obiecał mi że odeśle mnie do pułku lecz do którego to nie wiem.",
+   "spoken": "Lieutenant Colonel Hoffbauer promised me he would send me back to a regiment, but eye don't know which one.",
+   "respellings": [],
+   "heard": "Lieutenant Colonel Hofbauer promised me he would send me back to a regiment, but I don't know which one.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107072,
+   "on_screen": [
+    {
+     "t": 825.51,
+     "state": "avatar + journal 17L"
+    }
+   ]
+  },
+  {
+   "id": "e02en073",
+   "index": 71,
+   "lang": "en",
+   "paragraph": 43,
+   "audio_start": 788.12,
+   "audio_end": 801.83,
+   "master_start": 833.12,
+   "master_end": 846.83,
+   "original": "From Mr. Bożenko I receive 3 photographs from the nativity play, and in the camp newsletter there is a description and photograph of the nativity play performed at the officers' casino before President Raczkiewicz.",
+   "source_pl_approx": "Od pana Bożenki dostaję 3 fotografie z jasełek a w pisemku obozowym jest opis i fotografia z jasełek odegranych w kasynie oficerskim przed p. prezydentem Raczkiewiczem.",
+   "spoken": "From Mister Bożenko eye receive three photographs from the nativity play, and in the camp newsletter there is a description and photograph of the nativity play performed at the officers' casino before President Raczkiewicz.",
+   "respellings": [
+    "Mr → Mister",
+    "3 → three"
+   ],
+   "heard": "From Mr. Bożenko I receive three photographs from the Nativity Play and in the camp newsletter there is a description and photograph of the Nativity Play performed at the officer's casino before President Raczkiewicz.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107073,
+   "on_screen": [
+    {
+     "t": 833.12,
+     "state": "journal 17L dimmed + PHOTO CARD ph6 (s033_W_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en074",
+   "index": 72,
+   "lang": "en",
+   "paragraph": 44,
+   "audio_start": 802.93,
+   "audio_end": 814.99,
+   "master_start": 847.93,
+   "master_end": 859.99,
+   "original": "January 13, 1940, Saturday ¶ Corporal Kanigowski arrives by car from Paris; I ran into him by chance in front of camp headquarters.",
+   "source_pl_approx": "13 I Sobota ¶ Przyjeżdża z Paryża samochodem kpr.",
+   "spoken": "January thirteenth, nineteen forty, Saturday. Corporal Kanigowski arrives by car from Paris; eye ran into him by chance in front of camp headquarters.",
+   "respellings": [
+    "13 1940 → thirteenth nineteen forty"
+   ],
+   "heard": "January 13, 1940, Saturday. Corporal Kanigowski arrives by car from Paris, I ran into him by chance in front of camp headquarters.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107175,
+   "on_screen": [
+    {
+     "t": 847.93,
+     "state": "avatar + journal 17L"
+    },
+    {
+     "t": 850.26,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en075",
+   "index": 73,
+   "lang": "en",
+   "paragraph": 44,
+   "audio_start": 815.69,
+   "audio_end": 828.22,
+   "master_start": 860.69,
+   "master_end": 873.22,
+   "original": "We went to see Warrant Officer Sepkowski and agreed that we would go to Campaniac. He spent the night at my place, on the table, on which we laid two straw mattresses.",
+   "source_pl_approx": "13 I Sobota ¶ Przyjeżdża z Paryża samochodem kpr. Kanigowski którego spotkałem przypadkiem przed dowództwem obozu poszliśmy do chor.",
+   "spoken": "We went to see Warrant Officer Sepkowski and agreed that we would go to Kahm-pah-nyak. He spent the night at my place, on the table, on which we laid two straw mattresses.",
+   "respellings": [
+    "Campaniac → Kahm pah nyak"
+   ],
+   "heard": "We went to see warrant officer Sebkowski and agreed that we would go to Kachem Pahniak. He spent the night at my place, on the table on which we laid two straw mattresses.",
+   "gate_status": "ok",
+   "gate_why": [
+    "omitted: kahm pah nyak"
+   ],
+   "seed": 107479,
+   "on_screen": [
+    {
+     "t": 860.69,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en076",
+   "index": 74,
+   "lang": "en",
+   "paragraph": 44,
+   "audio_start": 828.92,
+   "audio_end": 832.44,
+   "master_start": 873.92,
+   "master_end": 877.44,
+   "original": "In the evening the \"castle men\" gathered.",
+   "source_pl_approx": "Kanigowski którego spotkałem przypadkiem przed dowództwem obozu poszliśmy do chor. Sepkowskiego i umówiliśmy się że pojedziemy do Campaniac. Nocował u mnie na stole na którem położyliśmy dwa sienniki. Wieczór zebrali się zamkowcy.",
+   "spoken": "In the evening the \"castle men\" gathered.",
+   "respellings": [],
+   "heard": "In the evening the castle men gathered.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107076,
+   "on_screen": [
+    {
+     "t": 873.92,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en077",
+   "index": 75,
+   "lang": "en",
+   "paragraph": 45,
+   "audio_start": 833.54,
+   "audio_end": 845.38,
+   "master_start": 878.54,
+   "master_end": 890.38,
+   "original": "January 14, 1940, Sunday ¶ We drive to Campaniac with Kanigowski, Warrant Officer Sepkowski, one sergeant, and one civilian.",
+   "source_pl_approx": "14 I Niedziela ¶ Jedziemy z Kanigowskim i chor.",
+   "spoken": "January fourteenth, nineteen forty, Sunday. We drive to Kahm-pah-nyak with Kanigowski, Warrant Officer Sepkowski, one sergeant, and one civilian.",
+   "respellings": [
+    "14 1940 → fourteenth nineteen forty",
+    "Campaniac → Kahm pah nyak"
+   ],
+   "heard": "January 14, 1940. Sunday, we drive to Kahmpahniak with Kanigowski, warrant officer Sepkowski, on a sergeant and one civilian.",
+   "gate_status": "ok",
+   "gate_why": [
+    "omitted: kahm pah nyak"
+   ],
+   "seed": 107481,
+   "on_screen": [
+    {
+     "t": 878.54,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en078",
+   "index": 76,
+   "lang": "en",
+   "paragraph": 45,
+   "audio_start": 846.08,
+   "audio_end": 861.04,
+   "master_start": 891.08,
+   "master_end": 906.04,
+   "original": "We stopped at Staff Sergeant Kurnik's, who is the chief of the quartermaster company. Whole companies came for the service, so did everyone from the castle column. Kanigowski went to fetch Sagański.",
+   "source_pl_approx": "14 I Niedziela ¶ Jedziemy z Kanigowskim i chor. Sepkowskim i jednym sierżantem i jeden cywil do Campaniac. Zajechaliśmy do st. sierż. Kurnika który jest szefem komp.",
+   "spoken": "We stopped at Staff Sergeant Kurnik's, who is the chief of the quartermaster company. Whole companies came for the service, so did everyone from the castle column. Kanigowski went to fetch Sagański.",
+   "respellings": [],
+   "heard": "We stopped at Staff Sergeant Kurniks, who is the chief of the quartermaster company. Whole companies came for the service, so did everyone from the castle column. Kanigowski went to fetch Saganski.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107078,
+   "on_screen": [
+    {
+     "t": 891.08,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en079",
+   "index": 77,
+   "lang": "en",
+   "paragraph": 45,
+   "audio_start": 861.74,
+   "audio_end": 865.4,
+   "master_start": 906.74,
+   "master_end": 910.4,
+   "original": "And just before departure, Świtajewski showed up.",
+   "source_pl_approx": "Kurnika który jest szefem komp. gospodarczej. Na nabożeństwo przyszły kompanie więc wszyscy z kolumny zamkowej. Po Sagańskiego jeździł Kanigoski. A przed samym odjazdem przyszedł Świtajewski.",
+   "spoken": "And just before departure, Świtajewski showed up.",
+   "respellings": [],
+   "heard": "And just before departure, Świtajewski showed up.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107079,
+   "on_screen": [
+    {
+     "t": 906.74,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en080",
+   "index": 78,
+   "lang": "en",
+   "paragraph": 46,
+   "audio_start": 866.5,
+   "audio_end": 877.25,
+   "master_start": 911.5,
+   "master_end": 922.25,
+   "original": "We were at a café for cognac, then continued it at the billet. We return to Coetquidan by 12 o'clock. I am completely drunk.",
+   "source_pl_approx": "A przed samym odjazdem przyszedł Świtajewski.",
+   "spoken": "We were at a café for cognac, then continued it at the billet. We return to Kway-kee-dahn by twelve o'clock. Eye am completely drunk.",
+   "respellings": [
+    "Coetquidan → Kway kee dahn",
+    "12 → twelve"
+   ],
+   "heard": "We were at a cafe for cognac then continued it at the billet We returned to kwey kee done by 12 o'clock. I am completely drunk",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107080,
+   "on_screen": [
+    {
+     "t": 911.5,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en081",
+   "index": 79,
+   "lang": "en",
+   "paragraph": 47,
+   "audio_start": 878.35,
+   "audio_end": 891.41,
+   "master_start": 923.35,
+   "master_end": 936.41,
+   "original": "The Coetquidan orchestra gave a concert in front of headquarters. Right after the concert I say goodbye to Kanigowski, who leaves for Paris, while I go off to perform the nativity play.",
+   "source_pl_approx": "Byliśmy w kafejce na koniaku puźniej poprawiliśmy to na kwaterze. Powracamy do Coetquidan na godz.",
+   "spoken": "The Kway-kee-dahn orchestra gave a concert in front of headquarters. Right after the concert eye say goodbye to Kanigowski, who leaves for Paris, while eye go off to perform the nativity play.",
+   "respellings": [
+    "Coetquidan → Kway kee dahn"
+   ],
+   "heard": "The Quaiky Don Orchestra gave a concert in front of headquarters. Right after the concert I say goodbye to Kanigowski, who leaves for Paris, while I go off to perform the Nativity play.",
+   "gate_status": "ok",
+   "gate_why": [
+    "omitted: kway kee dahn"
+   ],
+   "seed": 107485,
+   "on_screen": [
+    {
+     "t": 923.35,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en082",
+   "index": 80,
+   "lang": "en",
+   "paragraph": 47,
+   "audio_start": 892.11,
+   "audio_end": 896.51,
+   "master_start": 937.11,
+   "master_end": 941.51,
+   "original": "We are missing Tychowski, Iwański, and Raczkowski.",
+   "source_pl_approx": "Powracamy do Coetquidan na godz. 12. Jestem kompletnie pijany. ¶ Orkiestra Coetquidańska koncertowała przed dowództwem. Zaraz po koncercie żegnam się z Kanigoskim który odjeżdża do Paryża a ja jadę odgrywać jasełka.",
+   "spoken": "We are missing Tychowski, Iwański, and Raczkowski.",
+   "respellings": [],
+   "heard": "We are missing Tychowski, Iwinski and Raczkowski.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107082,
+   "on_screen": [
+    {
+     "t": 937.11,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en083",
+   "index": 81,
+   "lang": "en",
+   "paragraph": 48,
+   "audio_start": 897.61,
+   "audio_end": 912.8,
+   "master_start": 942.61,
+   "master_end": 957.8,
+   "original": "We drive by truck to Augan, where the artillery is stationed, to pick up Raczkowski. There we perform one show without him. We perform on the school square. Then we drive to Campaniac.",
+   "source_pl_approx": "Zaraz po koncercie żegnam się z Kanigoskim który odjeżdża do Paryża a ja jadę odgrywać jasełka. Brak nam Tychowskiego Iwańskiego i Raczkowskiego. ¶ Jedziemy sam. ciężarowymi do Auguan gdzie stoi artyleria ażeby zabrać Raczkowskiego.",
+   "spoken": "We drive by truck to Augan, where the artillery is stationed, to pick up Raczkowski. There we perform one show without him. We perform on the school square. Then we drive to Kahm-pah-nyak.",
+   "respellings": [
+    "Campaniac → Kahm pah nyak"
+   ],
+   "heard": "We drive by truck to Aogan, where the artillery is stationed, to pick up Raczkowski. There we perform one show without him. We perform on the school square. Then we drive to Kahtpahniak.",
+   "gate_status": "ok",
+   "gate_why": [
+    "omitted: kahm pah nyak"
+   ],
+   "seed": 107487,
+   "on_screen": [
+    {
+     "t": 942.61,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en084",
+   "index": 82,
+   "lang": "en",
+   "paragraph": 48,
+   "audio_start": 913.5,
+   "audio_end": 929.99,
+   "master_start": 958.5,
+   "master_end": 974.99,
+   "original": "At the entrance to the town we come across a plane crash. The pilot ¶ lies dead on the road, and the aircraft is leaning against and smashed on the stone parapet of a bridge. The plane's tail lies in a meadow 200 meters from the plane.",
+   "source_pl_approx": "ciężarowymi do Auguan gdzie stoi artyleria ażeby zabrać Raczkowskiego. Tam odgrywamy jedno przedstawienie bez niego. Odgrywamy na placu szkolnym. Następnie jedziemy do Campaniak. Przy wjeździe do miasteczka spotykamy katastrofę samolotu.",
+   "spoken": "At the entrance to the town we come across a plane crash. The pilot lies dead on the road, and the aircraft is leaning against and smashed on the stone parapet of a bridge. The plane's tail lies in a meadow two hundred meters from the plane.",
+   "respellings": [
+    "200 → two hundred"
+   ],
+   "heard": "at the entrance to the town we come across a plane crash. The pilot lies dead on the road and the aircraft is leaning against and smashed on the stone parapet of a bridge. The plane's tail lies in a meadow 200 meters from the plane.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107115,
+   "on_screen": [
+    {
+     "t": 958.5,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en086",
+   "index": 83,
+   "lang": "en",
+   "paragraph": 49,
+   "audio_start": 931.09,
+   "audio_end": 944.83,
+   "master_start": 976.09,
+   "master_end": 989.83,
+   "original": "It is a French training aircraft. Eyewitnesses say that another plane clipped its tail with its landing gear in the air and cut it off completely. The whole town's mood is spoiled by this accident.",
+   "source_pl_approx": "Lotnik ¶ leży na szosie zabity a aparat oparty i zdruzgotany o murowaną poręcz mostu. Ogon samolotu leży na łące 200 metrów od samolotu. Jest to samolot ćwiczebny francuski. Naoczni świadkowie opowiadają że drugi samolot zawadził w powietrzu podwoziem o jego ogon i odciął go zupełnie.",
+   "spoken": "It is a French training aircraft. Eyewitnesses say that another plane clipped its tail with its landing gear in the air and cut it off completely. The whole town's mood is spoiled by this accident.",
+   "respellings": [],
+   "heard": "It is a French training aircraft. Eyewitnesses say that another plane clipped its tail with its landing gear in the air and cut it off completely. The whole town's mood is spoiled by this accident.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107086,
+   "on_screen": [
+    {
+     "t": 976.09,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en087",
+   "index": 84,
+   "lang": "en",
+   "paragraph": 49,
+   "audio_start": 945.53,
+   "audio_end": 954.18,
+   "master_start": 990.53,
+   "master_end": 999.18,
+   "original": "Even so, there were a lot of people. We performed the nativity play in a field and changed clothes in a roadside café (restaurant).",
+   "source_pl_approx": "Naoczni świadkowie opowiadają że drugi samolot zawadził w powietrzu podwoziem o jego ogon i odciął go zupełnie. Nastuj w całem miasteczku zepsuty jest tem wypadkiem. Mimo to ludzi było dużo.",
+   "spoken": "Even so, there were a lot of people. We performed the nativity play in a field and changed clothes in a roadside café (restaurant).",
+   "respellings": [],
+   "heard": "Even so, there were a lot of people. We performed the Nativity play in a field and changed clothes in a roadside cafe.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107087,
+   "on_screen": [
+    {
+     "t": 990.53,
+     "state": "avatar + journal 17R"
+    }
+   ]
+  },
+  {
+   "id": "e02en088",
+   "index": 85,
+   "lang": "en",
+   "paragraph": 50,
+   "audio_start": 955.28,
+   "audio_end": 961.29,
+   "master_start": 1000.28,
+   "master_end": 1006.29,
+   "original": "Afterward we were invited to the officers' casino, where we ate and drank well.",
+   "source_pl_approx": "Mimo to ludzi było dużo. Odegraliśmy jasełka na polu i przebieraliśmy się w przydrożnej kafejce (restauracji). ¶ Następnie zaproszono nas do kasyna gdzie dobrze żeśmy sobie podjedli i popili.",
+   "spoken": "Afterward we were invited to the officers' casino, where we ate and drank well.",
+   "respellings": [],
+   "heard": "Afterward we were invited to the officer's casino where we ate and drank well.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107088,
+   "on_screen": [
+    {
+     "t": 1000.28,
+     "state": "avatar + journal 17R"
+    },
+    {
+     "t": 1000.91,
+     "state": "avatar + journal 18L"
+    }
+   ]
+  },
+  {
+   "id": "e02en089",
+   "index": 86,
+   "lang": "en",
+   "paragraph": 50,
+   "audio_start": 962.39,
+   "audio_end": 976.68,
+   "master_start": 1007.39,
+   "master_end": 1021.68,
+   "original": "Major Żyrkiewicz, whom I already know from near Łuck, a very nice man, said that if not for the plane accident, people had already been assigned with drums to go around calling everyone to the performance.",
+   "source_pl_approx": "Następnie zaproszono nas do kasyna gdzie dobrze żeśmy sobie podjedli i popili. P mjr. Żyrkiewicz którego już znam z pod Łucka, bardzo miły człowiek powiedział że gdyby nie wypadek samolotowy to byli już ludzie wyznaczeni z bembnami i mieli zwoływać na przedstawienie.",
+   "spoken": "Major Żyrkiewicz, whom eye already know from near Wootsk, a very nice man, said that if not for the plane accident, people had already been assigned with drums to go around calling everyone to the performance.",
+   "respellings": [
+    "Łuck → Wootsk"
+   ],
+   "heard": "Major Žirkevič, whom I already know from near Wódzk, a very nice man, said that if not for the plane accident, people had already been assigned with drums to go around calling everyone to the performance.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107190,
+   "on_screen": [
+    {
+     "t": 1007.39,
+     "state": "avatar + journal 18L"
+    }
+   ]
+  },
+  {
+   "id": "e02en090",
+   "index": 87,
+   "lang": "en",
+   "paragraph": 51,
+   "audio_start": 977.78,
+   "audio_end": 993.57,
+   "master_start": 1022.78,
+   "master_end": 1038.57,
+   "original": "Then we went to a place whose name I don't remember, but which we nicknamed \"Pink-Ponk.\" The motorized cavalry is billeted there, and Janta-Połczyński, the author of the nativity play, is an officer there.",
+   "source_pl_approx": "Następnie pojechaliśmy do miejscowości której nazwy nie pamiętam a po naszemu nazywała się Pink-Ponk. Kwateruje tam kawalerja motorowa a jest tam oficerem Janta Połczyński autor jasełek. Odegraliśmy jasełka na tle murów starego kościoła przy świetle pochodni, udało się bardzo dobrze.",
+   "spoken": "Then we went to a place whose name eye don't remember, but which we nicknamed \"Pink-Ponk.\" The motorized cavalry is billeted there, and Yanta-Połczyński, the author of the nativity play, is an officer there.",
+   "respellings": [
+    "Janta → Yanta"
+   ],
+   "heard": "Then we went to a place whose name I don't remember, but which we nicknamed Pinkpong. The motorized cavalry is billeted there, and Jan Tapociński, the author of the Nativity play, is an officer there.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107626,
+   "on_screen": [
+    {
+     "t": 1022.78,
+     "state": "journal 18L dimmed + PHOTO CARD ph4 (s018_L_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en091",
+   "index": 88,
+   "lang": "en",
+   "paragraph": 51,
+   "audio_start": 994.27,
+   "audio_end": 1008.65,
+   "master_start": 1039.27,
+   "master_end": 1053.65,
+   "original": "We performed the nativity play against the backdrop of the walls of an old church, by torchlight; it turned out very well. After the performance we were taken to the recreation room for a reception.",
+   "source_pl_approx": "Odegraliśmy jasełka na tle murów starego kościoła przy świetle pochodni, udało się bardzo dobrze. Po przedstawieniu zaprowadzono nas do świetlicy na przyjęcie. Piliśmy tylko herbatę.",
+   "spoken": "We performed the nativity play against the backdrop of the walls of an old church, by torchlight; it turned out very well. After the performance we were taken to the recreation room for a reception.",
+   "respellings": [],
+   "heard": "We performed the Nativity play against the backdrop of the walls of an old church by torchlight. It turned out very well. After the performance we were taken to the recreation room for a reception.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107091,
+   "on_screen": [
+    {
+     "t": 1039.27,
+     "state": "journal 18L dimmed + PHOTO CARD ph4 (s018_L_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en092",
+   "index": 89,
+   "lang": "en",
+   "paragraph": 51,
+   "audio_start": 1009.35,
+   "audio_end": 1014.98,
+   "master_start": 1054.35,
+   "master_end": 1059.98,
+   "original": "We drank only tea. We return to Coetquidan at 8:30 p.m.",
+   "source_pl_approx": "Piliśmy tylko herbatę. Wracamy do Coetquidan o godz. 20-30. ¶ Zdjęcia z jasełek w Coetquidan, fot.",
+   "spoken": "We drank only tea. We return to Kway-kee-dahn at eight thirty P M",
+   "respellings": [
+    "Coetquidan → Kway kee dahn",
+    "8 30 → eight thirty"
+   ],
+   "heard": "We drank only tea. We returned to Kwaki Dan at 8.30 pm.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107092,
+   "on_screen": [
+    {
+     "t": 1054.35,
+     "state": "journal 18L dimmed + PHOTO CARD ph4 (s018_L_i1.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en093",
+   "index": 90,
+   "lang": "en",
+   "paragraph": 52,
+   "audio_start": 1016.08,
+   "audio_end": 1022.58,
+   "master_start": 1061.08,
+   "master_end": 1067.58,
+   "original": "Photographs from the nativity play in Coetquidan, photo by Bożenko",
+   "source_pl_approx": "Zdjęcia z jasełek w Coetquidan, fot. Bożenko ¶ 15 I 40.",
+   "spoken": "Photographs from the nativity play in Kway-kee-dahn, photo bye Bożenko",
+   "respellings": [
+    "Coetquidan → Kway kee dahn",
+    "by → bye"
+   ],
+   "heard": "Photographs from the Nativity Play in Quakey Dun. Photo by Bożenko",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 110191,
+   "on_screen": [
+    {
+     "t": 1061.08,
+     "state": "journal 18L dimmed + PHOTO CARD ph5 (s018_L_i2.jpg), avatar out"
+    },
+    {
+     "t": 1067.37,
+     "state": "journal 18R dimmed + PHOTO CARD ph5 (s018_L_i2.jpg), avatar out"
+    }
+   ]
+  },
+  {
+   "id": "e02en094",
+   "index": 91,
+   "lang": "en",
+   "paragraph": 53,
+   "audio_start": 1023.68,
+   "audio_end": 1032.39,
+   "master_start": 1068.68,
+   "master_end": 1077.39,
+   "original": "January 15, 1940 - I make efforts to be released from the Assembly Station, but without success.",
+   "source_pl_approx": "Bożenko ¶ 15 I 40. Robię starania o zwolnienie ze stacji Zbornej ale bez skutku. Wieczór kpr. Miller rozsiewa pogłoski że Niemcy napadli na Holandię.",
+   "spoken": "January fifteenth, nineteen forty. Eye make efforts to be released from the Assembly Station, but without success.",
+   "respellings": [
+    "15 1940 → fifteenth nineteen forty"
+   ],
+   "heard": "January 15, 1940. I make efforts to be released from the assembly station, but without success.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107232,
+   "on_screen": [
+    {
+     "t": 1068.68,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en095",
+   "index": 92,
+   "lang": "en",
+   "paragraph": 53,
+   "audio_start": 1033.09,
+   "audio_end": 1045.01,
+   "master_start": 1078.09,
+   "master_end": 1090.01,
+   "original": "In the evening Corporal Miller spreads rumors that the Germans have attacked Holland. Later it turned out they had only concentrated troops there, some 15 ¶ divisions strong.",
+   "source_pl_approx": "Miller rozsiewa pogłoski że Niemcy napadli na Holandię. Później okazało się że tylko skoncentrowali tam wojska w sile 15 ¶ dywizji.",
+   "spoken": "In the evening Corporal Miller spreads rumors that the Germans have attacked Holland. Later it turned out they had only concentrated troops there, some fifteen divisions strong.",
+   "respellings": [
+    "15 → fifteen"
+   ],
+   "heard": "In the evening, Corporal Miller spreads rumors that the Germans have attacked Holland. Later it turned out they had only concentrated troops there, some 15 divisions strong.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107163,
+   "on_screen": [
+    {
+     "t": 1078.09,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en097",
+   "index": 93,
+   "lang": "en",
+   "paragraph": 55,
+   "audio_start": 1046.11,
+   "audio_end": 1056.91,
+   "master_start": 1091.11,
+   "master_end": 1101.91,
+   "original": "January 16, 1940, Tuesday ¶ The first light snow fell during the night. It melted, and in the evening a proper blizzard.",
+   "source_pl_approx": "16 I 40 Wtorek ¶ W nocy spadł pierwszy mały śnieg.",
+   "spoken": "January sixteenth, nineteen forty, Tuesday. The first light snow fell during the night. It melted, and in the evening a proper blizzard.",
+   "respellings": [
+    "16 1940 → sixteenth nineteen forty"
+   ],
+   "heard": "January 16, 1940, Tuesday, the first light snow fell during the night. It melted, and in the evening a proper blizzard.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107165,
+   "on_screen": [
+    {
+     "t": 1091.11,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en098",
+   "index": 94,
+   "lang": "en",
+   "paragraph": 55,
+   "audio_start": 1057.61,
+   "audio_end": 1068.72,
+   "master_start": 1102.61,
+   "master_end": 1113.72,
+   "original": "Kanigowski arrived, ate dinner at my place, and afterward we went over to the canteen where Kanigowski treated us to beer, then he left for Paris.",
+   "source_pl_approx": "16 I 40 Wtorek ¶ W nocy spadł pierwszy mały śnieg. Stopnia a wieczór pożądna zadymka.",
+   "spoken": "Kanigowski arrived, eight dinner at my place, and afterward we went over to the canteen where Kanigowski treated us to beer, then he left for Paris.",
+   "respellings": [
+    "ate → eight"
+   ],
+   "heard": "Kanigowski arrived, ate dinner at my place, and afterward we went over to the canteen where Kanigowski treated us to beer. Then he left for Paris.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107129,
+   "on_screen": [
+    {
+     "t": 1102.61,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en099",
+   "index": 95,
+   "lang": "en",
+   "paragraph": 55,
+   "audio_start": 1069.42,
+   "audio_end": 1081.92,
+   "master_start": 1114.42,
+   "master_end": 1126.92,
+   "original": "In the morning I went to barrack H65, where the Armored Forces assembly station is, so that an Armored Forces officer would agree to accept me into the Armored Forces.",
+   "source_pl_approx": "Stopnia a wieczór pożądna zadymka. Przyjechał Kanigowski zjadł u mnie obiad a po obiedzie podjechaliśmy pod kantynę i Kanigoszczak fundował piwo, i odjechał do Paryża.",
+   "spoken": "In the morning eye went to barrack H sixty-five, where the Armored Forces assembly station is, so that an Armored Forces officer would agree to accept me into the Armored Forces.",
+   "respellings": [
+    "H65 → H sixty five"
+   ],
+   "heard": "In the morning I went to barrack H65, where the Armored Forces assembly station is, so that an armored forces officer would agree to accept me into the armored forces.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107099,
+   "on_screen": [
+    {
+     "t": 1114.42,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en100",
+   "index": 96,
+   "lang": "en",
+   "paragraph": 55,
+   "audio_start": 1082.62,
+   "audio_end": 1086.39,
+   "master_start": 1127.62,
+   "master_end": 1131.39,
+   "original": "Unfortunately Lieutenant Czerniewski had left for Rennes.",
+   "source_pl_approx": "Z rana chodziłem do baraku H65 gdzie znajduje się stacja zborna Broni Panc. ażeby oficer B.P. zgodził się na przyjęcie mnie do Br.",
+   "spoken": "Unfortunately Lieutenant Czerniewski had left for Ren.",
+   "respellings": [
+    "Rennes → Ren"
+   ],
+   "heard": "Unfortunately, Lieutenant Chernevsky had left for Ren.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107100,
+   "on_screen": [
+    {
+     "t": 1127.62,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en101",
+   "index": 97,
+   "lang": "en",
+   "paragraph": 55,
+   "audio_start": 1087.09,
+   "audio_end": 1097.48,
+   "master_start": 1132.09,
+   "master_end": 1142.48,
+   "original": "Nevertheless Warrant Officer Czapiński, with Lieutenant Colonel Hoffbauer's consent, sent in a request for my transfer to be included in the order.",
+   "source_pl_approx": "zgodził się na przyjęcie mnie do Br. Panc. Niestety por. Czerniewski wyjechał do Rennes. Mimo to p. chor. Czapiński za zgodą ppłk Hoffbauera posłał wniosek do rozkazu o przeniesienie.",
+   "spoken": "Nevertheless Warrant Officer Czapiński, with Lieutenant Colonel Hoffbauer's consent, sent in a request for my transfer to be included in the order.",
+   "respellings": [],
+   "heard": "Nevertheless, Warrant Officer Czapinski, with Lieutenant Colonel Hofbauer's consent, sent in a request for my transfer to be included in the order.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107101,
+   "on_screen": [
+    {
+     "t": 1132.09,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en102",
+   "index": 98,
+   "lang": "en",
+   "paragraph": 55,
+   "audio_start": 1098.18,
+   "audio_end": 1108.89,
+   "master_start": 1143.18,
+   "master_end": 1153.89,
+   "original": "In the afternoon French artillery was firing on the range. I went to see, but it was too late; instead I saw old-type French tanks.",
+   "source_pl_approx": "Czapiński za zgodą ppłk Hoffbauera posłał wniosek do rozkazu o przeniesienie. Po południu artyleria francuska strzelała na poligonie. Ja poszedłem zobaczyć lecz było zapuźno zato widziałem czołgi francuskie starego typu.",
+   "spoken": "In the afternoon French artillery was firing on the range. Eye went to see, but it was too late; instead eye saw old-type French tanks.",
+   "respellings": [],
+   "heard": "In the afternoon French artillery was firing on the range. I went to see, but it was too late. Instead I saw old type French tanks.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107102,
+   "on_screen": [
+    {
+     "t": 1143.18,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en103",
+   "index": 99,
+   "lang": "en",
+   "paragraph": 56,
+   "audio_start": 1109.99,
+   "audio_end": 1120.01,
+   "master_start": 1154.99,
+   "master_end": 1165.01,
+   "original": "January 17, 1940, Wednesday ¶ Snow and frost down to 7 degrees, and on top of that a temporary lack of coal.",
+   "source_pl_approx": "17 I Środa ¶ Śnieg i mróz dochodzący do 7 stopni do tego chwilowy brak węgla.",
+   "spoken": "January seventeenth, nineteen forty, Wednesday. Snow and frost down to seven degrees, and on top of that a temporary lack of coal.",
+   "respellings": [
+    "17 1940 → seventeenth nineteen forty",
+    "7 → seven"
+   ],
+   "heard": "January 17, 1940, Wednesday. Snow and frost down to 7 degrees, and on top of that a temporary lack of coal.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107103,
+   "on_screen": [
+    {
+     "t": 1154.99,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en104",
+   "index": 100,
+   "lang": "en",
+   "paragraph": 56,
+   "audio_start": 1120.71,
+   "audio_end": 1131.5,
+   "master_start": 1165.71,
+   "master_end": 1176.5,
+   "original": "I was transferred by order of Camp Command to the Armored Forces Battalion. Order No. 16 of January 17, 1940.",
+   "source_pl_approx": "17 I Środa ¶ Śnieg i mróz dochodzący do 7 stopni do tego chwilowy brak węgla. Zostałem przeniesiony rozkazem Komendy Obozu do Baonu Broni Pancernej.",
+   "spoken": "Eye was transferred by order of Camp Command to the Armored Forces Battalion. Order No. sixteen of January seventeenth, nineteen forty.",
+   "respellings": [
+    "16 → sixteen",
+    "17 1940 → seventeenth nineteen forty"
+   ],
+   "heard": "I was transferred by order of Camp Command to the Armored Forces Battalion. Order No. 16 of January 17, 1940.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107104,
+   "on_screen": [
+    {
+     "t": 1165.71,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en105",
+   "index": 101,
+   "lang": "en",
+   "paragraph": 56,
+   "audio_start": 1132.2,
+   "audio_end": 1144.49,
+   "master_start": 1177.2,
+   "master_end": 1189.49,
+   "original": "I seem to have luck with this number, since my arrival at the camp and confirmation of rank were also in Order No. 16, of October 10, 1939.",
+   "source_pl_approx": "Zostałem przeniesiony rozkazem Komendy Obozu do Baonu Broni Pancernej. № rozkazu 16 z dnia 17 I 40 r. Mam szczęście do tego numeru bo przybycie do obozu i stwierdzenie stopnia było w rozkazie № 16 z dnia 10 X 39.",
+   "spoken": "Eye seem to have luck with this number, since my arrival at the camp and confirmation of rank were also in Order No. sixteen, of October tenth, nineteen thirty-nine.",
+   "respellings": [
+    "16 → sixteen",
+    "10 1939 → tenth nineteen thirty nine"
+   ],
+   "heard": "I seem to have luck with this number, since my arrival at the camp and confirmation of rank were also in order No. 16, of October 10, 1939.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107641,
+   "on_screen": [
+    {
+     "t": 1177.2,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en106",
+   "index": 102,
+   "lang": "en",
+   "paragraph": 56,
+   "audio_start": 1145.19,
+   "audio_end": 1153.34,
+   "master_start": 1190.19,
+   "master_end": 1198.34,
+   "original": "Tomorrow I am to hand over the storeroom to Corporal Walczak, with Warrant Officer Kapusta doing the accounting.",
+   "source_pl_approx": "Mam szczęście do tego numeru bo przybycie do obozu i stwierdzenie stopnia było w rozkazie № 16 z dnia 10 X 39. Jutro mam oddać magazyn kpr.",
+   "spoken": "Tomorrow eye am to hand over the storeroom to Corporal Walczak, with Warrant Officer Kapusta doing the accounting.",
+   "respellings": [],
+   "heard": "Tomorrow I am to hand over the storeroom to Corporal Walczak with warrant officer Kapusta doing the accounting.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107106,
+   "on_screen": [
+    {
+     "t": 1190.19,
+     "state": "avatar + journal 18R"
+    }
+   ]
+  },
+  {
+   "id": "e02en107",
+   "index": 103,
+   "lang": "en",
+   "paragraph": 57,
+   "audio_start": 1154.44,
+   "audio_end": 1158.81,
+   "master_start": 1199.44,
+   "master_end": 1203.81,
+   "original": "All day I am occupied with the stamping of blankets by the French.",
+   "source_pl_approx": "Jutro mam oddać magazyn kpr. Walczakowi a obliczać ma chor. Kapusta. ¶ Cały dzień kręcę się przy stemplowaniu koców przez Francuzów.",
+   "spoken": "All day eye am occupied with the stamping of blankets by the French.",
+   "respellings": [],
+   "heard": "All day I am occupied with the stamping of blankets by the French.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107107,
+   "on_screen": [
+    {
+     "t": 1199.44,
+     "state": "avatar + journal 18R"
+    },
+    {
+     "t": 1201.85,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en108",
+   "index": 104,
+   "lang": "en",
+   "paragraph": 57,
+   "audio_start": 1159.51,
+   "audio_end": 1168.57,
+   "master_start": 1204.51,
+   "master_end": 1213.57,
+   "original": "The padlocks that I had bought at one point, and for which Second Lieutenant Plewnia had reimbursed me, I handed over - 9 of them.",
+   "source_pl_approx": "Cały dzień kręcę się przy stemplowaniu koców przez Francuzów. Kłódki które swego czasu kupiłem a za które pieniądze zwrócił mi ppor. Plewnia oddałem w ilości 9 szt.",
+   "spoken": "The padlocks that eye had bought at one point, and for which Second Lieutenant Plewnia had reimbursed me, eye handed over - nine of them.",
+   "respellings": [
+    "9 → nine"
+   ],
+   "heard": "The padlocks that I had bought at one point, and for which 2nd Lt. Plunja had rainburst me, I handed over. 9 of them.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107108,
+   "on_screen": [
+    {
+     "t": 1204.51,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en109",
+   "index": 105,
+   "lang": "en",
+   "paragraph": 58,
+   "audio_start": 1169.67,
+   "audio_end": 1173.92,
+   "master_start": 1214.67,
+   "master_end": 1218.92,
+   "original": "January 18, 1940, Thursday",
+   "source_pl_approx": "18 I Czwartek ¶ Rano idę się zameldować do Stacji Zbornej Broni Panc.",
+   "spoken": "January eighteenth, nineteen forty, Thursday.",
+   "respellings": [
+    "18 1940 → eighteenth nineteen forty"
+   ],
+   "heard": "January 18, 1940, Thursday.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107109,
+   "on_screen": [
+    {
+     "t": 1214.67,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en110",
+   "index": 106,
+   "lang": "en",
+   "paragraph": 58,
+   "audio_start": 1174.62,
+   "audio_end": 1185.64,
+   "master_start": 1219.62,
+   "master_end": 1230.64,
+   "original": "In the morning I go to report to the Armored Forces Assembly Station in barrack H65, but after waiting two hours I did not find the officer in.",
+   "source_pl_approx": "18 I Czwartek ¶ Rano idę się zameldować do Stacji Zbornej Broni Panc. w baraku H65 lecz po dwugodzinnym oczekiwaniu nie zastałem oficera.",
+   "spoken": "In the morning eye go to report to the Armored Forces Assembly Station in barrack H sixty-five, but after waiting two hours eye did not find the officer in.",
+   "respellings": [
+    "H65 → H sixty five"
+   ],
+   "heard": "In the morning I go to report to the Armored Forces Assembly Station in Barak H-65, but after waiting 2 hours I did not find the officer in.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107481,
+   "on_screen": [
+    {
+     "t": 1219.62,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en111",
+   "index": 107,
+   "lang": "en",
+   "paragraph": 58,
+   "audio_start": 1186.34,
+   "audio_end": 1195.15,
+   "master_start": 1231.34,
+   "master_end": 1240.15,
+   "original": "I return to the Assembly Station and hand over the storeroom to Corporal Walczak, with Warrant Officer Kapusta doing the accounting.",
+   "source_pl_approx": "Powracam na Stację Zborną i oddaję magazyn kpr. Walczakowi oblicza chor. Kapusta. Pan chor. bawił się w szczegóły a z tego powodu nie zdążył bym na samochód, którym mam odjechać do Campaniac więc prosiłem o przyśpieszenie tej sprawy",
+   "spoken": "Eye return to the Assembly Station and hand over the storeroom to Corporal Walczak, with Warrant Officer Kapusta doing the accounting.",
+   "respellings": [],
+   "heard": "I return to the assembly station and hand over the storeroom into Corporal Walczak with Warrant Officer Kapusta doing the accounting.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107111,
+   "on_screen": [
+    {
+     "t": 1231.34,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en112",
+   "index": 108,
+   "lang": "en",
+   "paragraph": 58,
+   "audio_start": 1195.85,
+   "audio_end": 1210.35,
+   "master_start": 1240.85,
+   "master_end": 1255.35,
+   "original": "The warrant officer fussed over the details, on account of which I would have missed the truck I was supposed to leave on for Campaniac, so I asked Lieutenant Colonel Hoffbauer to speed up the matter, which helped.",
+   "source_pl_approx": "bawił się w szczegóły a z tego powodu nie zdążył bym na samochód, którym mam odjechać do Campaniac więc prosiłem o przyśpieszenie tej sprawy p. ppłk. Hoffbauera to pomogło. ¶ Po południu idę szukać samochodu lecz bez owocnie.",
+   "spoken": "The warrant officer fussed over the details, on account of which eye would have missed the truck eye was supposed to leave on for Kahm-pah-nyak, so eye asked Lieutenant Colonel Hoffbauer to speed up the matter, which helped.",
+   "respellings": [
+    "Campaniac → Kahm pah nyak"
+   ],
+   "heard": "The warrant officer fussed over the details, on account of which I would have missed the truck I was supposed to leave on for Kampaniak, so I asked Lieutenant Colonel Hofbauer to speed up the matter, which helped.",
+   "gate_status": "ok",
+   "gate_why": [
+    "omitted: kahm pah nyak"
+   ],
+   "seed": 107516,
+   "on_screen": [
+    {
+     "t": 1240.85,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en113",
+   "index": 109,
+   "lang": "en",
+   "paragraph": 59,
+   "audio_start": 1211.45,
+   "audio_end": 1220.92,
+   "master_start": 1256.45,
+   "master_end": 1265.92,
+   "original": "In the afternoon I go looking for the truck, but without success. In the evening I hold a farewell party with money we collected together.",
+   "source_pl_approx": "Po południu idę szukać samochodu lecz bez owocnie. Wieczór robię pożegnanie za wspólnie zebrane pieniądze.",
+   "spoken": "In the afternoon eye go looking for the truck, but without success. In the evening eye hold a farewell party with money we collected together.",
+   "respellings": [],
+   "heard": "In the afternoon I go looking for the truck, but without success. In the evening I hold a farewell party with money we collected together.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107113,
+   "on_screen": [
+    {
+     "t": 1256.45,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en114",
+   "index": 110,
+   "lang": "en",
+   "paragraph": 60,
+   "audio_start": 1222.02,
+   "audio_end": 1233.02,
+   "master_start": 1267.02,
+   "master_end": 1278.02,
+   "original": "January 19, 1940, Friday ¶ I go to barrack H65, where the drivers sleep, and go with them to get the truck.",
+   "source_pl_approx": "19 I 40 Piątek ¶ Udaję się do baraku H65 gdzie śpią szoferzy i z nimi idę po wóz.",
+   "spoken": "January nineteenth, nineteen forty, Friday. Eye go to barrack H sixty-five, where the drivers sleep, and go with them to get the truck.",
+   "respellings": [
+    "19 1940 → nineteenth nineteen forty",
+    "H65 → H sixty five"
+   ],
+   "heard": "January 19th 1940 Friday, I go to Barak H 65 Where the drivers sleep and go with them to get the truck",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107114,
+   "on_screen": [
+    {
+     "t": 1267.02,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en115",
+   "index": 111,
+   "lang": "en",
+   "paragraph": 60,
+   "audio_start": 1233.72,
+   "audio_end": 1243.93,
+   "master_start": 1278.72,
+   "master_end": 1288.93,
+   "original": "After loading the provisions we drive off to Campaniac via Guer. After reporting to headquarters I was assigned to quarters shared with twelve other fellows.",
+   "source_pl_approx": "19 I 40 Piątek ¶ Udaję się do baraku H65 gdzie śpią szoferzy i z nimi idę po wóz. Po załadowaniu prowiantu odjeżdżamy do Campaniak przez Guer. Po zameldowaniu się w dowództwie otrzymałem przydział do Komp. Gospodarczej. Otrzymałem kwaterę w której mieszka 12 kolegów.",
+   "spoken": "After loading the provisions we drive off to Campaniac via Guer. After reporting to headquarters, eye was assigned to quarters shared with twelve other fellows.",
+   "respellings": [],
+   "heard": "After loading the provisions we drive off to Kampaniak via G. After reporting to headquarters I was assigned to quarters shared with 12 other fellows.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107348,
+   "on_screen": [
+    {
+     "t": 1278.72,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en116",
+   "index": 112,
+   "lang": "en",
+   "paragraph": 60,
+   "audio_start": 1244.63,
+   "audio_end": 1252.98,
+   "master_start": 1289.63,
+   "master_end": 1297.98,
+   "original": "Conditions here are much worse than in Coetquidan, since we sleep on straw in an enormous hall with a medieval fireplace.",
+   "source_pl_approx": "Warunki są tu dużo gorsze niż w Coetquidan bo śpimy na łomie sala ogromna kominek średniowieczny. Dwa razy dziennie dają kawę a raz dziennie to jest na obiad dają mięso zupę i kartofle lub makaron.",
+   "spoken": "Conditions here are much worse than in Kway-kee-dahn, since we sleep on straw in an enormous hall with a medieval fireplace.",
+   "respellings": [
+    "Coetquidan → Kway kee dahn"
+   ],
+   "heard": "Conditions here are much worse than in Kwai Kyi Dan, since we sleep on straw in an enormous hall with a medieval fireplace.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107217,
+   "on_screen": [
+    {
+     "t": 1289.63,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en117",
+   "index": 113,
+   "lang": "en",
+   "paragraph": 60,
+   "audio_start": 1253.68,
+   "audio_end": 1262.95,
+   "master_start": 1298.68,
+   "master_end": 1307.95,
+   "original": "Coffee is given out twice a day, and once a day, at dinner, they give meat, soup, and potatoes or pasta.",
+   "source_pl_approx": "Szefem kompanii jest st. sier. Kurnik.",
+   "spoken": "Coffee is given out twice a day, and once a day, at dinner, they give meat, soup, and potatoes or pasta.",
+   "respellings": [],
+   "heard": "Coffee is given out twice a day and once a day at dinner they give meat, soup and potatoes or pasta.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107117,
+   "on_screen": [
+    {
+     "t": 1298.68,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en118",
+   "index": 114,
+   "lang": "en",
+   "paragraph": 61,
+   "audio_start": 1264.05,
+   "audio_end": 1267.31,
+   "master_start": 1309.05,
+   "master_end": 1312.31,
+   "original": "The company sergeant major is Staff Sergeant Kurnik.",
+   "source_pl_approx": "20 I 40 Sobota ¶ Do południa byłem w lesie po drzewo na opał.",
+   "spoken": "The company sergeant major is Staff Sergeant Kurnik.",
+   "respellings": [],
+   "heard": "The company sergeant major is Staff Sergeant Kurnik.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107219,
+   "on_screen": [
+    {
+     "t": 1309.05,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en119",
+   "index": 115,
+   "lang": "en",
+   "paragraph": 62,
+   "audio_start": 1268.41,
+   "audio_end": 1278.9,
+   "master_start": 1313.41,
+   "master_end": 1323.9,
+   "original": "January 20, 1940, Saturday ¶ In the morning I was in the forest gathering firewood. In the afternoon, chopping wood.",
+   "source_pl_approx": "20 I 40 Sobota ¶ Do południa byłem w lesie po drzewo na opał. Po południu rąbanie drzewa.",
+   "spoken": "January twentieth, nineteen forty, Saturday. In the morning eye was in the forest gathering firewood. In the afternoon, chopping wood.",
+   "respellings": [
+    "20 1940 → twentieth nineteen forty"
+   ],
+   "heard": "January 20, 1940 Saturday In the morning I was in the forest gathering firewood In the afternoon chopping wood",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107257,
+   "on_screen": [
+    {
+     "t": 1313.41,
+     "state": "avatar + journal 19L"
+    }
+   ]
+  },
+  {
+   "id": "e02en120",
+   "index": 116,
+   "lang": "en",
+   "paragraph": 63,
+   "audio_start": 1280.0,
+   "audio_end": 1292.64,
+   "master_start": 1325.0,
+   "master_end": 1337.64,
+   "original": "January 21, 1940, Sunday ¶ Mass at 9 o'clock, celebrated by a Polish priest; we spend the rest of the day playing cards.",
+   "source_pl_approx": "21 I 40 Niedziela ¶ Nabożeństwo o godz. 9 odprawiane przez polskiego księdza, resztę dnia spędzamy na grze w karty.",
+   "spoken": "January twenty-first, nineteen forty, Sunday. Mass at nine o'clock, celebrated by a Polish priest; we spend the rest of the day playing cards.",
+   "respellings": [
+    "21 1940 → twenty first nineteen forty",
+    "9 → nine"
+   ],
+   "heard": "January 21, 1940, Sunday. Mass at 9 o'clock, celebrated by a Polish priest. We spent the rest of the day playing cards.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107120,
+   "on_screen": [
+    {
+     "t": 1325.0,
+     "state": "avatar + journal 19L"
+    },
+    {
+     "t": 1326.5,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en121",
+   "index": 117,
+   "lang": "en",
+   "paragraph": 64,
+   "audio_start": 1293.74,
+   "audio_end": 1306.65,
+   "master_start": 1338.74,
+   "master_end": 1351.65,
+   "original": "January 22, 1940, Monday January 23, 1940, Tuesday Time passes playing cards and eating.",
+   "source_pl_approx": "22 I 40 Poniedziałek 23 I 40 Wtorek Czas płynie na grze w karty i jedzeniu.",
+   "spoken": "January twenty-second, nineteen forty, Monday. January twenty-third, nineteen forty, Tuesday. Time passes playing cards and eating.",
+   "respellings": [
+    "22 1940 → twenty second nineteen forty",
+    "23 1940 → twenty third nineteen forty"
+   ],
+   "heard": "January 22, 1940. Monday. January 23, 1940. Tuesday. Time passes playing cards and eating.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107158,
+   "on_screen": [
+    {
+     "t": 1338.74,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en122",
+   "index": 118,
+   "lang": "en",
+   "paragraph": 64,
+   "audio_start": 1307.35,
+   "audio_end": 1315.19,
+   "master_start": 1352.35,
+   "master_end": 1360.19,
+   "original": "We play cards in such a way that the winner pays nothing, and the losers each pay 25 centimes for candles.",
+   "source_pl_approx": "W karty gramy w ten sposób że wygrany nie płaci nic a przegrani płacą po 25 centimów na światło (świece).",
+   "spoken": "We play cards in such a way that the winner pays nothing, and the losers each pay twenty-five centimes for candles.",
+   "respellings": [
+    "25 → twenty five"
+   ],
+   "heard": "We play cards in such a way that the winner pays nothing, and the losers each pay 25 centims for candles.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107153,
+   "on_screen": [
+    {
+     "t": 1352.35,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en123",
+   "index": 119,
+   "lang": "en",
+   "paragraph": 65,
+   "audio_start": 1316.29,
+   "audio_end": 1331.38,
+   "master_start": 1361.29,
+   "master_end": 1376.38,
+   "original": "January 24, 1940, Wednesday ¶ We go to the training ground for wood, but because of firing we were not let in, so we gathered wood in the farmers' fields, where there was plenty.",
+   "source_pl_approx": "24 I 40 Środa ¶ Jedziemy po drzewo na poligon lecz z powodu strzelania nas nie wpuszczono przeto nazbieraliśmy drzewa na polach chłopskich gdzie go było sporo.",
+   "spoken": "January twenty-fourth, nineteen forty, Wednesday. We go to the training ground for wood, but because of firing we were not let in, so we gathered wood in the farmers' fields, where there was plenty.",
+   "respellings": [
+    "24 1940 → twenty fourth nineteen forty"
+   ],
+   "heard": "January 24, 1940, Wednesday. We go to the training ground for wood, but because of firing we were not let in, so we gathered wood in the farmer's fields, where there was plenty.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107123,
+   "on_screen": [
+    {
+     "t": 1361.29,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en124",
+   "index": 120,
+   "lang": "en",
+   "paragraph": 65,
+   "audio_start": 1332.08,
+   "audio_end": 1337.02,
+   "master_start": 1377.08,
+   "master_end": 1382.02,
+   "original": "I write a letter to Irenka. My cut finger is bothering me.",
+   "source_pl_approx": "24 I 40 Środa ¶ Jedziemy po drzewo na poligon lecz z powodu strzelania nas nie wpuszczono przeto nazbieraliśmy drzewa na polach chłopskich gdzie go było sporo. Piszę list do Irenki. Palec skaleczony dokucza mi.",
+   "spoken": "Eye write a letter to Irenka. My cut finger is bothering me.",
+   "respellings": [],
+   "heard": "I write a letter to Irenka. My cat finger is bothering me.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107161,
+   "on_screen": [
+    {
+     "t": 1377.08,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en125",
+   "index": 121,
+   "lang": "en",
+   "paragraph": 66,
+   "audio_start": 1338.12,
+   "audio_end": 1346.58,
+   "master_start": 1383.12,
+   "master_end": 1391.58,
+   "original": "January 25, 1940, Thursday Same as the previous day - going for wood.",
+   "source_pl_approx": "25 I 40 Czwartek Jak poprzedni jazda po drzewo.",
+   "spoken": "January twenty-fifth, nineteen forty, Thursday. Same as the previous day - going for wood.",
+   "respellings": [
+    "25 1940 → twenty fifth nineteen forty"
+   ],
+   "heard": "January 25th, 1940. Thursday. Same as the previous day. Going forward.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107465,
+   "on_screen": [
+    {
+     "t": 1383.12,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en126",
+   "index": 122,
+   "lang": "en",
+   "paragraph": 67,
+   "audio_start": 1347.68,
+   "audio_end": 1356.18,
+   "master_start": 1392.68,
+   "master_end": 1401.18,
+   "original": "January 26, 1940, Friday After the flags are raised, an hour of exercises.",
+   "source_pl_approx": "26 I 40 Piątek Po wywieszeniu flag godzina ćwiczeń.",
+   "spoken": "January twenty-sixth, nineteen forty, Friday. After the flags are raised, an hour of exercises.",
+   "respellings": [
+    "26 1940 → twenty sixth nineteen forty"
+   ],
+   "heard": "January 26, 1940, Friday. After the flags are raised, an hour of exercises.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107163,
+   "on_screen": [
+    {
+     "t": 1392.68,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en127",
+   "index": 123,
+   "lang": "en",
+   "paragraph": 68,
+   "audio_start": 1357.28,
+   "audio_end": 1364.06,
+   "master_start": 1402.28,
+   "master_end": 1409.06,
+   "original": "January 27, 1940, Saturday. Nothing important.",
+   "source_pl_approx": "27 I 40 Sobota Nic ważnego.",
+   "spoken": "January twenty-seventh, nineteen forty, Saturday. Nothing important.",
+   "respellings": [
+    "27 1940 → twenty seventh nineteen forty"
+   ],
+   "heard": "January 27, 1940, Saturday. Nothing important.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107127,
+   "on_screen": [
+    {
+     "t": 1402.28,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en128",
+   "index": 124,
+   "lang": "en",
+   "paragraph": 69,
+   "audio_start": 1365.16,
+   "audio_end": 1376.86,
+   "master_start": 1410.16,
+   "master_end": 1421.86,
+   "original": "January 28, 1940, Sunday A trip to Coetquidan. On the way, at the training ground, I find beautiful shells, which I take as a souvenir.",
+   "source_pl_approx": "28 I 40 Niedziela Wycieczka do Coetquidan. W drodze na poligonie znajduję piękne muszle które zabieram na pamiątkę.",
+   "spoken": "January twenty-eighth, nineteen forty, Sunday. A trip to Kway-kee-dahn. On the way, at the training ground, eye find beautiful shells, which eye take as a souvenir.",
+   "respellings": [
+    "28 1940 → twenty eighth nineteen forty",
+    "Coetquidan → Kway kee dahn"
+   ],
+   "heard": "January 28th, 1940 Sunday. A trip to Kwaki Dan. On the way, at the training ground, I find beautiful shells, which I take as a souvenir.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 109791,
+   "on_screen": [
+    {
+     "t": 1410.16,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en129",
+   "index": 125,
+   "lang": "en",
+   "paragraph": 69,
+   "audio_start": 1377.56,
+   "audio_end": 1389.78,
+   "master_start": 1422.56,
+   "master_end": 1434.78,
+   "original": "Walczak had my hair cut at his own expense and gave me a straw mattress. Miller told me that Mr. Filipiak had been here and said he has a package and a letter from Irena C. for me.",
+   "source_pl_approx": "W drodze na poligonie znajduję piękne muszle które zabieram na pamiątkę. Walczak na swój koszt mnie podstrzygł i dał mi siennik.",
+   "spoken": "Walczak got me a hair cut at his own expense and gave me a straw mattress. Miller told me that Mister Filipiak had been here and said he has a package and a letter from Irena C for me.",
+   "respellings": [
+    "had my → got me a",
+    "Mr → Mister"
+   ],
+   "heard": "Walczak got me a haircut at his own expense and gave me a straw mattress. Miller told me that Mr. Filipiak had been here and said he has a package and a letter from Irena Csé for me.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 109287,
+   "on_screen": [
+    {
+     "t": 1422.56,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e02en130",
+   "index": 126,
+   "lang": "en",
+   "paragraph": 69,
+   "audio_start": 1390.48,
+   "audio_end": 1393.29,
+   "master_start": 1435.48,
+   "master_end": 1438.29,
+   "original": "There are rumors that we're leaving on Thursday.",
+   "source_pl_approx": "Miller powiedział mi że był tu p. Filipiak i mówił że ma dla mnie paczkę i list od Ireny C. Chodzą pogłoski że w czwartek wyjeżdżamy.",
+   "spoken": "There are rumors that we're leaving on Thursday.",
+   "respellings": [],
+   "heard": "There are rumors that we're leaving on Thursday.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107130,
+   "on_screen": [
+    {
+     "t": 1435.48,
+     "state": "avatar + journal 19R"
+    },
+    {
+     "t": 1436.88,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e02en131",
+   "index": 127,
+   "lang": "en",
+   "paragraph": 70,
+   "audio_start": 1394.39,
+   "audio_end": 1402.3,
+   "master_start": 1439.39,
+   "master_end": 1447.3,
+   "original": "January 29, 1940, Monday Nothing important, in good spirits.",
+   "source_pl_approx": "29.I 40 Poniedziałek Nic ważnego humor dobry.",
+   "spoken": "January twenty-ninth, nineteen forty, Monday. Nothing important, in good spirits.",
+   "respellings": [
+    "29 1940 → twenty ninth nineteen forty"
+   ],
+   "heard": "January 29th 1940 Monday Nothing important in good spirits",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 107269,
+   "on_screen": [
+    {
+     "t": 1439.39,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  }
+ ]
+}

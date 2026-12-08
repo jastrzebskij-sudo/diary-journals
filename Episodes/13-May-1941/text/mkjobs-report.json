@@ -1,0 +1,34 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 35,
+  "items": 125,
+  "digits_left": [
+   "e13en041"
+  ],
+  "longest": 310,
+  "first": "April nineteenth, nineteen forty.-one, Saturday.",
+  "last": "That this week we are to receive helmets, glasses, and shirts.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 113,
+  "digits_left": [],
+  "longest": 286,
+  "first": "dziewiętnastego kwietnia tysiąc dziewięćset czterdziestego. pierwszego roku Sobota",
+  "last": "wony krzyż ale to dopiero od pierwszego lipca. Że wtem tygodniu mamy dostać hełmy okulary i koszule.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

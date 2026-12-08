@@ -1,0 +1,327 @@
+[
+    {
+        "chunk_id":  "e03en002",
+        "also_chunks":  [
+                            "e03en003",
+                            "e03en004",
+                            "e03en005"
+                        ],
+        "cue":  "Route map: Augan - Guer - Rennes - Tours - Bourges - Lyon - Orange, 38 hours",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "build own map from Natural Earth (public domain)",
+        "licence":  "Natural Earth PD",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en004",
+        "also_chunks":  [
+                            "e03en003",
+                            "e03en005"
+                        ],
+        "cue":  "Station / troop train early 1940 (Augan station, units streaming in)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief A",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e03en006",
+        "also_chunks":  [
+                            "e03en007",
+                            "e03en008",
+                            "e03en011"
+                        ],
+        "cue":  "Serignan-du-Comtat billets, Armoured Forces Training Centre",
+        "type":  "location-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L4__Serignan-du-Comtat-1-by-JM-Rosier.jpg; L4__S-rignan---Campanile.JPG; L4__S-rignan---Remparts.JPG (thumbs)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Serignan_du_Comtat_1_by_JM_Rosier.jpg",
+        "licence":  "CC BY-SA 3.0 (Rosier, Remparts/Casamance); Campanile public domain (Pagnier) per credits.csv",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en006",
+        "also_chunks":  [
+                            "e03en065",
+                            "e03en097"
+                        ],
+        "cue":  "Orange: Roman arc / theatre (railhead, baths)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief B: Commons Orange (Vaucluse) modern photos",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e03en009",
+        "also_chunks":  [
+                            "e03en016",
+                            "e03en017",
+                            "e03en073"
+                        ],
+        "cue":  "High peak still covered in snow (probably Mont Ventoux; unverified, diary does not name it)",
+        "type":  "location-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L5__Mont-Ventoux-par-Malauc-ne---P1000423.jpg; ...P1000502.jpg (thumbs)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Mont_Ventoux_par_Malauc%C3%A9ne_-_P1000423.jpg",
+        "licence":  "CC BY-SA 3.0 (Vi..Cult..) per credits.csv",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en010",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Fields like gravel pits, nothing but vineyards (galets roules)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief B: Commons Rhone-valley vineyards with stones",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en025",
+        "also_chunks":  [
+                            "e03en028",
+                            "e03en029",
+                            "e03en036"
+                        ],
+        "cue":  "Sainte-Cecile-les-Vignes: church, village (Ash Wednesday, funeral Mass, billets)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief B: Commons Sainte-Cecile-les-Vignes",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e03en016",
+        "also_chunks":  [
+                            "e03en019",
+                            "e03en020",
+                            "e03en021",
+                            "e03en073",
+                            "e03en075"
+                        ],
+        "cue":  "Hikes into the mountains; cellar; cairn on the rocks near Gigondas (Dentelles de Montmirail)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief B: Commons Dentelles de Montmirail / Gigondas",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en031",
+        "also_chunks":  [
+                            "e03en033",
+                            "e03en042",
+                            "e03en043",
+                            "e03en081",
+                            "e03en082"
+                        ],
+        "cue":  "Drills, terrain reconnaissance, night exercises",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\L3__Cwiczenia-piechoty-polskiej-we-Francji-zolnierze-z-karabinami-MAS-36-NAC-18-250-.jpg",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Cwiczenia_piechoty_polskiej_we_Francji_-_zolnierze_z_karabinami_MAS_36_NAC_18-250-17.jpg",
+        "licence":  "Public domain per Commons (NAC 18-250-17)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e03en046",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Letters checked by company commanders: field post / censor stamp",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief C: Polona / Commons philatelic",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e03en062",
+        "also_chunks":  [
+                            "e03en063"
+                        ],
+        "cue":  "Cinema 22 Feb: Marta Eggerth film; P.A.T. newsreel",
+        "type":  "portrait",
+        "have":  "Archival-Images\\ep02\\thumbs\\L10__Marta-Eggerth-1938.jpg (thumb)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Marta_Eggerth_(1938).jpg",
+        "licence":  "Public domain claim on Commons; photographer unknown, claim needs check",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en063",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "French cinema newsreel February 1940 (P.A.T. = probably Pathe)",
+        "type":  "newsreel",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief D: Gaumont-Pathe / INA restricted; look for PD upload on Internet Archive",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e03en066",
+        "also_chunks":  [
+                            "e03en067"
+                        ],
+        "cue":  "First tree in bloom this year (Vaucluse blossom)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "optional Commons blossom photo",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e03en072",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Hymn Boze cos Polske sung in French church",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "Polona score/lyrics (pre-1950 print; verify)",
+        "licence":  "unverified",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e03en095",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "General Maczek visits with a French general",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief E: Commons category Stanislaw Maczek; avoid 1944 uniform without caption",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en092",
+        "also_chunks":  [
+                            "e03en095",
+                            "e03en097",
+                            "e03en104"
+                        ],
+        "cue":  "Tanks arrive; armoured equipment issued; tank driver",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L3__Ciagniki-opancerzone-Renault-UE-1931-Wojska-Polskiego-we-Francji-NAC-18-252-2.jpg; L7__1-Pulk-Czogow-Wojska-Polskiego-we-Francji-czolgi-Renault-podczas-postoju-NAC-18-.jpg (thumbs)",
+        "candidate_url":  "https://artsandculture.google.com/asset/polish-armoured-forces-in-france-unknown/xgESR4a51-8kfA",
+        "licence":  "Polish History Museum (source NAC 3/21/0/-/84); page states no licence",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en097",
+        "also_chunks":  [
+                            "e03en104"
+                        ],
+        "cue":  "Renault R-35 Polish crews in France (tank driver turn)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Polscy_czo%C5%82gi%C5%9Bci_podczas_walk_we_Francji_(21-84-1).jpg",
+        "licence":  "Commons: public domain claimed, unknown photographer; verify",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en097",
+        "also_chunks":  [
+                            "e03en104"
+                        ],
+        "cue":  "Polish armour training in France 1940 footage",
+        "type":  "newsreel",
+        "have":  "Episodes\\02-Winter-Quarters\\clips\\candidates-polish\\ep02_1_ia-poland-forever_1939-12_sikorski-polish-army-forming-in-france_trim.mp4 (undated Poland Forever shots; fit inferred)",
+        "candidate_url":  "https://archive.org/details/32884PolandForever",
+        "licence":  "unclear underlying rights (Periscope upload, 1944 film) per Newsreel-Polish-Candidates.md",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e03en105",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Memorial service for Marshal Pilsudski (19 Mar)",
+        "type":  "portrait",
+        "have":  "Episodes\\03-South-to-the-Vaucluse\\images\\archival\\pilsudski-portrait-AGAD-1425.jpg",
+        "candidate_url":  "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/37145170",
+        "licence":  "AGAD via szukajwarchiwach; rights field Brak danych (no data) per credits.csv",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en106",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "British bomb Germany: RAF raid on Sylt 19-20 Mar (newspaper headline)",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://paperspast.natlib.govt.nz/newspapers/GRA19400321.2.35.2",
+        "licence":  "Papers Past (NZ) terms not read; unverified. Hansard alt: Open Parliament Licence per site, verify",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e03en109",
+        "also_chunks":  [
+                            "e03en110",
+                            "e03en111",
+                            "e03en112",
+                            "e03en113",
+                            "e03en114",
+                            "e03en115",
+                            "e03en116"
+                        ],
+        "cue":  "Polish swiecone (Easter food blessing) on the battalion square",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief G: NAC / Polona / IPN, Easter 1940",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en000",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Intro: Soviet breakthrough of Mannerheim Line (11 Feb)",
+        "type":  "newsreel",
+        "have":  "Episodes\\03-South-to-the-Vaucluse\\clips\\candidates\\ep03_intro_1_rgakfd-mannerheim-line_1940-02-11_mannerheim-line-breached.mp4",
+        "candidate_url":  "https://archive.org/details/the-mannerheim-line-1940",
+        "licence":  "RIGHTS UNCLEAR: uploader assumed public domain; Soviet propaganda",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e03en116",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Outro: Winter War ends, Moscow Peace (13 Mar)",
+        "type":  "newsreel",
+        "have":  "Episodes\\03-South-to-the-Vaucluse\\clips\\candidates\\ep03_outro_1_rgakfd-mannerheim-line_1940-03-13_vyborg-entered-winter-war-ends.mp4",
+        "candidate_url":  "https://archive.org/details/the-mannerheim-line-1940",
+        "licence":  "RIGHTS UNCLEAR as above",
+        "risk":  "check",
+        "priority":  1
+    }
+]

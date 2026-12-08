@@ -1,0 +1,266 @@
+[
+    {
+        "chunk_id":  "e16en000",
+        "also_chunks":  [
+                            "e16en034",
+                            "e16en080"
+                        ],
+        "cue":  "Saida general view, station and the new laborers\u0027 camp",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://pisk.jezuici.pl/wp-content/uploads/2025/10/Kronika_kompanii_b_zolnierzy_w_Afryce.pdf",
+        "licence":  "(c) NDAP / PISE 2022 (all rights reserved per book)",
+        "risk":  "restricted",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e16en004",
+        "also_chunks":  [
+                            "e16en005",
+                            "e16en009",
+                            "e16en071",
+                            "e16en093",
+                            "e16en107"
+                        ],
+        "cue":  "Foreign Legion at Sidi Bel Abbes (medals, orchestra, football fixtures)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e16en006",
+        "also_chunks":  [
+                            "e16en007"
+                        ],
+        "cue":  "Eastern Front map (Aug-Oct 1941): Smolensk, Kiev, Leningrad, Moscow",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e16en013",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "British and Soviet troops enter Iran (25 Aug)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://en.wikipedia.org/wiki/Operation_Countenance",
+        "licence":  "unverified",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e16en014",
+        "also_chunks":  [
+                            "e16en015",
+                            "e16en017"
+                        ],
+        "cue":  "Prickly pear (cactus fruit) and the Arabs who eat it",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e16en019",
+        "also_chunks":  [
+                            "e16en030",
+                            "e16en032",
+                            "e16en043"
+                        ],
+        "cue":  "First group to Colomb-Bechar (departs 4 Sep): railway/route map (reuse Ep14 map)",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Trans-Saharan_Railway",
+        "licence":  "unverified (per-file)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e16en025",
+        "also_chunks":  [
+                            "e16en026",
+                            "e16en027"
+                        ],
+        "cue":  "Legion francaise des combattants festival and parade (31 Aug)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://wikipedia.com/wiki/L%C3%A9gion_Fran%C3%A7ais_des_Combattants",
+        "licence":  "unverified",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e16en031",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Film King Kong at the Saida cinema",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "1933 RKO film and poster: not public domain in the US until about 2029 (my reading of US law, unverified); treat as restricted",
+        "risk":  "restricted",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e16en035",
+        "also_chunks":  [
+                            "e16en037",
+                            "e16en039",
+                            "e16en040"
+                        ],
+        "cue":  "Major Fuzeau: portrait / identification and his farewell (8-9 Sep)",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e16en037",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Dakar (Fuzeau\u0027s new posting)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "Image-Candidates.md lists Dakar Sept 1940 items (Lt L. C. Priest, IWM A1475, PD; Richelieu ONI booklet, PD) - not re-checked",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e16en041",
+        "also_chunks":  [
+                            "e16en101"
+                        ],
+        "cue":  "Siege of Leningrad (from 8 Sep); Odessa defended",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\16-Fuzeaus-Departure\\clips\\candidates\\ep16_intro_1_nara-wwf-battle-of-russia_1941-09-08_siege-of-leningrad.mp4",
+        "candidate_url":  "https://archive.org/details/wwf_the_battle_of_russia_pt2",
+        "licence":  "US Army film 1943 = US Government work; foreign footage inside may carry underlying rights (not verified)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e16en045",
+        "also_chunks":  [
+                            "e16en059",
+                            "e16en112"
+                        ],
+        "cue":  "Oran: choir concerts for French authorities; Oran division general",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e16en053",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Vichy combatant badge (insigne du combattant) paperwork",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e16en068",
+        "also_chunks":  [
+                            "e16en069",
+                            "e16en070",
+                            "e16en072"
+                        ],
+        "cue":  "Mr Czapski, delegate of the Committee for Aid to Poles (20 Sep)",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e16en032",
+        "also_chunks":  [
+                            "e16en045",
+                            "e16en073",
+                            "e16en083",
+                            "e16en103"
+                        ],
+        "cue":  "French North Africa locator map: Saida, Oran, Mascara, Tlemcen, Sidi Bel Abbes, Morocco camp",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e16en101",
+        "also_chunks":  [
+                            "e16en114"
+                        ],
+        "cue":  "Operation Typhoon: drive on Moscow (from 2 Oct); Germans 100 km from Moscow (15 Oct)",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\16-Fuzeaus-Departure\\clips\\candidates\\ep16_outro_1_nara-wwf-battle-of-russia_1941-10-02_operation-typhoon-moscow.mp4",
+        "candidate_url":  "https://archive.org/details/wwf_the_battle_of_russia_pt1",
+        "licence":  "US Army film 1943 = US Government work; foreign footage inside may carry underlying rights (not verified)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e16en114",
+        "also_chunks":  [
+                            "e16en113"
+                        ],
+        "cue":  "Polish Carpathian Brigade at Tobruk (arrived Aug 1941)",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\16-Fuzeaus-Departure\\images\\archival\\polish-carpathian-brigade-tobruk-1941.jpg",
+        "candidate_url":  "https://www.worldhistory.org/image/19273",
+        "licence":  "Held: Commons PD (pre-1994 Polish notice rule; per manifest.csv). worldhistory.org page: IWM, W. G. Vanderson, Sept 1941; licence not stated",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e16en114",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Tobruk newsreel incl. Polish sequence (AWM F07001)",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\16-Fuzeaus-Departure\\clips\\candidates-polish\\ep16_1_awm-F07001_1941-08-to-10_tobruk-polish-church-service-likely_trim.mp4",
+        "candidate_url":  "https://www.awm.gov.au/collection/F07001",
+        "licence":  "AWM: item copyright expired, Public Domain Mark 1.0 (per Newsreel-Candidates.md)",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e16en117",
+        "also_chunks":  [
+                            "e16en118"
+                        ],
+        "cue":  "Film Taras Bulba (Vox cinema, 18 Oct)",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://en.wikipedia.org/wiki/Taras_Bulba_(1936_film)",
+        "licence":  "1936 French film (dir. Alexis Granowsky, Harry Baur); stills/poster not verified free",
+        "risk":  "restricted",
+        "priority":  3
+    }
+]

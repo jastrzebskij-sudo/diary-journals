@@ -1,0 +1,260 @@
+[
+    {
+        "chunk_id":  "e14en000",
+        "also_chunks":  [
+                            "e14en001"
+                        ],
+        "cue":  "Saida town and barracks (establishing shot)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://pisk.jezuici.pl/wp-content/uploads/2025/10/Kronika_kompanii_b_zolnierzy_w_Afryce.pdf",
+        "licence":  "(c) NDAP Warsaw + Pontifical Institute of Ecclesiastical Studies Rome 2022 (all rights reserved per book); photos in it credited to por. J. Kowalski / por. Gromnicki",
+        "risk":  "restricted",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e14en000",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "British evacuate Crete (1 Jun) / German conquest of Crete",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Assets\\Diary\\newsreel\\candidates\\_sources\\ina_conquest-of-crete_1941-06-13.mp4",
+        "candidate_url":  "https://archive.org/details/AFE85000566",
+        "licence":  "IA uploader tags CC0; INA original; Axis-controlled newsreel (rights unverified)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e14en002",
+        "also_chunks":  [
+                            "e14en049",
+                            "e14en050",
+                            "e14en052"
+                        ],
+        "cue":  "German-Italian armistice commission inspecting garrisons",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e14en007",
+        "also_chunks":  [
+                            "e14en025",
+                            "e14en026"
+                        ],
+        "cue":  "Syria-Lebanon campaign opens (8 Jun)",
+        "type":  "newsreel",
+        "have":  null,
+        "candidate_url":  "https://film.iwmcollections.org.uk/record/541",
+        "licence":  "IWM film record, rights statement not shown on page (unverified)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e14en008",
+        "also_chunks":  [
+                            "e14en072"
+                        ],
+        "cue":  "Vichy drifts toward collaboration (Petain / Darlan)",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Archival-Images\\manifest.csv entry hitler-petain-montoire-handshake-24oct1940.jpg (episode folder was renumbered; locate file, probably Episodes\\09-Hendaye-and-Rumors\\images\\archival)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H25217,_Henry_Philippe_Petain_und_Adolf_Hitler.jpg",
+        "licence":  "CC BY-SA 3.0 Germany (per manifest.csv)",
+        "risk":  "clear",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e14en009",
+        "also_chunks":  [
+                            "e14en012"
+                        ],
+        "cue":  "Foreign Legion and farm work (the \u0027paysan\u0027)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e14en010",
+        "also_chunks":  [
+                            "e14en023",
+                            "e14en028"
+                        ],
+        "cue":  "Oran (port and city, 1941)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e14en030",
+        "also_chunks":  [
+                            "e14en031"
+                        ],
+        "cue":  "Corpus Christi procession as celebrated in Poland",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e14en037",
+        "also_chunks":  [
+                            "e14en038"
+                        ],
+        "cue":  "Tropical helmets and dark glasses from the Red Cross",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e14en048",
+        "also_chunks":  [
+                            "e14en052",
+                            "e14en079",
+                            "e14en088"
+                        ],
+        "cue":  "Major Fuzeau (garrison commander) - portrait or any identifying image",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e14en057",
+        "also_chunks":  [
+                            "e14en058",
+                            "e14en059"
+                        ],
+        "cue":  "Germany attacks the USSR (22 Jun) - photo",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\14-Barbarossa-and-Paderewski\\images\\archival\\barbarossa-german-troops-crossing-border-june22-1941.jpg",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:German_troops_crossing_the_Soviet_border.jpg",
+        "licence":  "PD in country of origin per Commons (photographer Johannes Hahle d. 1944); no US PD tag (per manifest.csv)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e14en057",
+        "also_chunks":  [
+                            "e14en058"
+                        ],
+        "cue":  "Germany attacks the USSR (22 Jun) - newsreel (outro/inline)",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\14-Barbarossa-and-Paderewski\\clips\\candidates\\ep14_outro_1_nara-universal_1941-06-22_barbarossa-nazis-war-on-russia_trim.mp4",
+        "candidate_url":  "https://archive.org/details/1941-06-23_Nazis_War_On_Russia",
+        "licence":  "NARA Universal Newsreel collection: NARA states Universal placed no copyright restrictions; some stories may carry underlying rights",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e14en072",
+        "also_chunks":  [
+                            "e14en074",
+                            "e14en075",
+                            "e14en076"
+                        ],
+        "cue":  "Trans-Saharan (Mediterranean-Niger) railway route map",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Trans-Saharan_Railway",
+        "licence":  "unverified (per-file; check each Commons file)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e14en078",
+        "also_chunks":  [
+                            "e14en083"
+                        ],
+        "cue":  "Mr Czapski, Polish Red Cross delegate in Algiers",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e14en080",
+        "also_chunks":  [
+                            "e14en081"
+                        ],
+        "cue":  "Dabrowski\u0027s legions in San Domingo (1802-03) parallel",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://64parishes.org/entry-image/battle-for-palm-tree-hill-saint-domingue",
+        "licence":  "unverified (19th-century painting is PD; hosting site\u0027s own terms unverified)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e14en084",
+        "also_chunks":  [
+                            "e14en085",
+                            "e14en086",
+                            "e14en089"
+                        ],
+        "cue":  "Feast of the Sea (Swieto Morza) and Polish ships lost",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/23767986/obiekty/790598",
+        "licence":  "unverified (page did not load when checked); NAC items are normally marked reusable",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e14en094",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Death of Ignacy Paderewski (29 Jun, news 30 Jun)",
+        "type":  "portrait",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\14-Barbarossa-and-Paderewski\\images\\archival\\paderewski-portrait-62-456.jpg",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Ignacy_Paderewski_02.jpg",
+        "licence":  "Held file: NARA Truman Library, ca. 1900, credits Kansas City Star (verify). Commons alt: National Photo Company 1921, PD per Commons metadata read 2026-12-05",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e14en095",
+        "also_chunks":  [
+                            "e14en096"
+                        ],
+        "cue":  "Eastern Front situation map, early July 1941",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e14en097",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Wernyhora prophecy (Black Eagle turns east)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    }
+]

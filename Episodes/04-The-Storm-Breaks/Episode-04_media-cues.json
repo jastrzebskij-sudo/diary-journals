@@ -1,0 +1,444 @@
+[
+    {
+        "chunk_id":  "e04en000",
+        "also_chunks":  [
+                            "e04en001",
+                            "e04en004",
+                            "e04en007",
+                            "e04en008",
+                            "e04en009",
+                            "e04en010"
+                        ],
+        "cue":  "Easter 1940 swiecone with the battalion; major speech",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief A: NAC / IPN / Polona Easter 1940 Polish Army in France",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en012",
+        "also_chunks":  [
+                            "e04en013",
+                            "e04en014",
+                            "e04en016"
+                        ],
+        "cue":  "Gigondas summit hike, cairn, cafe with French airmen (reuse Ep3 photo)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief B: Commons Dentelles de Montmirail / Gigondas",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en027",
+        "also_chunks":  [
+                            "e04en037"
+                        ],
+        "cue":  "New transport arrives; battalions at full strength; French inspection",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L1__Zolnierze-Wojska-Polskiego-we-Francji-Czeslaw-Datka-NAC-18-245-1.jpg (thumb)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Zolnierze_Wojska_Polskiego_we_Francji_-_Czeslaw_Datka_-_NAC_18-245-1.jpg",
+        "licence":  "Public domain per Commons (NAC)",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e04en032",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Germans occupy Denmark and attack Norway (diary dates it 6 Apr; actual 9 Apr)",
+        "type":  "newsreel",
+        "have":  "Episodes\\04-The-Storm-Breaks\\clips\\candidates\\ep04_intro_1_nara-wwf-divide-and-conquer_1940-04-09_german-invasion-of-norway.mp4",
+        "candidate_url":  "https://archive.org/details/whywefightdivideandconguer",
+        "licence":  "US Army film 1943 = US government work; IA tag PD/CC0; foreign newsreel inside may carry underlying rights (not verified)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en032",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Invasion of Norway stills (April 1940)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief C: Bundesarchiv / IWM / NARA Norway April 1940",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en036",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Narvik 13 Apr: German destroyer burning (radio report of seven destroyers sunk)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Hermann_kunne_on_fire_13apr1940.jpg",
+        "licence":  "Public domain per Commons (Royal Navy official photograph); IWM terms must be checked",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en036",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "HMS Warspite, Norway 1940 (second Narvik battle)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:HMS_Warspite,_Norway_1940.jpg",
+        "licence":  "Public domain claimed per Commons (official photograph); verify",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en036",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Polish Highland Brigade at Narvik (context; diary silent)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Narvik001.jpg",
+        "licence":  "Public domain per Commons (unknown photographer); PAP/CAF versions at dzieje.pl are agency material (restricted)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en025",
+        "also_chunks":  [
+                            "e04en043",
+                            "e04en044",
+                            "e04en045"
+                        ],
+        "cue":  "Tank exercises; tank no. 68086; driving exams; drivers chosen for motorized cavalry (Polish Renault R-35)",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L3__Ciagniki-opancerzone-Renault-UE-1931-Wojska-Polskiego-we-Francji-NAC-18-252-2.jpg; L7__1-Pulk-Czogow-Wojska-Polskiego-we-Francji-czolgi-Renault-podczas-postoju-NAC-18-.jpg (thumbs)",
+        "candidate_url":  "https://artsandculture.google.com/asset/polish-armoured-forces-in-france-unknown/xgESR4a51-8kfA",
+        "licence":  "Polish History Museum (source NAC 3/21/0/-/84); no licence stated on page",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en033",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "First live-fire range in the mountains (Lagarde-Pareol)",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\L3__Szkolenie-polskiej-artylerii-we-Francji-zaprzeg-z-armata-75-mm-Schneider-NAC-18-.jpg (thumb)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Szkolenie_polskiej_artylerii_we_Francji_-_zaprzeg_z_armata_75_mm_Schneider_NAC_18-251-16.jpg",
+        "licence":  "Public domain per Commons (NAC)",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e04en046",
+        "also_chunks":  [
+                            "e04en047",
+                            "e04en048",
+                            "e04en050",
+                            "e04en051"
+                        ],
+        "cue":  "Leave cards; leave train from Orange via Lyon",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief D: French permission card / Polish leave pass 1940",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en051",
+        "also_chunks":  [
+                            "e04en053",
+                            "e04en054",
+                            "e04en058",
+                            "e04en064",
+                            "e04en066"
+                        ],
+        "cue":  "Leave route map: Orange - Lyon - Besancon (wrong way) - Dijon - Paris - Amiens - Arras - Douai",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "build own map from Natural Earth (public domain)",
+        "licence":  "Natural Earth PD",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en057",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Besancon canteen: Senegalese soldiers and many nationalities",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief E (surfaced: https://www.cheminsdememoire.gouv.fr/en/senegalese-tirailleurs-battle-france ; reuse terms not read)",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en058",
+        "also_chunks":  [
+                            "e04en059",
+                            "e04en060",
+                            "e04en061",
+                            "e04en062"
+                        ],
+        "cue":  "Paris station, Polish gendarmes, canteen, barrack for soldiers on leave",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief F: Paris stations 1939-40",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en066",
+        "also_chunks":  [
+                            "e04en067",
+                            "e04en068",
+                            "e04en069",
+                            "e04en070",
+                            "e04en083",
+                            "e04en084"
+                        ],
+        "cue":  "Douai, Pecquencourt, Polish shop sign, Ciemniak family: Polish miners community in Nord",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief G: Polona / Archives du Nord / Commons",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en072",
+        "also_chunks":  [
+                            "e04en074",
+                            "e04en075",
+                            "e04en076"
+                        ],
+        "cue":  "Polish Mass, scout troop, Polish cafes and sausage in Pecquencourt",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief G: Polish scouts and parish in French Nord 1930s",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en078",
+        "also_chunks":  [
+                            "e04en079",
+                            "e04en080",
+                            "e04en081",
+                            "e04en082",
+                            "e04en086",
+                            "e04en087",
+                            "e04en088"
+                        ],
+        "cue":  "British soldiers (BEF) in the Nord: billiards, beer, lanyard and cap badge",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:The_British_Expeditionary_Force_(BEF)_in_France_1939-1940_F4416.jpg",
+        "licence":  "IWM origin; Commons says PD (unverified); project note: IWM Non-Commercial Licence",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en085",
+        "also_chunks":  [
+                            "e04en089",
+                            "e04en096",
+                            "e04en097",
+                            "e04en098"
+                        ],
+        "cue":  "Irenka Ciemniak: family photo or letters (ask Jim)",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  "family archive; also check notebook pages 2-33 to 2-36",
+        "licence":  "family material",
+        "risk":  "none",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en090",
+        "also_chunks":  [
+                            "e04en091",
+                            "e04en092",
+                            "e04en093"
+                        ],
+        "cue":  "10 May invasion of Holland, Belgium, Luxembourg; air-raid alarm; dogfight",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep03\\thumbs\\E3-L2__Bundesarchiv-Bild-101I-125-0251-08A-Belgien-Einmarsch-deutscher-Truppen.jpg; E3-L2__Bundesarchiv-Bild-146-1972-066-03-Albert-Kanal-Belgien.jpg (thumbs); Archival-Images\\General\\german-advance-belgium-1940-BA-146-1985-038-06.jpg (full)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-125-0251-08A,_Belgien,_Einmarsch_deutscher_Truppen.jpg",
+        "licence":  "CC BY-SA 3.0 de (Bundesarchiv) per credits.csv; attribution and share-alike notice",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en090",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "10 May first-day footage: paratroopers near Rotterdam",
+        "type":  "newsreel",
+        "have":  null,
+        "candidate_url":  "https://encyclopedia.ushmm.org/content/en/film/german-paratroopers-land-near-rotterdam",
+        "licence":  "not read; copyright unknown (USHMM record to be opened)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en090",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Chamberlain resigns, Churchill Prime Minister (newspaper headline)",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://paperspast.natlib.govt.nz/newspapers/EP19400511.2.79",
+        "licence":  "Papers Past (NZ) terms not read; unverified",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en091",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "English fighter vs German bombers (generic RAF France stand-in)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "see Archival-Images\\ep03\\candidates-2026-11-25.csv E3-C08..C10 (IWM via Commons; anachronism risk)",
+        "licence":  "IWM; not read",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e04en095",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "English leave for Belgium (BEF advance, 12 May)",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep04\\thumbs\\E4-L1__British-troops-and-Belgian-refugees-on-the-Brussels-Louvain-road-12-May-1940.-F4422.jpg (thumb)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:British_troops_and_Belgian_refugees_on_the_Brussels-Louvain_road,_12_May_1940._F4422.jpg",
+        "licence":  "Public domain per Commons (IWM F 4422) per credits.csv; IWM terms unverified",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en100",
+        "also_chunks":  [
+                            "e04en101"
+                        ],
+        "cue":  "Leave stations, continuous alarms, troop transports (36 hours)",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep04\\thumbs\\E4-L1__Belgian-refugees-during-the-Battle-of-Belgium.jpg (thumb; stand-in)",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Belgian_refugees_during_the_Battle_of_Belgium.jpg",
+        "licence":  "Public domain per Commons (author unknown) per credits.csv",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en102",
+        "also_chunks":  [
+                            "e04en103"
+                        ],
+        "cue":  "Czech corporal as travel companion (Czechoslovak army in France)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT brief H",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e04en104",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Avignon / Orange return",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "optional Commons Avignon / Orange",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e04en109",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Light machine guns issued; anti-landing readiness",
+        "type":  "archival-photo",
+        "have":  "Archival-Images\\ep02\\thumbs\\CTX__Anti-aircraft-St-Etienne-Mle-1907-machine-gun-in-service-with-French-supply-unit-1940.jpg (thumb; wrong weapon)",
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT brief I: FM 24/29 photo",
+        "risk":  "unverified",
+        "priority":  "none-found"
+    },
+    {
+        "chunk_id":  "e04en110",
+        "also_chunks":  [
+                            "e04en112"
+                        ],
+        "cue":  "20 May Germans take Amiens and Arras: Sedan breakthrough to the Channel",
+        "type":  "newsreel",
+        "have":  "Episodes\\04-The-Storm-Breaks\\clips\\candidates\\ep04_outro_1_nara-wwf-divide-and-conquer_1940-05-20_german-breakthrough-sedan-to-channel.mp4",
+        "candidate_url":  "https://archive.org/details/whywefightdivideandconguer",
+        "licence":  "US government film; underlying newsreel rights not verified",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en110",
+        "also_chunks":  [
+                            "e04en117"
+                        ],
+        "cue":  "Battle of France map 10-24 May (West Point atlas, Meuse, Sedan, Abbeville, Arras)",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "NEED-AGENT: West Point (USMA) WWII Europe maps on Commons",
+        "licence":  "US government work (USMA); verify per file",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e04en122",
+        "also_chunks":  [
+                            "e04en124",
+                            "e04en125",
+                            "e04en126"
+                        ],
+        "cue":  "Farewell photo by Kanar; silk factory girls (check notebook 2-39)",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  "family archive; check notebook scan",
+        "licence":  "family material",
+        "risk":  "none",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e04en127",
+        "also_chunks":  [
+                            "e04en128"
+                        ],
+        "cue":  "Departure from Orange: French sad, women cry",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "Commons Orange station / arc (see Ep3)",
+        "licence":  "unverified",
+        "risk":  "none-found",
+        "priority":  2
+    }
+]

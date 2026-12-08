@@ -1,3 +1,5 @@
+> LOCKED DECISIONS + BUILD SEQUENCE: see PIPELINE-TTS.md (read after any context compaction). Avatar = Ditto variant C.
+
 # Lab log: TTS and talking-head candidates (started 2026-11-14)
 
 Goal (Jim, 2026-11-14): more reliable audio without XTTS artifacts; a more fully animated avatar than mouth-only. Not monetized, so research/non-commercial licenses are acceptable.
@@ -151,3 +153,59 @@ Jim LIKES English read through the Polish-voice reference (Polish-accented Engli
 - Research method: Google AI Overviews are leads only (invented 'Dtwo', 'Dca', capitalization rule, bpanc). Real sources: Zolnierze Niepodleglosci abbreviation list, Ostrycharz ranks/abbreviations (opened via the browser; fetch tool is robots-blocked), polishforcesinbritain.info table. Google Search/Scholar worked in the built-in browser without CAPTCHA; parallel preview_start calls collide into one tab, use tabs_create per tab. Ledger: research-B2\sources-ledger.md.
 - Ops: pl2.log is held open by the pipeline (Add-Content in a pipe): poll with process counts and mp3 timestamps instead; keep tool waits under ~80 s; weekly token allocation was 78% on 2026-11-16 (today about 10%): keep tool polling and web research lean.
 - Backup script: tools\backup.cmd (excludes models, envs and caches).
+
+## 2026-11-18 budget plan
+Weekly allocation 85% on Wed 11-18. Wed: token-conservative only (fix listen issues, English Ep1 rebuild by script/GPU, local abbreviation scan). Thu (new tokens): back-translation check, Ep1 shot list, composer build, optional Notebook 2 OCR pilot. Three resets held in reserve for over-use next week; Claude flags at ~95%, never triggers a reset.
+
+
+## 2026-11-18 (day) decisions
+- Jim: keep "baon" as jargon in Polish; English uses "BN" (spoken Bee-En). Not yet applied in en_text.
+- Audition picks: hymn = C (Polish title 'Boże, coś Polskę'), Saint/abbreviations/Orange = A (assumed = current default). Hymn sentence is NOT in Ep1 (EN line 349, later episode). en_text.py default hymn now 'pl' (backup en_text.py.2026-11-18.bak).
+- FX presets confirmed: L = barracks/safety, M = travel/outdoors.
+- EN Ep1: 12 failed chunks (mostly 'He…'/'Mr.') re-queued with lead 'Well.' (jobs backup ep01_en2.json.2026-11-18.bak); relaunched 14:23.
+- Downloads approved by Jim: research-B3\downloads (V01-V06 archive.org, V07 USHMM stream after NARA found not digitized; Time Inc. donor-copyright caveat noted in manifest). Wikimedia 429: UA now includes contact email, 12 s pacing, honors Retry-After.
+- Captions in retyped text: EN lines 123/125/127/182 (Jan 1940, Ep2) and PL line 64 (Ep1, 15/XI group photo) exist; (photograph)/(zdjęcie) placeholders elsewhere.
+- 2026-11-18 14:37 Jim: G-RZ names use option B (English respelling, 'good enough'); C (Polish splice) had trailing 'kropka' from a bad cut and the reference frame used nominative after 'do' (needs genitive) - redo later only if time permits with nominative frame ('Nazwisko: Grzyb.') and cut at next-word start. Polish text itself keeps declined surnames; normalizer leaves surnames alone.
+
+## 2026-11-19 00:32 Jim's listening notes on ep01_pl_v3.mp3 (pacing + fixes TODO; do after 9:00 refresh)
+Overall: 'great', voice quality good, no garbles; remaining issues are pacing/pauses + a few words.
+Chunk-level re-render (seed change): e01pl000 (10 s pause too short, 16 s dropout), e01pl004 (57 s long gap 'wałem ... Wisły'), e01pl037 (7:17 odd long pause before 'Makabi'; 7:24 'wf stadion' read 'vef').
+Text/respell fixes: CHEWROLET -> read 'Szewrolet' (TTS said 'Hewrolet', e01pl042); 'Kolacej' (raw text has the j; TTS dropped it -> respell ~'Kolatsej', keep raw for subtitles, e01pl047); Schally: 'Schallego/Schallim' -> 'Szalego/Szalim' (Kazimierz Schally, historically notable, e01pl056); 'wf' = W.F. read 'wu-ef' (proposal, not yet confirmed); 'plutonowego' keep as written.
+'panna panna' IS doubled in raw PL text -> keep in Polish; EN version should say 'Lady Bride' (EN currently 'the bride').
+'Makabi' = sports field name in raw text (Maccabi club) - keep.
+Pacing engine (new, Jim): treat pauses as spaces; comma = 1 unit, period = 2 units (double), paragraph/date after caption = longer; pause after each name in rank+name lists (~20:40); longer comma pause where next word gets lost ('...w P.Z.L., w Mielcu', 13:56). Run-ons with NO period in raw text (7:30 'do obozu | ja już zdecydowałem', 13:08 'baraku B-15 | z tamtąd'): decide whether to add punctuation in audio script only. Expect episode length to grow.
+Research TODO ('wall of fame'): people Stefan met (Gen. Schally, Gołębiowski Władysław, Szpak Dominik (worked at PZL Mielec), Walczak, Baranowski, Gulin, Kryński, Kurnik, Pisulewski...); photo at ~16:23 (page 2-2) with names L->R: crop original + index mentions of each person; note PZL Mielec existed pre-war (1938) so 'po zwolnieniu' may mean discharge before the war, not post-war retrospective (flagged to Jim).
+- 2026-11-19 00:51 Applied Jim's approved fixes (pl_text FIX3_PASS; backup pl_text.py.2026-11-19.bak): Kolacej->Kolacje (voiceover+PL subtitles; original typo shown on screen from Notebook 1), 'wf stadion' -> 'wu-ef stadion', CHEWROLET -> Szewrolet, Schally -> Szali/Szalego/Szalim, periods added in audio script for run-ons ('do obozu. ja już…', 'baraku B-15. z tamtąd…'). Re-rendering e01pl000/004 (glitch re-roll) + 037/038/042/047/056/057/068 -> ep01_pl_v4.mp3. EN TODO: 'the bride' -> 'the lady bride' (panna panna, Jim: dry wordplay, ask whether other such moments exist); EN 'Kolacej' n/a. Jim: PZL 'zwolnienie' is contemporary (off-duty work when war broke out).
+
+## 2026-11-19 01:45 Jim's notes on ep01_en_v2.mp3 (the 130-chunk build)
+- Brothel sentence missing = e01en064 (failed in v2; present in v3). Garbles: e01en007 (Garwolin respell 'Gahrvohleen', 1:02), e01en013 ('Toward morning' -> 'twor morning', 1:43), e01en073 (11:39), e01en083/084 (13:22 after Coetquidan, 'fifteen'). All re-rolled in ep01_en_v4 (seed+523, lead 'Yes.'), plus e01en014 (Chelm: Jim wants 'Hewm' = soft H, e as in hen, w like oo, hard m; current respell 'Hewm' still heard as 'Hewn/Hewm' -> audition variants after refresh).
+- Text edits applied: 'the young lady' -> 'the lady bride' (e01en061); 'enrolled' -> 'enlisted' (e01en068).
+- OPEN: Stefan's surname 'Pisulewski' (Pee-soo-LEV-ski) is respelled 'Peesoolevskee' in EN but heard 'Pisulswski' (17:05-17:15, chunks e01en105/106) -> try Polish-voice splice or hyphenated respell; names mispronounced after 17:30 not yet reviewed. 'two' read 'tfo' (4:33), 'politaly' (4:54), thick accent at 9:41 and 11:39 = accent observations, no action unless Jim says. Jim paused listening at 17:30.
+
+- 2026-11-19: Jim approved pacing unit 0.4 s (+ extra pause for Surname Given-name), BN in EN, Pisulewski Polish-voice splice, V08-V12 download. V08-V12 downloaded (V11/V12 via detached job lab\dl_v11_12.ps1; first run killed by tool timeout). NB1 photo map written (NB1-PHOTO-MAP.md).
+
+- 2026-11-19: BN decision: plain 'BN' (Jim: no difference between BN/Bee-En/B.N.). Applied by lab\fix_en_bn.py to e01en003,004,010,013,018,053,096 (job backup ep01_en2.json.2026-11-19b.bak; old wavs in out\ep01_en2_prev\*_v4bn.wav). NOTE: any rebuild of ep01_en2.json via mk_en2.py must re-run fix_en_bn.py. Pacing engine lab\concat_paced.py (unit 0.4 s, Surname Given-name 0.25 s, I_GAP 0.15 s after 'I' in EN).
+
+- 2026-11-20 00:15 avatar test (base/B/C) done; contact sheets V01-V12 done; Commons 429 backoff, music download script lab\dl_music.ps1 running (Commons: honor Retry-After).
+
+- 2026-11-20 10:46 Jim decision: improved portrait C (GFPGAN v1.4 w0.8, lab\src\bust_C.png) is the avatar source for Ditto variant C video generation; no substantial difference vs B, both better than original. Test: lab\review\avatar-test\ditto_C_C.mp4. Handoff: HANDOFF-EP1-BUILD.md.
+
+## 2026-11-20 music retrieval (Ep1 series background)
+- Commons: built-in browser plays upload.wikimedia.org files but cannot save them; one scripted test still 429 (Retry-After 120). Commons CC0 Chopin set (Musopen) NOT retrieved; needs Jim's manual saves or a later retry.
+- archive.org scripted download works (descriptive UA, 3 s spacing). 12 files in D:\Claude\Assets\Diary\music, all logged in licenses.csv (size verified >10 KB): Kalinka (Janpolski 1910 LOC), Chopin x3 (Godowsky 1916 and 1913 piano, R. Post cello 1921), Romanian x4 (Moskowitz doina 1916, Laicu hora 1921 x2, Orch. regala 1918), Polish x3 (Krakowiak 1911, Gdy narod do boju 1918, Mazur weselny 1918), French x1 (J'te veux, G. Milton, Pathe 1923). 45 s audition clips in music\audition.
+- Licence evidence: LOC items carry PDM 1.0 plus LOC rights note (public domain, MMA). Godowsky A5800, R. Post and J'te veux carry only the uploader's PDM mark (recordings 1916/1921/1923, pre-1930 = US PD).
+- OPEN: no genuine French musette/street organ. Leads: Charles Peguri "Pietro" c.1911 on FMA is CC BY-NC 4.0 (needs credit; no direct URL); Chevalier operetta sides 1921/1923 (archive.org dede21, lahaut23p, unchecked); Gallica. Not mixed into narration.
+- Shortlist and evidence: Diary\SHORTLIST-MUSIC.md.
+
+
+## 2026-11-20 Ep1 v7 audio + Ditto C video (agent run)
+- Audio v7 (EN 1544.1 s, PL 1354.2 s): built with concat_paced.py U=0.4 via lab\run_v7.ps1 (log lab\v7.log, verify lab\verify_splice_v7.log). All 139 EN / 113 PL / 14 caption chunks were already ok, so nothing was regenerated; v7 wav and manifest files are byte-identical to v6 (same SHA-256). Job-file backups: jobs\*.2026-11-20-pre-v7.bak. Splice fallbacks: e01en070, 087, 109. Not yet reviewed by ear.
+- Ditto variant C (100 steps, seeds 1024 reset per segment), portrait src\bust_C.png (handoff edited 10:46 to C; an interrupted first test used bust_B and was discarded). New scripts: ditto_ep_plan.py (cuts at largest pause near each 300 s, snapped to the 25 fps grid; writes video\ep01_<lang>_v7_C_segs\plan.json and refs\ep01_<lang>_v7_segN.wav), ditto_ep_run.py, run_ditto_ep.ps1 (-lang -ks 0,1,2). Render 2.8-3.3x realtime; GPU peak 1.6 GB allocated, 5.8 GB on nvidia-smi.
+- EN: video\ep01_en_v7_ditto_C.mp4, 5 segs, video 1544.00 s vs audio 1544.05 s, 146 MB. PL: video\ep01_pl_v7_ditto_C.mp4, 5 segs, video 1354.12 s vs audio 1354.22 s, 124.7 MB. Segments frame-exact; concat is video copy plus AAC 192k from the v7 wav. Stills in video\ep01_*_v7_C_stills (not viewed by the agent). Lip sync and segment joins still need Jim's eyes.
+- PIPELINE-TTS.md gaps: (1) section 1 (Avatar) says B (w0.5) under evaluation, handoff says C (w0.8): update to C. (2) verify_splice.py ids are not listed (section 6 lists listening spots only); I reused the id list from run_v6c.ps1. (3) No segmentation/concat step for long Ditto runs: document ditto_ep_plan.py / ditto_ep_run.py. (4) If nothing changed in the job files, v7 equals v6: say whether a rebuild is expected to differ. (5) device_bash is a Linux VM and cannot run the Windows envs; use the PowerShell tool on loki, detached jobs only.
+## 2026-11-20 music retrieval, part 2
+- Added: 4 string-quartet/cello beds (`music\strings`), Polish carol (Rydel 1919, LOC), 14 Chopin CC0 beds (`music\beds`), full Musopen CC0 Chopin library (214 MP3, `music\chopin_cc0`, source archive.org `musopen-chopin-complete-works-flac`).
+- Licences logged: `licenses.csv` (31 rows), `licenses-chopin_cc0.csv` (214 rows); all rows checked against real files >10 KB.
+- Kalinka: no PD instrumental/balalaika recording found; synth balalaika demo built (`Kalinka_synth_balalaika_demo.mp3`, 67 s, `tools\synth_kalinka.py`). Awaiting Jim's listen.
+- Tempo list: `chopin-musopen-cc0-full.csv` (duration, librosa + Essentia BPM, onset/s, key). BPM values are algorithmic estimates (octave errors common); onset/s is the better calm-to-busy gauge. Nothing was listened to.
+- Open: French musette gap; map visual; beds for Ep 10-12, 15; Kalinka demo sign-off.

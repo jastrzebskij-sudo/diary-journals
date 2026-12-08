@@ -1,0 +1,33 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 22,
+  "no_entry": 1,
+  "items": 124,
+  "digits_left": [],
+  "longest": 252,
+  "first": "January twentieth, nineteen forty.-one. Oh-rahn",
+  "last": "nt for bedbugs, of which there are plenty. After dinner, choir rehearsal in church, which went well.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 101,
+  "digits_left": [],
+  "longest": 298,
+  "first": "dwudziestego stycznia tysiąc dziewięćset czterdziestego. pierwszego roku roku. Oran",
+  "last": "południem polowanie na pluskwy których jest moc. Po obiedzie próba chóru w kościele, wypadła dobrze.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

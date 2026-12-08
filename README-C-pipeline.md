@@ -1,3 +1,5 @@
+> **2026-11-20: the SadTalker/face steps in this README are historical (avatar is now Ditto C with portrait C).** Current process: PIPELINE-TTS.md.
+
 # Workstream C pipeline (TTS, face, assembly) - README
 
 > **Status 2026-11-13: partly superseded.** Production flow is now `pipeline/orch.py` (see `pipeline/README-v0.md`, `PIPELINE-SPEC.md` v0.3). The Ep1-specific steps below remain valid as the description of the underlying stages/tools; scripts retired in the audit are in the git-ignored `_archive/`.

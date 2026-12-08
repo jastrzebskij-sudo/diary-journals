@@ -1,0 +1,44 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [
+   "10",
+   "12"
+  ],
+  "dates_prepended": 38,
+  "items": 117,
+  "digits_left": [],
+  "longest": 254,
+  "first": "January thirtieth, nineteen forty, Tuesday. In the evening Corporal Francuz takes me out for hot win",
+  "last": "After that the companies dispersed, taking their święcone food with them.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [
+   "10",
+   "12"
+  ],
+  "dates_prepended": 0,
+  "items": 117,
+  "digits_left": [],
+  "longest": 346,
+  "first": "trzydziestego stycznia tysiąc dziewięćset czterdziestego roku Wtorek. Wieczór kapral Francóz zabiera",
+  "last": "Poczem kompanie się rozeszły zabierając swoje święcone.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 133,
+  "unmatched": [
+   "2-15: był tu p. Filipiak",
+   "2-15: 29.I 40 Poniedziałek",
+   "2-26: 24 III 1940 Niedziela Wielkanoc.",
+   "2-26: odprawił polski ks. wygłaszając",
+   "2-26: W kazaniu tym ks. kapelan"
+  ]
+ }
+}

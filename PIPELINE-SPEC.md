@@ -1,4 +1,7 @@
-﻿---
+> SUPERSEDED 2026-11-30: see PRODUCTION-SPEC.md (pipeline and gates) and PRODUCTION-GUIDE.md (rules). Kept as history.
+
+> **2026-11-20: audio/avatar process now captured in PIPELINE-TTS.md.**
+---
 title: Diary pipeline spec
 status: v0.3 (v0.2 approved; locked-in approach 2026-11-13)
 created: 2026-11-13

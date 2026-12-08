@@ -1,0 +1,24 @@
+{
+ "script": "c_assemble.py",
+ "date": "2026-11-13T14:35:35",
+ "episode": "1",
+ "page": "1-2",
+ "lang": "PL",
+ "duration_s": 95.64,
+ "ffmpeg": "ffmpeg version N-128790-g9bee1e603c-20261111 Copyright (c) 2000-2026 the FFmpeg developers",
+ "inputs": {
+  "audio": "D:\\Claude\\Assets\\Diary\\tts\\ep01_pl\\faces_in\\1-2.wav",
+  "face": "D:\\Claude\\Assets\\Diary\\face\\ep01_pl\\1-2\\WA0003\\2026_11_13_11.10.34.mp4",
+  "journal": "D:\\Claude\\Projects\\Diary\\Images\\1-2.jpg",
+  "title": "D:\\Claude\\Projects\\Diary\\Images\\1-1.jpg"
+ },
+ "settings": {
+  "jx": 400,
+  "look": "sepia",
+  "grain": 12,
+  "zoom": 1.6,
+  "period_audio": true,
+  "frame": "1280x720@25",
+  "division": "600+40*sin(2*pi*t/45)"
+ }
+}

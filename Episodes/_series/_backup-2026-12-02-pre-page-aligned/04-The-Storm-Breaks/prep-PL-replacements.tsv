@@ -1,0 +1,97 @@
+page	find	replace	kind	note
+2-28	25 III Poniedziałek	dwudziestego piątego marca Poniedziałek	date	genitive
+2-28	pokpiwamy z plut. Dziadkowca i kpr. Dzierzyka	pokpiwamy z plutonowego Dziadkowca i kaprala Dzierzyka	abbreviation	gen. after "pokpiwać z"
+2-28	Kpr. Dzierzyk i plut. Dziadkowiec	Kapral Dzierzyk i plutonowy Dziadkowiec	abbreviation	nom.
+2-28	26 III Wtorek.	dwudziestego szóstego marca Wtorek.	date	genitive
+2-28	27 III Środa Od rana pada deszcz i cały dzień wykłady na kw. 46.	dwudziestego siódmego marca Środa Od rana pada deszcz i cały dzień wykłady na kwaterze czterdzieści sześć.	date	genitive; kw.=kwaterze ?
+2-28	30 III 40 Sobota Przybywa nowy transport wojska do Ste Cecile.	trzydziestego marca tysiąc dziewięćset czterdziestego roku Sobota Przybywa nowy transport wojska do Sainte Cecile.	date	genitive; "40"=1940; Ste=Sainte
+2-28	Pierwszy i drugi baon jest pełny	Pierwszy i drugi batalion jest pełny	abbreviation	baon=batalion
+2-28	przybył plut. Wolski	przybył plutonowy Wolski	abbreviation	nom.
+2-29	Michał i mjst Haze z III Baonu.	Michał i majster Haze z Trzeciego Batalionu.	numeral	gen.; mjst=majster ?
+2-29	31 III Niedziela	trzydziestego pierwszego marca Niedziela	date	genitive
+2-29	St. sier. Kurnik przyjmuje	Starszy sierżant Kurnik przyjmuje	abbreviation	nom.
+2-29	1 IV 40 Poniedziałek	pierwszego kwietnia tysiąc dziewięćset czterdziestego roku Poniedziałek	date	genitive; "40"=1940
+2-29	Plut. Wolski został przydzielony do 1 komp. 2 Baonu.	Plutonowy Wolski został przydzielony do pierwszej kompanii Drugiego Batalionu.	numeral	gen. after "do"
+2-29	2 IV 40 Wtorek	drugiego kwietnia tysiąc dziewięćset czterdziestego roku Wtorek	date	genitive; "40"=1940
+2-29	w sumie 1337 franków	w sumie tysiąc trzysta trzydzieści siedem franków	numeral	acc. pl.
+2-29	6 IV 40 Środa	szóstego kwietnia tysiąc dziewięćset czterdziestego roku Środa	date	genitive; "40"=1940
+2-29	11 IV 40 Czwartek	jedenastego kwietnia tysiąc dziewięćset czterdziestego roku Czwartek	date	genitive; "40"=1940
+2-29	14 IV 40 Niedziela	czternastego kwietnia tysiąc dziewięćset czterdziestego roku Niedziela	date	genitive; "40"=1940
+2-29	a kpr. Nocoń srebrny	a kapral Nocoń srebrny	abbreviation	nom.
+2-29	zatopieniu 7 kontrtorpedowców	zatopieniu siedmiu kontrtorpedowców	numeral	gen. pl.
+2-29	15 IV 40 Poniedziałek	piętnastego kwietnia tysiąc dziewięćset czterdziestego roku Poniedziałek	date	genitive; "40"=1940
+2-30	Przegląd Baonu przez francuzów.	Przegląd Batalionu przez francuzów.	abbreviation	gen.
+2-30	20 IV 40 Sobota	dwudziestego kwietnia tysiąc dziewięćset czterdziestego roku Sobota	date	genitive; "40"=1940
+2-30	we czterech, t.j. ja	we czterech, to jest ja	abbreviation	t.j.=to jest
+2-30	21 IV 40 Niedziela	dwudziestego pierwszego kwietnia tysiąc dziewięćset czterdziestego roku Niedziela	date	genitive; "40"=1940
+2-30	jedziemy na rowerach do Gigadas na obiad	jedziemy na rowerach do Gigondas na obiad	name	corrections-pl.tsv (Jim 2026-11-13)
+2-30	kosztował mnie 56 franków na czterech	kosztował mnie pięćdziesiąt sześć franków na czterech	numeral	acc. pl.
+2-30	jeszcze 20 franków	jeszcze dwadzieścia franków	numeral	acc. pl.
+2-30	wróciłem do St̶e̶ Cecile.	wróciłem do Sainte Cecile.	abbreviation	St-e struck through in source; read as Ste=Sainte
+2-30	22 IV 40 Poniedziałek	dwudziestego drugiego kwietnia tysiąc dziewięćset czterdziestego roku Poniedziałek	date	genitive; "40"=1940
+2-30	w towarzystwie kpt. Berga (zaraz mnie poznał) i jeszcze jednego kpt. i wybierali	w towarzystwie kapitana Berga (zaraz mnie poznał) i jeszcze jednego kapitana i wybierali	abbreviation	gen.
+2-30	23 IV 40 Wtorek	dwudziestego trzeciego kwietnia tysiąc dziewięćset czterdziestego roku Wtorek	date	genitive; "40"=1940
+2-30	czołg nr 68086	czołg numer sześćdziesiąt osiem tysięcy osiemdziesiąt sześć	numeral	tank number, read as one number ?
+2-30	24 IV 40 Środa	dwudziestego czwartego kwietnia tysiąc dziewięćset czterdziestego roku Środa	date	genitive; "40"=1940
+2-31	1 Maj 1940 r.	Pierwszy Maj tysiąc dziewięćset czterdziestego roku	date	month word kept as written (no rewording); nom. ?
+2-31	2 Maj 1940	Drugi Maj tysiąc dziewięćset czterdziestego roku	date	month word kept as written; nom. ?
+2-31	od d-cy kompanii mają jechać	od dowódcy kompanii mają jechać	abbreviation	gen.
+2-31	w d-twie Baonu	w dowództwie Batalionu	abbreviation	loc.; gen.
+2-31	także kpr. Dzierzyk i szef kompanii st. sierz. Kobylański i jeden st. strzel. którego	także kapral Dzierzyk i szef kompanii starszy sierżant Kobylański i jeden starszy strzelec którego	abbreviation	nom.
+2-31	o godzinie 21⁴⁵ jadąc	o godzinie dwudziestej pierwszej czterdzieści pięć jadąc	time	gen. after "o godzinie"? (loc.); time reading ?
+2-31	3 V 1940 Dzierzyk	trzeciego maja tysiąc dziewięćset czterdziestego roku Dzierzyk	date	genitive
+2-31	dopiero 100 km przed Paryżem	dopiero sto kilometrów przed Paryżem	numeral	acc. pl.; km=kilometrów
+2-32	będzie dopiero za 9 godzin	będzie dopiero za dziewięć godzin	numeral	acc. pl.
+2-32	do następnego dnia około 12 godzin	do następnego dnia około dwunastu godzin	numeral	gen. after "około"
+2-32	wypiliśmy 2 litry wina	wypiliśmy dwa litry wina	numeral	acc. pl.
+2-32	dołączyło jeszcze 2 polskich żołnierzy, jeden z nich znał kpr. Grześkowiaka	dołączyło jeszcze dwóch polskich żołnierzy, jeden z nich znał kaprala Grześkowiaka	numeral	gen. pl. masc. personal; acc.
+2-33	spotkałem 2 polaków	spotkałem dwóch polaków	numeral	acc. = gen. masc. personal
+2-33	do pp. Ciemniaków	do państwa Ciemniaków	abbreviation	pp.=państwo, gen.
+2-33	5 V 1940 Niedziela	piątego maja tysiąc dziewięćset czterdziestego roku Niedziela	date	genitive
+2-33	O godz. 8 rano	O godzinie ósmej rano	time	loc.
+2-33	ze sobą p. Pawłowski	ze sobą pan Pawłowski	abbreviation	nom.
+2-33	przybył po mnie p. Ciemniak	przybył po mnie pan Ciemniak	abbreviation	nom.
+2-33	Po zbiórce p. Pawłowski	Po zbiórce pan Pawłowski	abbreviation	nom.
+2-33	Wreszcie Ira i p. Ciemniakowa	Wreszcie Ira i pani Ciemniakowa	abbreviation	nom.; fem. surname so "pani"
+2-33	po godzinie 13 więc	po godzinie trzynastej więc	time	loc.
+2-34	około 40 fr. i popiłem piwo b. wielkie	około czterdziestu franków i popiłem piwo bardzo wielkie	numeral	gen. after "około"; fr.=franków; b.=bardzo
+2-34	6 V 1940 Poniedziałek	szóstego maja tysiąc dziewięćset czterdziestego roku Poniedziałek	date	genitive
+2-34	jeździłem z p. Ciemniakiem	jeździłem z panem Ciemniakiem	abbreviation	instr.
+2-34	7 V 40 Wtorek	siódmego maja tysiąc dziewięćset czterdziestego roku Wtorek	date	genitive; "40"=1940
+2-34	poznajemy 2 sierżantów angielskich	poznajemy dwóch sierżantów angielskich	numeral	acc. = gen. masc. personal
+2-34	8 V 40 Środa	ósmego maja tysiąc dziewięćset czterdziestego roku Środa	date	genitive; "40"=1940
+2-35	9 V 40 Czwartek	dziewiątego maja tysiąc dziewięćset czterdziestego roku Czwartek	date	genitive; "40"=1940
+2-35	10 V 1940 Piątek	dziesiątego maja tysiąc dziewięćset czterdziestego roku Piątek	date	genitive
+2-35	z 3-ma bombowcami	z trzema bombowcami	numeral	instr.
+2-35	11 V 40 Sobota	jedenastego maja tysiąc dziewięćset czterdziestego roku Sobota	date	genitive; "40"=1940
+2-35	12 V 40 Niedziela	dwunastego maja tysiąc dziewięćset czterdziestego roku Niedziela	date	genitive; "40"=1940
+2-35	poszedłem z p. Ciemniakiem po kafejkach i tak odwiedziliśmy około 5 polskich kafejek	poszedłem z panem Ciemniakiem po kafejkach i tak odwiedziliśmy około pięciu polskich kafejek	numeral	instr.; gen. after "około"
+2-36	13 V 40 Poniedziałek	trzynastego maja tysiąc dziewięćset czterdziestego roku Poniedziałek	date	genitive; "40"=1940
+2-36	około 4 km odległą	około czterech kilometrów odległą	numeral	gen. after "około"; km=kilometrów
+2-36	14 V 40 Wtorek	czternastego maja tysiąc dziewięćset czterdziestego roku Wtorek	date	genitive; "40"=1940
+2-36	przebywam 36 godzin	przebywam trzydzieści sześć godzin	numeral	acc. pl.
+2-36	15 V 40 Środa	piętnastego maja tysiąc dziewięćset czterdziestego roku Środa	date	genitive; "40"=1940
+2-36	jest kpr. armii czeskiej	jest kapral armii czeskiej	abbreviation	nom.
+2-36	16 V 40 Czwartek	szesnastego maja tysiąc dziewięćset czterdziestego roku Czwartek	date	genitive; "40"=1940
+2-36	Przyjechałem do St̶e̶ Cecile przed obiadem	Przyjechałem do Sainte Cecile przed obiadem	abbreviation	St-e struck through; Ste=Sainte
+2-36	Kpr. Dzierzyk jeszcze nie wrócił.	Kapral Dzierzyk jeszcze nie wrócił.	abbreviation	nom.
+2-37	17 V 40 Piątek	siedemnastego maja tysiąc dziewięćset czterdziestego roku Piątek	date	genitive; "40"=1940
+2-37	jajecznicy z 20 jaj	jajecznicy z dwudziestu jaj	numeral	gen. pl.
+2-37	18 V 40 Sobota	osiemnastego maja tysiąc dziewięćset czterdziestego roku Sobota	date	genitive; "40"=1940
+2-37	Kpr. Dzierzyk jeszcze nie wrócił i	Kapral Dzierzyk jeszcze nie wrócił i	abbreviation	nom.
+2-37	19 V 40 Niedziela	dziewiętnastego maja tysiąc dziewięćset czterdziestego roku Niedziela	date	genitive; "40"=1940
+2-37	20 V 40 Poniedziałek	dwudziestego maja tysiąc dziewięćset czterdziestego roku Poniedziałek	date	genitive; "40"=1940
+2-37	jajecznicę ze 40 jaj	jajecznicę ze czterdziestu jaj	numeral	gen. pl.
+2-38	21 V 40 Wtorek	dwudziestego pierwszego maja tysiąc dziewięćset czterdziestego roku Wtorek	date	genitive; "40"=1940
+2-38	i kpt obserwował mnie	i kapitan obserwował mnie	abbreviation	nom.
+2-38	22 V 40 Środa	dwudziestego drugiego maja tysiąc dziewięćset czterdziestego roku Środa	date	genitive; "40"=1940
+2-38	23 V 40 Czwartek	dwudziestego trzeciego maja tysiąc dziewięćset czterdziestego roku Czwartek	date	genitive; "40"=1940
+2-38	24 V 40 Piątek	dwudziestego czwartego maja tysiąc dziewięćset czterdziestego roku Piątek	date	genitive; "40"=1940
+2-38	25 V 40 Sobota	dwudziestego piątego maja tysiąc dziewięćset czterdziestego roku Sobota	date	genitive; "40"=1940
+2-38	przeniesiony do 2-go plutonu	przeniesiony do drugiego plutonu	numeral	gen. after "do"
+2-38	26 V 40 Niedziela	dwudziestego szóstego maja tysiąc dziewięćset czterdziestego roku Niedziela	date	genitive; "40"=1940
+2-38	odchodzi od nas ppor. Micherdziński (Pigułka) a dowództwo kompanii obejmuje kpt. Ziemski	odchodzi od nas podporucznik Micherdziński (Pigułka) a dowództwo kompanii obejmuje kapitan Ziemski	abbreviation	nom.
+2-39	27 V 40 Poniedziałek	dwudziestego siódmego maja tysiąc dziewięćset czterdziestego roku Poniedziałek	date	genitive; "40"=1940
+2-39	dostają po 100 fr. zaliczki	dostają po sto franków zaliczki	numeral	acc. after "po"; fr.=franków
+2-39	Wyjazd z Oranże około godz. 20.	Wyjazd z Oranże około godziny dwudziestej.	time	gen. after "około"
+2-39	28 V 40 Wtorek	dwudziestego ósmego maja tysiąc dziewięćset czterdziestego roku Wtorek	date	genitive; "40"=1940

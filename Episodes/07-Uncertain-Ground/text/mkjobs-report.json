@@ -1,0 +1,42 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [
+   "marker: (photograph)",
+   "marker: (photo)",
+   "marker: (photo)"
+  ],
+  "pagenums": [],
+  "dates_prepended": 25,
+  "items": 128,
+  "digits_left": [
+   "e07en055"
+  ],
+  "longest": 273,
+  "first": "July twenty-fifth, Thursday. At six o'clock the seven of us set out on a hike to the same peak as be",
+  "last": "It was only in the evening that Opałko reminded me that it's my name day.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [
+   "marker: (zdjęcie)",
+   "marker: (zdjęcie)",
+   "marker: (zdjęcie)"
+  ],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 106,
+  "digits_left": [],
+  "longest": 299,
+  "first": "dwudziestego piątego lipca Czwartek.",
+  "last": "i powiedział że może da się coś zrobić. Wieczorem dopiero mi Opałko przypomniał że są moje imieniny.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

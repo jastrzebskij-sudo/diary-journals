@@ -1,0 +1,277 @@
+[
+    {
+        "chunk_id":  "e15en000",
+        "also_chunks":  [
+                            "e15en001"
+                        ],
+        "cue":  "Paderewski funeral, New York (5 Jul) - funeral footage/photos",
+        "type":  "newsreel",
+        "have":  null,
+        "candidate_url":  "https://polishmuseum.pastperfectonline.com/photo/879ACE9F-52FD-4220-ADAB-033375989553",
+        "licence":  "Polish Museum of America record; rights unverified (search hit, not opened)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e15en000",
+        "also_chunks":  [
+                            "e15en012",
+                            "e15en042",
+                            "e15en054",
+                            "e15en078",
+                            "e15en110"
+                        ],
+        "cue":  "Sahara posting: Mediterranean-Niger railway route map (reuse Ep14 cue)",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Trans-Saharan_Railway",
+        "licence":  "unverified (per-file)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e15en003",
+        "also_chunks":  [
+                            "e15en019",
+                            "e15en032",
+                            "e15en035",
+                            "e15en066",
+                            "e15en106"
+                        ],
+        "cue":  "Saida parish church and the Polish choir (Masses, choir rehearsals)",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://pisk.jezuici.pl/wp-content/uploads/2025/10/Kronika_kompanii_b_zolnierzy_w_Afryce.pdf",
+        "licence":  "(c) NDAP / PISE 2022 (all rights reserved per book)",
+        "risk":  "restricted",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en005",
+        "also_chunks":  [
+                            "e15en087",
+                            "e15en088",
+                            "e15en089"
+                        ],
+        "cue":  "Italian / Italian-German armistice commission visits Saida (8 Jul, 9-10 Aug)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en007",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "General Weygand (rumoured visit to Saida)",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  "https://en.wikipedia.org/wiki/Maxime_Weygand",
+        "licence":  "unverified",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en008",
+        "also_chunks":  [
+                            "e15en015",
+                            "e15en020"
+                        ],
+        "cue":  "Syrian armistice: Dentz asks ceasefire, signed at Acre (12 Jul)",
+        "type":  "newsreel",
+        "have":  null,
+        "candidate_url":  "https://film.iwmcollections.org.uk/record/541",
+        "licence":  "IWM film record; rights statement not shown (unverified)",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e15en008",
+        "also_chunks":  [
+                            "e15en020"
+                        ],
+        "cue":  "Damascus / Syria campaign photo (Free French and Allied forces)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:AWM_009747.jpg",
+        "licence":  "PD per Commons metadata read 2026-12-05 (not re-checked: API rate-limited); AWM states \u0027Copyright expired - public domain\u0027 for comparable items",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e15en022",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "14 July 1941 under Vichy (reduced national holiday)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e15en025",
+        "also_chunks":  [
+                            "e15en026",
+                            "e15en027"
+                        ],
+        "cue":  "Legion francaise des combattants: \u0027Travail, Famille, Patrie\u0027 poster",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://wikipedia.com/wiki/L%C3%A9gion_Fran%C3%A7ais_des_Combattants",
+        "licence":  "unverified; Vichy-era posters in French libraries may be PD but check each",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en030",
+        "also_chunks":  [
+                            "e15en031"
+                        ],
+        "cue":  "The Rota (Konopnicka / Nowowiejski) - image or sheet music",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e15en038",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "10th Armoured Cavalry Brigade (Maczek), France 1940",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en044",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Vichy hands Indochina bases to Japan (23-28 Jul)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://www.jacar.go.jp/english/shuhou-english/timeline/nenpyo19410728.html",
+        "licence":  "Japanese government archive (JACAR) page; reuse terms unverified",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en058",
+        "also_chunks":  [
+                            "e15en059"
+                        ],
+        "cue":  "Sikorski-Maisky agreement signing (30 Jul)",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\15-Damascus-and-the-Polish-Soviet-Pact\\images\\archival\\sikorski-majski-signing-NAC-3210116-58927.jpg",
+        "candidate_url":  "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5963871/obiekty/241775",
+        "licence":  "NAC: free to reproduce, modify, distribute incl. commercial, no permission needed (per manifest.csv)",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e15en059",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "General Wladyslaw Sikorski portrait",
+        "type":  "portrait",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\15-Damascus-and-the-Polish-Soviet-Pact\\images\\archival\\sikorski-portrait-208-PU-186A-1.jpg",
+        "candidate_url":  "https://catalog.archives.gov/id/213260204",
+        "licence":  "NARA page: \u0027Possibly Restricted - Copyright\u0027 (per manifest.csv)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en058",
+        "also_chunks":  [
+                            "e15en059"
+                        ],
+        "cue":  "Polish army to be formed in the USSR (Anders freed 4 Aug; amnesty 12 Aug; military agreement 14 Aug)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en061",
+        "also_chunks":  [
+                            "e15en062"
+                        ],
+        "cue":  "Colomb-Bechar mine and town",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en084",
+        "also_chunks":  [
+                            "e15en085",
+                            "e15en090",
+                            "e15en098"
+                        ],
+        "cue":  "Saida daily life: garrison orchestra, Foyer, fairground, municipal theatre",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  "https://pisk.jezuici.pl/wp-content/uploads/2025/10/Kronika_kompanii_b_zolnierzy_w_Afryce.pdf",
+        "licence":  "(c) NDAP / PISE 2022",
+        "risk":  "restricted",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e15en096",
+        "also_chunks":  [
+                            "e15en097",
+                            "e15en100"
+                        ],
+        "cue":  "Polish Soldier\u0027s Day 15 Aug (Battle of Warsaw 1920 anniversary)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e15en000",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "INTRO (held): Barbarossa advance to Smolensk",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\15-Damascus-and-the-Polish-Soviet-Pact\\clips\\candidates\\ep15_intro_1_nara-wwf-battle-of-russia_1941-06-22_barbarossa-advance.mp4",
+        "candidate_url":  "https://archive.org/details/wwf_the_battle_of_russia_pt1",
+        "licence":  "US Army film 1943 = US Government work; foreign newsreel inside may carry underlying rights (not verified)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e15en110",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "OUTRO (held): Atlantic Charter / Churchill homecoming",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\15-Damascus-and-the-Polish-Soviet-Pact\\clips\\candidates\\ep15_outro_1_nara-universal_1941-08-14_atlantic-charter-churchill-homecoming.mp4",
+        "candidate_url":  "https://archive.org/details/1941-08-29_Churchill_Homecoming",
+        "licence":  "NARA Universal Newsreel: no copyright restrictions stated by NARA; some stories may carry underlying rights",
+        "risk":  "clear",
+        "priority":  2
+    }
+]

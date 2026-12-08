@@ -1,0 +1,34 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 1,
+  "items": 106,
+  "digits_left": [],
+  "longest": 319,
+  "first": "May twenty-eighth, nineteen forty, Tuesday. We travel through Lee-ohn, Boorzh, Orléans. At Vyair-zoh",
+  "last": "en sitting in the barrack without moving, everyone sweats until the sweat runs down them in streams.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 68,
+  "digits_left": [],
+  "longest": 298,
+  "first": "dwudziestego ósmego maja tysiąc dziewięćset czterdziestego roku Wtorek. Jedziemy przez Lyon, Burges,",
+  "last": "Tak że siedząc w baraku i nic się nie ruszając tak się każdy poci, że pot spływa zeń strumieniami.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 77,
+  "unmatched": [
+   "2-49: 2 lipiec 1940 Wtorek"
+  ]
+ }
+}

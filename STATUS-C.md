@@ -1,3 +1,5 @@
+> **2026-11-20 UPDATE (supersedes older lines in this file):** current audio/avatar process and locked decisions are in PIPELINE-TTS.md. Avatar = Ditto variant C (100 steps) with restored portrait C (lab\src\bust_C.png, GFPGAN v1.4 w0.8); the 'pick the face portrait/model' item below is DECIDED. Ep1 EN/PL audio v6 exists (not yet reviewed by ear); v7 rebuild + Ditto video are in HANDOFF-EP1-BUILD.md. Last backup 2026-11-16.
+
 # STATUS-C (2026-11-12 19:3x)
 State: production skeleton complete: ASR + one-command audio pipeline on brokkr (validated), EN text prep + 67 s EN sample sent for Jim's listen-check, batch face render and assembly with --jx on loki.
 Done: Whisper on brokkr GPU 0 (venv-asr, static ffmpeg); tools\c_brokkr_episode.sh (render -> Whisper pick -> deepen -> manifest, resumable, STOP file) reproduces v3 picks exactly (byte-identical picked audio); tools\c_tts_prep_en.py; tools\c_render_faces.ps1 tested on v3 (2.4 s per audio s); c_assemble.py --jx; ep01_p1_PL_v2.mp4; README-C-pipeline.md.

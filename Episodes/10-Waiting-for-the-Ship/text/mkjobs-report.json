@@ -1,0 +1,34 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 2,
+  "items": 124,
+  "digits_left": [],
+  "longest": 329,
+  "first": "November twelfth, nineteen forty, Tuesday. Fiedosiejew beat up a Pole (a priest) over some shady dea",
+  "last": "AFRICA part eye Africa",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 81,
+  "digits_left": [
+   "e10pl035"
+  ],
+  "longest": 385,
+  "first": "dwunastego listopada tysiąc dziewięćset czterdziestego roku Wtorek.",
+  "last": "AFRYKA cz. I Afryka",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

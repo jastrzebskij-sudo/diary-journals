@@ -1,0 +1,3101 @@
+{
+ "episode": 3,
+ "lang": "en",
+ "version": "v1",
+ "generated": "2026-12-07",
+ "total_seconds": 1371.19,
+ "opener": 71.12,
+ "speech_starts": 73.12,
+ "credits_start": 1356.19,
+ "alignment_ratio_original": 0.89,
+ "chunks": [
+  {
+   "id": "e03en000",
+   "index": 0,
+   "lang": "en",
+   "paragraph": 0,
+   "audio_start": 0,
+   "audio_end": 9.87,
+   "master_start": 73.12,
+   "master_end": 82.99,
+   "original": "January 30, 1940, Tuesday In the evening Corporal Francuz takes me out for hot wine.",
+   "source_pl_approx": "30 I 40 Wtorek Wieczór kpr Francóz zabiera mnie na gorące wino.",
+   "spoken": "January thirtieth, nineteen forty, Tuesday. In the evening Corporal Francuz takes me out for hot wine.",
+   "respellings": [
+    "30 1940 → thirtieth nineteen forty"
+   ],
+   "heard": "January 30, 1940, Tuesday. In the evening Corporal Francis takes me out for hot wine.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207000,
+   "on_screen": [
+    {
+     "t": 73.12,
+     "state": "avatar → journal transition"
+    },
+    {
+     "t": 75.32,
+     "state": "avatar + journal 19R"
+    },
+    {
+     "t": 79.12,
+     "state": "avatar + journal 19R + title lower-third"
+    }
+   ]
+  },
+  {
+   "id": "e03en001",
+   "index": 1,
+   "lang": "en",
+   "paragraph": 1,
+   "audio_start": 10.97,
+   "audio_end": 17.65,
+   "master_start": 84.09,
+   "master_end": 90.77,
+   "original": "January 31, 1940, Wednesday Preparations for departure.",
+   "source_pl_approx": "31 I 40 Środa Przygotowania do wyjazdu.",
+   "spoken": "January thirty-first, nineteen forty, Wednesday. Preparations for departure.",
+   "respellings": [
+    "31 1940 → thirty first nineteen forty"
+   ],
+   "heard": "January 31, 1940 Wednesday Preparations for departure",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207001,
+   "on_screen": [
+    {
+     "t": 84.09,
+     "state": "avatar + journal 19R + title lower-third"
+    },
+    {
+     "t": 89.12,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e03en002",
+   "index": 2,
+   "lang": "en",
+   "paragraph": 2,
+   "audio_start": 18.75,
+   "audio_end": 31.2,
+   "master_start": 91.87,
+   "master_end": 104.32,
+   "original": "February 1, 1940 ¶ At 5 o'clock Corporal Biliński woke me up, saying I was to go with him and Mr. Wolski to the station at Augan with the provisions.",
+   "source_pl_approx": "1 luty 1940 r. O godz. 5 obudził mnie kpr. Biliński że mam z nim i p. Wolskim jechać na dworzec w AUGAN z prowiantem, Przed wyjazdem otrzymuję żołd 21 franków.",
+   "spoken": "February first, nineteen forty. At five o'clock Corporal Biliński woke me up, saying eye was to go with him and Mister Wolski to the station at Augan with the provisions.",
+   "respellings": [
+    "1 1940 → first nineteen forty",
+    "5 → five",
+    "Mr → Mister"
+   ],
+   "heard": "February 1, 1940. At 5 o'clock Corporal Bilinski woke me up, saying I was to go with him and Mr. Wulski to the station at Augean with the provisions.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207103,
+   "on_screen": [
+    {
+     "t": 91.87,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e03en003",
+   "index": 3,
+   "lang": "en",
+   "paragraph": 2,
+   "audio_start": 31.9,
+   "audio_end": 39.25,
+   "master_start": 105.02,
+   "master_end": 112.37,
+   "original": "Before departure I receive 21 francs in pay. At 7:30 we are at the station in Augan.",
+   "source_pl_approx": "Wolskim jechać na dworzec w AUGAN z prowiantem, Przed wyjazdem otrzymuję żołd 21 franków. O godz. 7³⁰ jesteśmy na dworcu w AUGAN. Dworzec zastajemy pusty bo zawiadowca jeden jedyny człowiek który załatwia wszystkie sprawy związane z obsługą stacji poszedł do Cafe.",
+   "spoken": "Before departure eye receive twenty-one francs in pay. At seven:thirty we are at the station in Augan.",
+   "respellings": [
+    "21 → twenty one",
+    "7 30 → seven thirty"
+   ],
+   "heard": "Before departure I receive 21 francs in pay. At 7.30 we are at the station in Augean.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207003,
+   "on_screen": [
+    {
+     "t": 105.02,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e03en004",
+   "index": 4,
+   "lang": "en",
+   "paragraph": 2,
+   "audio_start": 39.95,
+   "audio_end": 53.72,
+   "master_start": 113.07,
+   "master_end": 126.84,
+   "original": "We find the station deserted, because the stationmaster - the one and only man who handles everything connected with running the station - had gone to a café. We finally find him.",
+   "source_pl_approx": "Dworzec zastajemy pusty bo zawiadowca jeden jedyny człowiek który załatwia wszystkie sprawy związane z obsługą stacji poszedł do Cafe. Wreszcie go znajdujemy. Powoli napływają oddziały i o godz.",
+   "spoken": "We find the station deserted, because the stationmaster - the one and only man who handles everything connected with running the station - had gone to a café. We finally find him.",
+   "respellings": [],
+   "heard": "We find the station deserted, because the station master, the one and only man who handles everything connected with running the station, had gone to a cafe. We finally find him.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207004,
+   "on_screen": [
+    {
+     "t": 113.07,
+     "state": "avatar + journal 19R"
+    },
+    {
+     "t": 126.1,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03en005",
+   "index": 5,
+   "lang": "en",
+   "paragraph": 2,
+   "audio_start": 54.42,
+   "audio_end": 68.24,
+   "master_start": 127.54,
+   "master_end": 141.36,
+   "original": "Units gradually stream in, and at 2:45 p.m. the transport departs via Guer and Rennes, Tours, Bourges, Lyon, to Orange station. The journey lasted 38 hours.",
+   "source_pl_approx": "14⁴⁵ odjeżdża transport przez Guer i Rennes, Turs, Burches, Lyon do stacji Orange. Podróż trwała 38 godzin.",
+   "spoken": "Units gradually stream in, and at two forty-five P M the transport departs via Gair and Ren, Tours, Boorzh, Lee-ohn, to Oranzh station. The journey lasted thirty-eight hours.",
+   "respellings": [
+    "2 45 → two forty five",
+    "Guer → Gair",
+    "Rennes → Ren",
+    "Bourges Lyon → Boorzh Lee ohn",
+    "Orange → Oranzh",
+    "38 → thirty eight"
+   ],
+   "heard": "Units gradually stream in, and at 2.45 pm the transport departs via Gare and Rennes, Tours, Bours, Lyon, Tauran station. The journey lasted 38 hours.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207005,
+   "on_screen": [
+    {
+     "t": 127.54,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03en006",
+   "index": 6,
+   "lang": "en",
+   "paragraph": 3,
+   "audio_start": 69.34,
+   "audio_end": 80.85,
+   "master_start": 142.46,
+   "master_end": 153.97,
+   "original": "February 3, 1940, Saturday ¶ We unload at the station - new assignments. I am assigned to the Armored Forces Training Center.",
+   "source_pl_approx": "3 II 40 Sobota ¶ Wyładowujemy się na dworcu nowe przydziały.",
+   "spoken": "February third, nineteen forty, Saturday. We unload at the station - new assignments. Eye am assigned to the Armored Forces Training Center.",
+   "respellings": [
+    "3 1940 → third nineteen forty"
+   ],
+   "heard": "February 3, 1940, Saturday. We unload at the station. New assignments. I am assigned to the Armored Forces Training Center.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207006,
+   "on_screen": [
+    {
+     "t": 142.46,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03en007",
+   "index": 7,
+   "lang": "en",
+   "paragraph": 3,
+   "audio_start": 81.55,
+   "audio_end": 93.5,
+   "master_start": 154.67,
+   "master_end": 166.62,
+   "original": "The commander here is Lieutenant Józef Jaroński, the sergeant major is Staff Sergeant Aleksander Sagański. Corporal Albert Świtajewski is also here.",
+   "source_pl_approx": "3 II 40 Sobota ¶ Wyładowujemy się na dworcu nowe przydziały. Ja jestem przydzielony do Centrum Wyszkolenia Broni Pancernej. Dowódcą jest tu por. Jaroński Józef, szefem st.",
+   "spoken": "The commander here is Lieutenant Józef Jaroński, the sergeant major is Staff Sergeant Aleksander Sagański. Corporal Albert Świtajewski is also here.",
+   "respellings": [],
+   "heard": "The commander here is Lieutenant Józef Jaróński, the sergeant major is Staff Sergeant Aleksandr Sagański, Corporal Albert Świtajewski is also here.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207007,
+   "on_screen": [
+    {
+     "t": 154.67,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03en008",
+   "index": 8,
+   "lang": "en",
+   "paragraph": 4,
+   "audio_start": 94.6,
+   "audio_end": 106.07,
+   "master_start": 167.72,
+   "master_end": 179.19,
+   "original": "We are billeted in the locality of Serignan. The quarters themselves are just outside the town, in coach-houses and stables, but they look reasonably decent.",
+   "source_pl_approx": "Jaroński Józef, szefem st. sier. Sagański Aleksander. Są tu też plut. Świtajewski Albert. ¶ Zakwaterowano nas w miejscowości Serignan. Same kwatery są już za miastem w wozowniach i stajniach ale dość względnie wyglądają.",
+   "spoken": "We are billeted in the locality of Say-ree-nyahn. The quarters themselves are just outside the town, in coach-houses and stables, but they look reasonably decent.",
+   "respellings": [
+    "Serignan → Say ree nyahn"
+   ],
+   "heard": "We are billeted in the locality of Seirinyakhn. The quarters themselves are just outside the town, in coach houses and stables, but they look reasonably decent.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 207513,
+   "on_screen": [
+    {
+     "t": 167.72,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03en009",
+   "index": 9,
+   "lang": "en",
+   "paragraph": 5,
+   "audio_start": 107.17,
+   "audio_end": 122.87,
+   "master_start": 180.29,
+   "master_end": 195.99,
+   "original": "The area is very beautiful, surrounded on all sides by mountains, and one very high peak is even still covered in snow, although no snow is to be seen anywhere else in the area, and the midday temperature reaches 20 degrees.",
+   "source_pl_approx": "Same kwatery są już za miastem w wozowniach i stajniach ale dość względnie wyglądają. ¶ Okolica bardzo ładna bo dookoła otaczają nas góry a jeden nawet b. wysoki szczyt jeszcze śniegiem pokryty chociaż w całej okolicy nie widać śniegu a temperatura w południe dochodzi do 20 stopni ciepła.",
+   "spoken": "The area is very beautiful, surrounded on all sides by mountains, and one very high peak is even still covered in snow, although no snow is to be seen anywhere else in the area, and the midday temperature reaches twenty degrees.",
+   "respellings": [
+    "20 → twenty"
+   ],
+   "heard": "The area is very beautiful, surrounded on all sides by mountains and one very high peak is even still covered in snow, although no snow is to be seen anywhere else in the area, and the midday temperature reaches 20 degrees.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207009,
+   "on_screen": [
+    {
+     "t": 180.29,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03en010",
+   "index": 10,
+   "lang": "en",
+   "paragraph": 5,
+   "audio_start": 123.57,
+   "audio_end": 131.4,
+   "master_start": 196.69,
+   "master_end": 204.52,
+   "original": "The fields here are like gravel pits, so many stones lie on them, and everywhere one sees nothing but vineyards.",
+   "source_pl_approx": "wysoki szczyt jeszcze śniegiem pokryty chociaż w całej okolicy nie widać śniegu a temperatura w południe dochodzi do 20 stopni ciepła. Pola są tu jak żwirowiska tyle na nich leży kamieni i wszędzie tylko widać winnice. Ja zaraz po przybyciu na miejsce zostaję wyznaczony na podoficera mundurowego.",
+   "spoken": "The fields here are like gravel pits, so many stones lie on them, and everywhere one sees nothing but vineyards.",
+   "respellings": [],
+   "heard": "The fields here are like gravel pits, so many stones lie on them, and everywhere one sees nothing but vineyards.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207010,
+   "on_screen": [
+    {
+     "t": 196.69,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03en011",
+   "index": 11,
+   "lang": "en",
+   "paragraph": 5,
+   "audio_start": 132.1,
+   "audio_end": 139.52,
+   "master_start": 205.22,
+   "master_end": 212.64,
+   "original": "Right after arriving on the spot I am appointed uniform NCO (in charge of clothing supplies).",
+   "source_pl_approx": "Ja zaraz po przybyciu na miejsce zostaję wyznaczony na podoficera mundurowego.",
+   "spoken": "Right after arriving on the spot eye am appointed uniform NCO, in charge of clothing supplies,.",
+   "respellings": [],
+   "heard": "Right after arriving on the spot I am appointed uniform NCO in charge of clothing supplies.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207112,
+   "on_screen": [
+    {
+     "t": 205.22,
+     "state": "avatar + journal 20L"
+    },
+    {
+     "t": 205.89,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en012",
+   "index": 12,
+   "lang": "en",
+   "paragraph": 6,
+   "audio_start": 140.62,
+   "audio_end": 154.6,
+   "master_start": 213.74,
+   "master_end": 227.72,
+   "original": "February 4, 1940, Saturday ¶ I hand over the storeroom, which holds 250 blankets, to Sergeant Kasprowicz, and I become the office NCO.",
+   "source_pl_approx": "4 II 40 Sobota ¶ Oddaję magazyn w którym znajduje się 250 koców sierż.",
+   "spoken": "February fourth, nineteen forty, Sunday. Eye hand over the storeroom, which holds two hundred fifty blankets, to Sergeant Kasprowicz, and eye become the office NCO.",
+   "respellings": [
+    "4 1940 Saturday → fourth nineteen forty Sunday",
+    "250 → two hundred fifty"
+   ],
+   "heard": "February 4, 1940 Sunday. I hand over the storeroom, which holds 250 blankets, to Sergeant Kasprovich, and I become the office NCO.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207012,
+   "on_screen": [
+    {
+     "t": 213.74,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en013",
+   "index": 13,
+   "lang": "en",
+   "paragraph": 6,
+   "audio_start": 155.3,
+   "audio_end": 162.16,
+   "master_start": 228.42,
+   "master_end": 235.28,
+   "original": "The sergeant major treats us to dinner at a restaurant, since the provisions were not delivered.",
+   "source_pl_approx": "4 II 40 Sobota ¶ Oddaję magazyn w którym znajduje się 250 koców sierż. Kasprowiczowi a ja zostaję podoficerem kancelaryjnym. Szef funduje obiad w restauracji bo prowianty nie przywieźli.",
+   "spoken": "The sergeant major treats us to dinner at a restaurant, since the provisions were not delivered.",
+   "respellings": [],
+   "heard": "The surgeon major treats us to dinner at a restaurant since the provisions were not delivered.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207013,
+   "on_screen": [
+    {
+     "t": 228.42,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en014",
+   "index": 14,
+   "lang": "en",
+   "paragraph": 7,
+   "audio_start": 163.26,
+   "audio_end": 170.65,
+   "master_start": 236.38,
+   "master_end": 243.77,
+   "original": "February 5, 1940, Sunday ¶ The provisions were still not brought to us and we have nothing to eat.",
+   "source_pl_approx": "5 II 40 Niedziela ¶ Prowiantu nam nie przywieźli i nie mamy co jeść.",
+   "spoken": "February fifth, nineteen forty, Sunday. The provisions were still not brought to us and we have nothing to eat.",
+   "respellings": [
+    "5 1940 → fifth nineteen forty"
+   ],
+   "heard": "5th 1940 Sunday. The provisions were still not brought to us and we have nothing to eat.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207014,
+   "on_screen": [
+    {
+     "t": 236.38,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en015",
+   "index": 15,
+   "lang": "en",
+   "paragraph": 7,
+   "audio_start": 171.35,
+   "audio_end": 181.28,
+   "master_start": 244.47,
+   "master_end": 254.4,
+   "original": "Świtajewski buys bacon, bread, sugar, and tea, for which my kettle bought in Coetquidan and a frying pan came in handy.",
+   "source_pl_approx": "5 II 40 Niedziela ¶ Prowiantu nam nie przywieźli i nie mamy co jeść. Świtajewski kupuje boczek chleb cukier herbatę do którego to prowiantu przydał się mój czajnik kupiony w Coetquidan i patelnia.",
+   "spoken": "Świtajewski buys bacon, bread, sugar, and tea, for which my kettle bought in Kway-kee-dahn and a frying pan came in handy.",
+   "respellings": [
+    "Coetquidan → Kway kee dahn"
+   ],
+   "heard": "Svitajewski bujz bacon, bread, sugar and tea, for which my kettle bought in Quakey Dun and a frying pan came in handy.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 207520,
+   "on_screen": [
+    {
+     "t": 244.47,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en016",
+   "index": 16,
+   "lang": "en",
+   "paragraph": 7,
+   "audio_start": 181.98,
+   "audio_end": 195.82,
+   "master_start": 255.1,
+   "master_end": 268.94,
+   "original": "In the afternoon I go with Corporal Francuz and Rifleman Witkowski, who holds the cenzus (officer-candidate qualification), on a trip into the mountains. The view was wonderful.",
+   "source_pl_approx": "Świtajewski kupuje boczek chleb cukier herbatę do którego to prowiantu przydał się mój czajnik kupiony w Coetquidan i patelnia. Po południu idę z kpr. Francuzem i strz. z cenzusem Witkowskim na wycieczkę w góry. Widok był cudowny. Szczególnie ten wysoki szczyt pięknie wyglądał.",
+   "spoken": "In the afternoon eye go with Corporal Francuz and Rifleman Witkowski, who holds the cenzus, officer-candidate qualification,, on a trip into the mountains. The view was wonderful.",
+   "respellings": [],
+   "heard": "In the afternoon I go with Corporal Francis and Rifleman Witkowski, who holds the Census officer candidate qualification on a trip into the mountains. The view was wonderful.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207016,
+   "on_screen": [
+    {
+     "t": 255.1,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en017",
+   "index": 17,
+   "lang": "en",
+   "paragraph": 7,
+   "audio_start": 196.52,
+   "audio_end": 199.88,
+   "master_start": 269.64,
+   "master_end": 273.0,
+   "original": "That high peak in particular looked beautiful.",
+   "source_pl_approx": "Szczególnie ten wysoki szczyt pięknie wyglądał.",
+   "spoken": "That high peak in particular looked beautiful.",
+   "respellings": [],
+   "heard": "That high peak in particular looked beautiful.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207017,
+   "on_screen": [
+    {
+     "t": 269.64,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en018",
+   "index": 18,
+   "lang": "en",
+   "paragraph": 8,
+   "audio_start": 200.98,
+   "audio_end": 216.93,
+   "master_start": 274.1,
+   "master_end": 290.05,
+   "original": "February 6, 1940, Tuesday ¶ The time goes on making lists. In the evening I go out for a walk with Corporal Francuz; during the walk we meet Engineer Witkowski and Mr. Gilewski.",
+   "source_pl_approx": "6 II 40 Wtorek ¶ Czas zchodzi na robieniu spisów.",
+   "spoken": "February sixth, nineteen forty, Tuesday. The time goes on making lists. In the evening eye go out for a walk with Corporal Francuz; during the walk we meet Engineer Witkowski and Mister Gilewski.",
+   "respellings": [
+    "6 1940 → sixth nineteen forty",
+    "Mr → Mister"
+   ],
+   "heard": "February 6, 1940. Tuesday. The time goes on making lists. In the evening I go out for a walk with Corporal Francis. During the walk we meet engineer Witkowski and Mr. Gilewski.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207018,
+   "on_screen": [
+    {
+     "t": 274.1,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en019",
+   "index": 19,
+   "lang": "en",
+   "paragraph": 8,
+   "audio_start": 217.63,
+   "audio_end": 227.33,
+   "master_start": 290.75,
+   "master_end": 300.45,
+   "original": "In the course of the conversation Mr. Witkowski says that he had just gone to look for a little cellar which we had found on Sunday's walk in the mountains.",
+   "source_pl_approx": "6 II 40 Wtorek ¶ Czas zchodzi na robieniu spisów. Wieczór wychodzę na spacer z kpr. Francuzem w czasie przechadzki spotykamy inż.",
+   "spoken": "In the course of the conversation Mister Witkowski says that he had just gone to look for a little cellar which we had found on Sunday's walk in the mountains.",
+   "respellings": [
+    "Mr → Mister"
+   ],
+   "heard": "In the course of the conversation Mr. Witkowski says that he had just gone to look for a little seller which we had found on Sunday's walk in the mountains.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207019,
+   "on_screen": [
+    {
+     "t": 290.75,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en020",
+   "index": 20,
+   "lang": "en",
+   "paragraph": 8,
+   "audio_start": 228.03,
+   "audio_end": 241.64,
+   "master_start": 301.15,
+   "master_end": 314.76,
+   "original": "I made a bet with him of 1 liter of mulled wine that I would find it despite the darkness. We set off to search for the cellar, located 2 km away in the mountains and woods.",
+   "source_pl_approx": "Witkowskiego i p. Gilewskiego. W toku rozmowy powiada p. Witkowski że chodził przed chwilą szukać piwniczki którą w niedzielnej przechadzce po górach znaleźliśmy. Ja założyłem się z nim o 1 litr wina grzanego że ja znajdę mimo ciemności.",
+   "spoken": "Eye made a bet with him of one liter of mulled wine that eye would find it despite the darkness. We set off to search for the cellar, located two km away in the mountains and woods.",
+   "respellings": [
+    "1 → one",
+    "2 → two"
+   ],
+   "heard": "I made a bet with him of 1 liter of mulled wine that I would find it despite the darkness. We set off to search for the cellar, located 2 km away in the mountains and woods.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207020,
+   "on_screen": [
+    {
+     "t": 301.15,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en021",
+   "index": 21,
+   "lang": "en",
+   "paragraph": 8,
+   "audio_start": 242.34,
+   "audio_end": 251.52,
+   "master_start": 315.46,
+   "master_end": 324.64,
+   "original": "I found it, winning the bet. But there was no money for wine, since the engineer only had 1 franc 50 centimes.",
+   "source_pl_approx": "Ja założyłem się z nim o 1 litr wina grzanego że ja znajdę mimo ciemności. Udaliśmy się na poszukiwanie odległej 2 km w górach i w lesie położonej piwnicy. Znalazłem ją wygrywając zakład. Lecz nie było pieniędzy na wino bo inż.",
+   "spoken": "Eye found it, winning the bet. But there was no money for wine, since the engineer only had one franc fifty centimes.",
+   "respellings": [
+    "1 → one",
+    "50 → fifty"
+   ],
+   "heard": "I found it winning the bet. But there was no money for wine, since the engineer only had one franc 50 centimes.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207021,
+   "on_screen": [
+    {
+     "t": 315.46,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03en022",
+   "index": 22,
+   "lang": "en",
+   "paragraph": 8,
+   "audio_start": 252.22,
+   "audio_end": 260.54,
+   "master_start": 325.34,
+   "master_end": 333.66,
+   "original": "On the way back we sat down in front of a café where the sergeant major, Sagański, was sitting and drinking.",
+   "source_pl_approx": "Lecz nie było pieniędzy na wino bo inż. Miał 1 fr. 50 cm. W drodze powrotnej usiedliśmy przed kafejką gdzie siedział i popijał szef Sagański.",
+   "spoken": "On the way back we sat down in front of a café where the sergeant major, Sagański, was sitting and drinking.",
+   "respellings": [],
+   "heard": "On the way back we sat down in front of a cafe where the sergeant major, Saganeski, was sitting and drinking.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207022,
+   "on_screen": [
+    {
+     "t": 325.34,
+     "state": "avatar + journal 20R"
+    },
+    {
+     "t": 326.71,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en023",
+   "index": 23,
+   "lang": "en",
+   "paragraph": 9,
+   "audio_start": 261.64,
+   "audio_end": 272.24,
+   "master_start": 334.76,
+   "master_end": 345.36,
+   "original": "After a while he came out and asked what we were doing there. And when he learned about the bet, he borrowed 5 francs from a corporal and lent it to me.",
+   "source_pl_approx": "W drodze powrotnej usiedliśmy przed kafejką gdzie siedział i popijał szef Sagański. ¶ Po pewnym czasie wyszedł i pyta się co my tu robimy.",
+   "spoken": "After a while he came out and asked what we were doing there. And when he learned about the bet, he borrowed five francs from a corporal and lent it to me.",
+   "respellings": [
+    "5 → five"
+   ],
+   "heard": "After a while he came out and asked what we were doing there. And when he learned about the bet, he borrowed five francs from a corporal and lent it to me.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207023,
+   "on_screen": [
+    {
+     "t": 334.76,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en024",
+   "index": 24,
+   "lang": "en",
+   "paragraph": 9,
+   "audio_start": 272.94,
+   "audio_end": 276.7,
+   "master_start": 346.06,
+   "master_end": 349.82,
+   "original": "Five of us went off for wine, which was very good.",
+   "source_pl_approx": "Po pewnym czasie wyszedł i pyta się co my tu robimy. A gdy się dowiedział o zakładzie pożyczył od jednego plutonowego 5 franków i pożyczył mi. Poszło nas 5 na wino które było bardzo dobre.",
+   "spoken": "Five of us went off for wine, which was very good.",
+   "respellings": [],
+   "heard": "Five of us went off for wine, which was very good.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207024,
+   "on_screen": [
+    {
+     "t": 346.06,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en025",
+   "index": 25,
+   "lang": "en",
+   "paragraph": 10,
+   "audio_start": 277.8,
+   "audio_end": 286.81,
+   "master_start": 350.92,
+   "master_end": 359.93,
+   "original": "February 7, 1940, Wednesday - Ash Wednesday ¶ In the morning the company went to church.",
+   "source_pl_approx": "7 II 40 Środa Popielec ¶ Rano komp.",
+   "spoken": "February seventh, nineteen forty, Wednesday. Ash Wednesday. In the morning the company went to church.",
+   "respellings": [
+    "7 1940 → seventh nineteen forty"
+   ],
+   "heard": "February 7, 1940 Wednesday. Ash Wednesday. In the morning the company went to church.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207025,
+   "on_screen": [
+    {
+     "t": 350.92,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en026",
+   "index": 26,
+   "lang": "en",
+   "paragraph": 11,
+   "audio_start": 287.91,
+   "audio_end": 295.32,
+   "master_start": 361.03,
+   "master_end": 368.44,
+   "original": "In the evening, by order from the battalion, I was transferred to the 2nd Battalion, 1st Company.",
+   "source_pl_approx": "Poszła do kościoła. ¶ Wieczór rozkazem z baonu przeniesiono mnie do 2-go baonu 1 komp.",
+   "spoken": "In the evening, by order from the battalion, eye was transferred to the second Battalion, first Company.",
+   "respellings": [
+    "2nd → second",
+    "1st → first"
+   ],
+   "heard": "In the evening bewarder from the battalion, I was transferred to the 2nd battalion, 1st company.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207026,
+   "on_screen": [
+    {
+     "t": 361.03,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en027",
+   "index": 27,
+   "lang": "en",
+   "paragraph": 12,
+   "audio_start": 296.42,
+   "audio_end": 301.31,
+   "master_start": 369.54,
+   "master_end": 374.43,
+   "original": "February 8, 1940, Thursday",
+   "source_pl_approx": "Wieczór rozkazem z baonu przeniesiono mnie do 2-go baonu 1 komp. ¶ 8 II 40 Czwartek ¶ Szef rozmawiał z por.",
+   "spoken": "February eighth, nineteen forty, Thursday.",
+   "respellings": [
+    "8 1940 → eighth nineteen forty"
+   ],
+   "heard": "February 8, 1940, Thursday",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207027,
+   "on_screen": [
+    {
+     "t": 369.54,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en028",
+   "index": 28,
+   "lang": "en",
+   "paragraph": 12,
+   "audio_start": 302.01,
+   "audio_end": 315.62,
+   "master_start": 375.13,
+   "master_end": 388.74,
+   "original": "The sergeant major spoke with the lieutenant about keeping me at the Training Center, but nothing could be done; after dinner we set off for Sainte-Cécile, to km 2131.",
+   "source_pl_approx": "8 II 40 Czwartek ¶ Szef rozmawiał z por. o pozostawieniu mnie w Centr. Wyszk. lecz nic się nie dało zrobić, po obiedzie odchodzimy do S<sup>te</sup> Cecyle do 2131km.",
+   "spoken": "The sergeant major spoke with the lieutenant about keeping me at the Training Center, but nothing could be done; after dinner we set off for Sainte-Cécile, to km two thousand one hundred thirty-one.",
+   "respellings": [
+    "2131 → two thousand one hundred thirty one"
+   ],
+   "heard": "The sergeant major spoke with the lieutenant about keeping me at the training center. But nothing could be done. After dinner we set off for Sainte-Cécile. To Kimef 2131.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207028,
+   "on_screen": [
+    {
+     "t": 375.13,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en029",
+   "index": 29,
+   "lang": "en",
+   "paragraph": 12,
+   "audio_start": 316.32,
+   "audio_end": 321.05,
+   "master_start": 389.44,
+   "master_end": 394.17,
+   "original": "I get a good billet; there are 8 of us NCOs sleeping there.",
+   "source_pl_approx": "lecz nic się nie dało zrobić, po obiedzie odchodzimy do S<sup>te</sup> Cecyle do 2131km. Kwaterę dostaję dobrą śpi nas 8 podoficerów.",
+   "spoken": "Eye get a good billet; there are eight of us NCOs sleeping there.",
+   "respellings": [
+    "8 → eight"
+   ],
+   "heard": "I get a good billet. There are 8 of us NCOs sleeping there.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207029,
+   "on_screen": [
+    {
+     "t": 389.44,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en030",
+   "index": 30,
+   "lang": "en",
+   "paragraph": 13,
+   "audio_start": 322.15,
+   "audio_end": 325.72,
+   "master_start": 395.27,
+   "master_end": 398.84,
+   "original": "February 9, 1940, Friday",
+   "source_pl_approx": "9 II 40 Piątek ¶ Przed południem terenoznawstwo pogadanka, po południu ćwiczenia, wieczór idę po zaległy żołd dostaję za 1 dzień 175 cnt ale nie miałem wydać nic więc dostałem 2 franki.",
+   "spoken": "February ninth, nineteen forty, Friday.",
+   "respellings": [
+    "9 1940 → ninth nineteen forty"
+   ],
+   "heard": "February 9, 1940, Friday.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207030,
+   "on_screen": [
+    {
+     "t": 395.27,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en031",
+   "index": 31,
+   "lang": "en",
+   "paragraph": 13,
+   "audio_start": 326.42,
+   "audio_end": 342.91,
+   "master_start": 399.54,
+   "master_end": 416.03,
+   "original": "In the morning, a talk on terrain reconnaissance; in the afternoon, exercises; in the evening I go to collect back pay - I get 175 centimes for 1 day, but I had no change to give, so I received 2 francs.",
+   "source_pl_approx": "9 II 40 Piątek ¶ Przed południem terenoznawstwo pogadanka, po południu ćwiczenia, wieczór idę po zaległy żołd dostaję za 1 dzień 175 cnt ale nie miałem wydać nic więc dostałem 2 franki.",
+   "spoken": "In the morning, a talk on terrain reconnaissance; in the afternoon, exercises; in the evening eye go to collect back pay - eye get one hundred seventy-five centimes for one day, but eye had no change to give, so eye received two francs.",
+   "respellings": [
+    "175 → one hundred seventy five",
+    "1 → one",
+    "2 → two"
+   ],
+   "heard": "In the morning, a talk on terrain reconnaissance. In the afternoon, exercises. In the evening I go to collect back pay. I get 175 centimes for one day, but I had no change to give, so I received 2 francs.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207031,
+   "on_screen": [
+    {
+     "t": 399.54,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en032",
+   "index": 32,
+   "lang": "en",
+   "paragraph": 13,
+   "audio_start": 343.61,
+   "audio_end": 346.02,
+   "master_start": 416.73,
+   "master_end": 419.14,
+   "original": "In the evening I go to bed early.",
+   "source_pl_approx": "9 II 40 Piątek ¶ Przed południem terenoznawstwo pogadanka, po południu ćwiczenia, wieczór idę po zaległy żołd dostaję za 1 dzień 175 cnt ale nie miałem wydać nic więc dostałem 2 franki. Wieczór idę wcześnie spać.",
+   "spoken": "In the evening eye go to bed early.",
+   "respellings": [],
+   "heard": "In the evening I go to bed early.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207032,
+   "on_screen": [
+    {
+     "t": 416.73,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en033",
+   "index": 33,
+   "lang": "en",
+   "paragraph": 14,
+   "audio_start": 347.12,
+   "audio_end": 356.66,
+   "master_start": 420.24,
+   "master_end": 429.78,
+   "original": "February 10, 1940, Saturday ¶ Terrain reconnaissance, and in the afternoon free time for laundry and tidying up.",
+   "source_pl_approx": "10 II 40 Sobota Terenoznawstwo, a po południu wolne na prani i pożądki. Pierwszy raz we Francji biorę się za pranie na które składa się 2 ręczniki 1 husteczka 2 pary skarpet.",
+   "spoken": "February tenth, nineteen forty, Saturday. Terrain reconnaissance, and in the afternoon free time for laundry and tidying up.",
+   "respellings": [
+    "10 1940 → tenth nineteen forty"
+   ],
+   "heard": "February 10, 1940, Saturday, terrain reconnaissance, and in the afternoon free time for laundry and tidying up.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207134,
+   "on_screen": [
+    {
+     "t": 420.24,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en034",
+   "index": 34,
+   "lang": "en",
+   "paragraph": 14,
+   "audio_start": 357.36,
+   "audio_end": 365.66,
+   "master_start": 430.48,
+   "master_end": 438.78,
+   "original": "For the first time in France I take up laundry, consisting of 2 towels, 1 handkerchief, 2 pairs of socks.",
+   "source_pl_approx": "Pierwszy raz we Francji biorę się za pranie na które składa się 2 ręczniki 1 husteczka 2 pary skarpet. Do tej pory jakoś się składało że ktoś mi uprał bo miałem parę franków teraz kryzys.",
+   "spoken": "For the first time in France eye take up laundry, consisting of two towels, one handkerchief, two pairs of socks.",
+   "respellings": [
+    "2 → two",
+    "1 → one",
+    "2 → two"
+   ],
+   "heard": "For the first time in France I take up laundry, consisting of two towels, one handkerchief, two pairs of socks.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207034,
+   "on_screen": [
+    {
+     "t": 430.48,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en035",
+   "index": 35,
+   "lang": "en",
+   "paragraph": 14,
+   "audio_start": 366.36,
+   "audio_end": 374.9,
+   "master_start": 439.48,
+   "master_end": 448.02,
+   "original": "Up until now it always somehow worked out that someone washed for me, since I had a few francs; now there's a crisis.",
+   "source_pl_approx": "Do tej pory jakoś się składało że ktoś mi uprał bo miałem parę franków teraz kryzys.",
+   "spoken": "Up until now it always somehow worked out that someone washed for me, since eye had a few francs; now there's a crisis.",
+   "respellings": [],
+   "heard": "Up until now it always somehow worked out that someone washed for me, since I had a few francs. Now there's a crisis.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207035,
+   "on_screen": [
+    {
+     "t": 439.48,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03en036",
+   "index": 36,
+   "lang": "en",
+   "paragraph": 15,
+   "audio_start": 376.0,
+   "audio_end": 388.3,
+   "master_start": 449.12,
+   "master_end": 461.42,
+   "original": "February 11, 1940, Sunday ¶ A funeral mass on account of the death of one of the citizens of the town of Sainte-Cécile-les-Vignes, and for this reason we do not sing in church.",
+   "source_pl_approx": "11 II 40 Niedziela Nabożeństwo żałobne z powodu śmierci jednego z obywateli miasta S<sup>te</sup>Cecile les Vignes i z tego powodu nie śpiewamy w kościele.",
+   "spoken": "February eleventh, nineteen forty, Sunday. A funeral mass on account of the death of one of the citizens of the town of Sainte-Cécile-les-Veen-yuh, and for this reason we do not sing in church.",
+   "respellings": [
+    "11 1940 → eleventh nineteen forty",
+    "Vignes → Veen yuh"
+   ],
+   "heard": "February 11, 1940 Sunday. A funeral mass on account of the death of one of the citizens of the town of Saint Cecile Les Vigneux, and for this reason we do not sing in church.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207036,
+   "on_screen": [
+    {
+     "t": 449.12,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03en037",
+   "index": 37,
+   "lang": "en",
+   "paragraph": 16,
+   "audio_start": 389.4,
+   "audio_end": 399.41,
+   "master_start": 462.52,
+   "master_end": 472.53,
+   "original": "In the afternoon I meet Corporal Roman Francuz, who holds the cenzus, and his friend, and we go for wine which costs 2 fr. 50 c.",
+   "source_pl_approx": "11 II 40 Niedziela Nabożeństwo żałobne z powodu śmierci jednego z obywateli miasta S<sup>te</sup>Cecile les Vignes i z tego powodu nie śpiewamy w kościele. ¶ Po południu spotykam kpr. z cenz. Francuza Romana i jego kolegę i idziemy na wino które kosztuje 2 fr 50 cmt litr lecz w lokalu pić go nie wolno, więc pożyczamy …",
+   "spoken": "In the afternoon eye meet Corporal Roman Francuz, who holds the cenzus, and his friend, and we go for wine which costs two francs fifty c.",
+   "respellings": [
+    "2 fr 50 → two francs fifty"
+   ],
+   "heard": "In the afternoon I meet Corporal Roman Francis, who holds the census, and his friend, and we go for wine which costs 2.50 francs.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207037,
+   "on_screen": [
+    {
+     "t": 462.52,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03en038",
+   "index": 38,
+   "lang": "en",
+   "paragraph": 16,
+   "audio_start": 400.11,
+   "audio_end": 410.99,
+   "master_start": 473.23,
+   "master_end": 484.11,
+   "original": "a liter, but it is not allowed to drink it inside the establishment, so we borrow glasses and sit on stones by the shop entrance out on the street, drinking.",
+   "source_pl_approx": "Francuza Romana i jego kolegę i idziemy na wino które kosztuje 2 fr 50 cmt litr lecz w lokalu pić go nie wolno, więc pożyczamy szklanek i na ulicy siedząc na kamieniach przy wejściu do sklepu popijamy.",
+   "spoken": "a liter, but it is not allowed to drink it inside the establishment, so we borrow glasses and sit on stones by the shop entrance out on the street, drinking.",
+   "respellings": [],
+   "heard": "a liter, but it is not allowed to drink it inside the establishment. So we borrow glasses and sit on stones by the shop entrance out on the street drinking.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207038,
+   "on_screen": [
+    {
+     "t": 473.23,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03en039",
+   "index": 39,
+   "lang": "en",
+   "paragraph": 16,
+   "audio_start": 411.69,
+   "audio_end": 429.16,
+   "master_start": 484.81,
+   "master_end": 502.28,
+   "original": "At 3:30 we part ways for supper, arranging to meet again at 4:15. After meeting up we go for a walk to Rochegude, and on returning, to the café for hot wine with cinnamon and cloves.",
+   "source_pl_approx": "Francuza Romana i jego kolegę i idziemy na wino które kosztuje 2 fr 50 cmt litr lecz w lokalu pić go nie wolno, więc pożyczamy szklanek i na ulicy siedząc na kamieniach przy wejściu do sklepu popijamy. O 3³⁰ rozchodzimy się na kolację umawiając spotkanie o 4¹⁵. Po spotkaniu idziemy na spacer do Rochegide a po powrocie …",
+   "spoken": "At three:thirty we part ways for supper, arranging to meet again at four:fifteen. After meeting up we go for a walk to Rosh-good, and on returning, to the café for hot wine with cinnamon and cloves.",
+   "respellings": [
+    "3 30 → three thirty",
+    "4 15 → four fifteen",
+    "Rochegude → Rosh good"
+   ],
+   "heard": "At 3.30 we part ways for supper, arranging to meet again at 4.15. After meeting up we go for a walk to Roche Goud, and on returning to the cafe for hot wine with cinnamon and cloves.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207039,
+   "on_screen": [
+    {
+     "t": 484.81,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03en040",
+   "index": 40,
+   "lang": "en",
+   "paragraph": 16,
+   "audio_start": 429.86,
+   "audio_end": 434.19,
+   "master_start": 502.98,
+   "master_end": 507.31,
+   "original": "We recall Tuesday's wine with oranges in Serignan.",
+   "source_pl_approx": "Po spotkaniu idziemy na spacer do Rochegide a po powrocie do Cafejki na gorące wino z cynamonem i goździkami. Przypominamy sobie wtorkowe wino z pomarańczami w Serignan.",
+   "spoken": "We recall Tuesday's wine with oranges in Say-ree-nyahn.",
+   "respellings": [
+    "Serignan → Say ree nyahn"
+   ],
+   "heard": "We recall Tuesday's wine with oranges in Seirinyahm.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 207545,
+   "on_screen": [
+    {
+     "t": 502.98,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03en041",
+   "index": 41,
+   "lang": "en",
+   "paragraph": 17,
+   "audio_start": 435.29,
+   "audio_end": 439.19,
+   "master_start": 508.41,
+   "master_end": 512.31,
+   "original": "Monday, February 12, 1940",
+   "source_pl_approx": "12 II Poniedziałek ¶ Mimo deszczowej pogody ćwiczenia, po południu na gimnastyce małe starcie z jednym kapr.",
+   "spoken": "Monday, February twelfth, nineteen forty.",
+   "respellings": [
+    "12 1940 → twelfth nineteen forty"
+   ],
+   "heard": "Monday, February 12, 1940.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207041,
+   "on_screen": [
+    {
+     "t": 508.41,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03en042",
+   "index": 42,
+   "lang": "en",
+   "paragraph": 17,
+   "audio_start": 439.89,
+   "audio_end": 455.14,
+   "master_start": 513.01,
+   "master_end": 528.26,
+   "original": "Despite the rainy weather, drills; in the afternoon during gymnastics there was a small clash between the 2nd Lt., deputy company commander, and one Cpl. The professional NCOs were paid their first salary.",
+   "source_pl_approx": "12 II Poniedziałek ¶ Mimo deszczowej pogody ćwiczenia, po południu na gimnastyce małe starcie z jednym kapr.",
+   "spoken": "Despite the rainy weather, drills; in the afternoon during gymnastics there was a small clash between the second Lt., deputy company commander, and one Corporal The professional NCOs were paid their first salary.",
+   "respellings": [
+    "2nd → second",
+    "Cpl → Corporal"
+   ],
+   "heard": "Despite the rainy weather. Drills. In the afternoon during gymnastics there was a small clash between the second light thing deputy company commander and one corporal the professional NCOs were paid their first salary.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207042,
+   "on_screen": [
+    {
+     "t": 513.01,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03en043",
+   "index": 43,
+   "lang": "en",
+   "paragraph": 17,
+   "audio_start": 455.84,
+   "audio_end": 460.56,
+   "master_start": 528.96,
+   "master_end": 533.68,
+   "original": "I was registered as a long-service (extended-term) soldier.",
+   "source_pl_approx": "12 II Poniedziałek ¶ Mimo deszczowej pogody ćwiczenia, po południu na gimnastyce małe starcie z jednym kapr. miał ppor. zastępca d-cy komp. Podoficerom zawodowym wypłacono 1-szą pensję. Mnie zapisano jako nadterm.",
+   "spoken": "Eye was registered as a long-service, extended-term, soldier.",
+   "respellings": [],
+   "heard": "I was registered as a long service. Extended term, soldier.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207144,
+   "on_screen": [
+    {
+     "t": 528.96,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03en044",
+   "index": 44,
+   "lang": "en",
+   "paragraph": 18,
+   "audio_start": 461.66,
+   "audio_end": 471.11,
+   "master_start": 534.78,
+   "master_end": 544.23,
+   "original": "Tuesday, February 13, 1940 ¶ The weather changed overnight. Strong wind and frost down to 5 degrees.",
+   "source_pl_approx": "13 II Wtorek ¶ Pogoda zmieniła się w ciągu nocy.",
+   "spoken": "Tuesday, February thirteenth, nineteen forty. The weather changed overnight. Strong wind and frost down to five degrees.",
+   "respellings": [
+    "13 1940 → thirteenth nineteen forty",
+    "5 → five"
+   ],
+   "heard": "Tuesday February 13, 1940. The weather changed overnight. Strong wind and frost down to 5 degrees.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207044,
+   "on_screen": [
+    {
+     "t": 534.78,
+     "state": "avatar + journal 21R"
+    },
+    {
+     "t": 537.46,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en045",
+   "index": 45,
+   "lang": "en",
+   "paragraph": 18,
+   "audio_start": 471.81,
+   "audio_end": 481.31,
+   "master_start": 544.93,
+   "master_end": 554.43,
+   "original": "Despite this we set out for drills, but the battalion commander turned us back along the way. I received a letter from Irenka C.",
+   "source_pl_approx": "13 II Wtorek ¶ Pogoda zmieniła się w ciągu nocy. Silny wiatr i mróz do 5 stopni. Mimo to idziemy na ćwiczenia lecz d-ca Baonu wrócił nas z drogi. Otrzymałem list od Irenki C. Od kilku dni listy są kontrolowane przez d-ców komp.",
+   "spoken": "Despite this we set out for drills, but the battalion commander turned us back along the way. Eye received a letter from Irenka C.",
+   "respellings": [],
+   "heard": "Despite this we set out for drills, but the battalion commander turned us back along the way. I received a letter from Iren Katse.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207045,
+   "on_screen": [
+    {
+     "t": 544.93,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en046",
+   "index": 46,
+   "lang": "en",
+   "paragraph": 18,
+   "audio_start": 482.01,
+   "audio_end": 493.95,
+   "master_start": 555.13,
+   "master_end": 567.07,
+   "original": "For the past few days letters have been checked by the company commanders. The company commanders are cautioning us about writing letters, and they are absolutely right to do so.",
+   "source_pl_approx": "D-cy Komp. zwracają uwagę na pisanie listów i mają świętą rację.",
+   "spoken": "For the past few days letters have been checked by the company commanders. The company commanders are cautioning us about writing letters, and they are absolutely right to do so.",
+   "respellings": [],
+   "heard": "For the past few days letters have been checked by the company commanders. The company commanders are cautioning us about writing letters, and they are absolutely right to do so.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207046,
+   "on_screen": [
+    {
+     "t": 555.13,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en047",
+   "index": 47,
+   "lang": "en",
+   "paragraph": 19,
+   "audio_start": 495.05,
+   "audio_end": 509.08,
+   "master_start": 568.17,
+   "master_end": 582.2,
+   "original": "Wednesday, February 14, 1940 ¶ The weather hasn't changed at all. I'm on patrol duty together with Sgt. Gbur and one Sr. Pvt.",
+   "source_pl_approx": "14 II 40 Środa ¶ Pogoda nic się nie zmieniła. Ja z sierż. Gburem i jednym st. strz. mam służbę rontu.",
+   "spoken": "Wednesday, February fourteenth, nineteen forty. The weather hasn't changed at all. Eye'm on patrol duty together with Sergeant Gbur and one Sr. Pvt.",
+   "respellings": [
+    "14 1940 → fourteenth nineteen forty",
+    "Sgt → Sergeant"
+   ],
+   "heard": "On Wednesday, February 14, 1940, the weather hasn't changed at all. I'm on patrol duty together with Sergeant Gabor and 1 senior. P V T you",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207047,
+   "on_screen": [
+    {
+     "t": 568.17,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en048",
+   "index": 48,
+   "lang": "en",
+   "paragraph": 20,
+   "audio_start": 510.18,
+   "audio_end": 524.55,
+   "master_start": 583.3,
+   "master_end": 597.67,
+   "original": "Thursday, February 15, 1940 ¶ The weather is unchanged; in the morning I rest after patrol duty and do some laundering of handkerchiefs. In the afternoon, singing lessons.",
+   "source_pl_approx": "15 II 40 Czwartek ¶ Pogoda bez zmian, przed południem spoczywam po roncie i robię pranie chusteczek. Po południu nauka śpiewu.",
+   "spoken": "Thursday, February fifteenth, nineteen forty. The weather is unchanged; in the morning eye rest after patrol duty and do some laundering of handkerchiefs. In the afternoon, singing lessons.",
+   "respellings": [
+    "15 1940 → fifteenth nineteen forty"
+   ],
+   "heard": "Thursday, February 15, 1940. The weather is unchanged. In the morning I rest after patrol duty and do some laundering of handkerchiefs. In the afternoon, singing lessons.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207048,
+   "on_screen": [
+    {
+     "t": 583.3,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en049",
+   "index": 49,
+   "lang": "en",
+   "paragraph": 21,
+   "audio_start": 525.65,
+   "audio_end": 534.51,
+   "master_start": 598.77,
+   "master_end": 607.63,
+   "original": "Friday, February 16, 1940 ¶ Laundry: 2 shirts and 2 pairs of long underwear.",
+   "source_pl_approx": "16 II 40 Piątek ¶ Pranie 2 koszul i 2 kaleson.",
+   "spoken": "Friday, February sixteenth, nineteen forty. Laundry: two shirts and two pairs of long underwear.",
+   "respellings": [
+    "16 1940 → sixteenth nineteen forty",
+    "2 → two",
+    "2 → two"
+   ],
+   "heard": "Friday, February 16, 1940. Laundry, two shirts and two pairs of long underwear.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207049,
+   "on_screen": [
+    {
+     "t": 598.77,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en050",
+   "index": 50,
+   "lang": "en",
+   "paragraph": 22,
+   "audio_start": 535.61,
+   "audio_end": 551.56,
+   "master_start": 608.73,
+   "master_end": 624.68,
+   "original": "Saturday, February 17, 1940 ¶ I get a letter from Grześkowiak Czesław; he informs me that he's been promoted to Cpl. I receive a money order for a parcel from Irenka C.",
+   "source_pl_approx": "17 II 40 Sobota ¶ Dostaję list od Grześkowiaka Czesława, donosi że został mianowany kpr.",
+   "spoken": "Saturday, February seventeenth, nineteen forty. Eye get a letter from Grześkowiak Czesław; he informs me that he's been promoted to Corporal Eye receive a money order for a parcel from Irenka C.",
+   "respellings": [
+    "17 1940 → seventeenth nineteen forty",
+    "Cpl → Corporal"
+   ],
+   "heard": "Saturday, February 17, 1940. I get a letter from Grzeskowiak Czesław. He informs me that he's been promoted to corporal. I receive a money order for a parcel from Irena Kac.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207050,
+   "on_screen": [
+    {
+     "t": 608.73,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en051",
+   "index": 51,
+   "lang": "en",
+   "paragraph": 22,
+   "audio_start": 552.26,
+   "audio_end": 566.42,
+   "master_start": 625.38,
+   "master_end": 639.54,
+   "original": "I went to Serignan to collect it, but it turned out I had to go to Orange for it, so I turned back, since we're not allowed to go to Orange because of an epidemic of meningitis.",
+   "source_pl_approx": "17 II 40 Sobota ¶ Dostaję list od Grześkowiaka Czesława, donosi że został mianowany kpr. Otrzymuję przekaz na paczkę od Irenki C. Poszedłem po nią do Serignan ale okazało się że trzeba po nią iść do Orange więc powróciłem bo do Orange nie wolno chodzić z powodu epidemii zapalenia opon muzgowych.",
+   "spoken": "Eye went to Say-ree-nyahn to collect it, but it turned out eye had to go to Oranzh for it, so eye turned back, since we're not allowed to go to Oranzh because of an epidemic of meningitis.",
+   "respellings": [
+    "Serignan → Say ree nyahn",
+    "Orange → Oranzh",
+    "Orange → Oranzh"
+   ],
+   "heard": "I went to Sairinjachen to collect it. But it turned out I had to go to Oranze for it, so I turned back, since we're not allowed to go to Oranze because of an epidemic of meningitis.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 207556,
+   "on_screen": [
+    {
+     "t": 625.38,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en052",
+   "index": 52,
+   "lang": "en",
+   "paragraph": 22,
+   "audio_start": 567.12,
+   "audio_end": 576.35,
+   "master_start": 640.24,
+   "master_end": 649.47,
+   "original": "I left the money order at the restaurant across from the bus stop so the driver could bring the parcel to me. It should arrive Monday afternoon.",
+   "source_pl_approx": "Oddałem ten przekaz w restauracji naprzeciwko przystanku autobusowego ażeby ją szofer przywiózł. Ma być w poniedziałek po południu.",
+   "spoken": "Eye left the money order at the restaurant across from the bus stop so the driver could bring the parcel to me. It should arrive Monday afternoon.",
+   "respellings": [],
+   "heard": "I left a money order at the restaurant across from the bus stop so the driver could bring the parcel to me. It should arrive Monday afternoon.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207052,
+   "on_screen": [
+    {
+     "t": 640.24,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en053",
+   "index": 53,
+   "lang": "en",
+   "paragraph": 23,
+   "audio_start": 577.45,
+   "audio_end": 590.25,
+   "master_start": 650.57,
+   "master_end": 663.37,
+   "original": "Sunday, February 18, 1940 ¶ At Mass in church I met Sgt. Świtajewski, and he told me that Sr. S/Sgt. Sagański is now driving for Col. Dworak.",
+   "source_pl_approx": "18 II 40 Niedziela ¶ W kościele na mszy spotkałem plut.",
+   "spoken": "Sunday, February eighteenth, nineteen forty. At Mass in church eye met Sergeant Świtajewski, and he told me that Sr. S/Sergeant Sagański is now driving for Colonel Dworak.",
+   "respellings": [
+    "18 1940 → eighteenth nineteen forty",
+    "Sgt → Sergeant",
+    "Sgt → Sergeant",
+    "Col → Colonel"
+   ],
+   "heard": "Sunday, February 18, 1940. At Mass in church I met Sergeant Svetaevsky, and he told me that CRS Sergeant Sagański is now driving for Colonel Dworak.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207053,
+   "on_screen": [
+    {
+     "t": 650.57,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en054",
+   "index": 54,
+   "lang": "en",
+   "paragraph": 23,
+   "audio_start": 590.95,
+   "audio_end": 593.55,
+   "master_start": 664.07,
+   "master_end": 666.67,
+   "original": "Before noon I iron my laundry.",
+   "source_pl_approx": "18 II 40 Niedziela ¶ W kościele na mszy spotkałem plut. Świtajewskiego i on mi powiedział że st. sier. Sagański jeździ z pułk. Dworakiem. Do południa prasuję bieliznę.",
+   "spoken": "Before noon eye iron my laundry.",
+   "respellings": [],
+   "heard": "Before noon I iron my laundry.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207054,
+   "on_screen": [
+    {
+     "t": 664.07,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03en055",
+   "index": 55,
+   "lang": "en",
+   "paragraph": 24,
+   "audio_start": 594.65,
+   "audio_end": 601.34,
+   "master_start": 667.77,
+   "master_end": 674.46,
+   "original": "Monday, February 19, 1940 ¶ Nothing important to note.",
+   "source_pl_approx": "19 II 40 Poniedziałek ¶ Nic ważnego do zanotowania.",
+   "spoken": "Monday, February nineteenth, nineteen forty. Nothing important to note.",
+   "respellings": [
+    "19 1940 → nineteenth nineteen forty"
+   ],
+   "heard": "Monday, February 19, 1940. Nothing important to note.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207055,
+   "on_screen": [
+    {
+     "t": 667.77,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en056",
+   "index": 56,
+   "lang": "en",
+   "paragraph": 25,
+   "audio_start": 602.44,
+   "audio_end": 621.6,
+   "master_start": 675.56,
+   "master_end": 694.72,
+   "original": "Tuesday, February 20, 1940 ¶ The matter of my verification is finally cleared up, and I draw my pay, totaling 262 francs. While collecting my pay I run into Sr.",
+   "source_pl_approx": "19 II 40 Poniedziałek ¶ Nic ważnego do zanotowania. ¶ 20 II 40 Wtorek ¶ Zostaje wyjaśniona sprawa mej weryfikacji i pobieram pensję w sumie 262 franki.",
+   "spoken": "Tuesday, February twentieth, nineteen forty. The matter of my verification is finally cleared up, and eye draw my pay, totaling two hundred sixty-two francs. While collecting my pay eye run into Sr.",
+   "respellings": [
+    "20 1940 → twentieth nineteen forty",
+    "262 → two hundred sixty two"
+   ],
+   "heard": "Tuesday, February 20, 1940, the matter of my verification is finally cleared up, and I draw my pay, totaling 262 francs. While collecting my pay I run into Seyar.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207056,
+   "on_screen": [
+    {
+     "t": 675.56,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en057",
+   "index": 57,
+   "lang": "en",
+   "paragraph": 25,
+   "audio_start": 622.3,
+   "audio_end": 633.96,
+   "master_start": 695.42,
+   "master_end": 707.08,
+   "original": "S/Sgt. Sagański, who gave me back 15 francs for the kettle I had left with him in Serignan. In the evening we celebrate our pay with cognac.",
+   "source_pl_approx": "20 II 40 Wtorek ¶ Zostaje wyjaśniona sprawa mej weryfikacji i pobieram pensję w sumie 262 franki. Przy pobieraniu pensji spotykam st. sierż. Sagańskiego który mi oddał 15 franków za czajnik pozostawiony jemu w Serignan. Wieczorem oblewamy pensję koniakiem.",
+   "spoken": "S/Sergeant Sagański, who gave me back fifteen francs for the kettle eye had left with him in Say-ree-nyahn. In the evening we celebrate our pay with cognac.",
+   "respellings": [
+    "Sgt → Sergeant",
+    "15 → fifteen",
+    "Serignan → Say ree nyahn"
+   ],
+   "heard": "Ksarjant Sarjant Sagański, who gave me back 15 francs for the kettle I had left with him in Sejrinyach. In the evening we celebrate our pay with cognac.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 207562,
+   "on_screen": [
+    {
+     "t": 695.42,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en058",
+   "index": 58,
+   "lang": "en",
+   "paragraph": 26,
+   "audio_start": 635.06,
+   "audio_end": 646.98,
+   "master_start": 708.18,
+   "master_end": 720.1,
+   "original": "Wednesday, February 21, 1940 ¶ I send Lt. Łowczowski back 50 francs, and in the evening I write a letter to Lt. ¶ 10",
+   "source_pl_approx": "21 II 40 Środa ¶ Odsyłam por. Łowczowskiemu 50 franków a wieczorem piszę do por.",
+   "spoken": "Wednesday, February twenty-first, nineteen forty. Eye send Lieutenant Łowczowski back fifty francs, and in the evening eye write a letter to Lt.",
+   "respellings": [
+    "21 1940 → twenty first nineteen forty",
+    "Lt → Lieutenant",
+    "50 → fifty",
+    "10 → ∅"
+   ],
+   "heard": "Wednesday, February 21st, 1940. I send Lieutenant Wawczowski back 50 francs, and in the evening I write a letter to Leton.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207159,
+   "on_screen": [
+    {
+     "t": 708.18,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en059",
+   "index": 59,
+   "lang": "en",
+   "paragraph": 27,
+   "audio_start": 648.08,
+   "audio_end": 651.53,
+   "master_start": 721.2,
+   "master_end": 724.65,
+   "original": "Łowczowski, and to Grześkowiak and Irenka C.",
+   "source_pl_approx": "Łowczowskiemu 50 franków a wieczorem piszę do por. ¶ 10 ¶ Łowczowskiego list i do Grześkowiaka i Irenki",
+   "spoken": "Łowczowski, and to Grześkowiak and Irenka C.",
+   "respellings": [],
+   "heard": "Łowczowski, And to Grześkowiak and Irenka C.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207059,
+   "on_screen": [
+    {
+     "t": 721.2,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en060",
+   "index": 60,
+   "lang": "en",
+   "paragraph": 28,
+   "audio_start": 652.63,
+   "audio_end": 664.32,
+   "master_start": 725.75,
+   "master_end": 737.44,
+   "original": "The weather, yesterday and today, is very nice and warm. I lent Cpl. Sułek 30 francs, since he's going on leave and has no money for anything.",
+   "source_pl_approx": "10 ¶ Łowczowskiego list i do Grześkowiaka i Irenki C. ¶ Pogoda jest wczoraj i dziś bardzo ładna i jest ciepło. Pożyczyłem kpr. Sułkowi 30 franków bo jedzie na urlop a nie ma na nic forsy.",
+   "spoken": "The weather, yesterday and today, is very nice and warm. Eye lent Corporal Sułek thirty francs, since he's going on leave and has no money for anything.",
+   "respellings": [
+    "Cpl → Corporal",
+    "30 → thirty"
+   ],
+   "heard": "The weather yesterday and today is very nice and warm. I lent Corporal Swek 30 francs, since he's going on leave and has no money for anything.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207060,
+   "on_screen": [
+    {
+     "t": 725.75,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en061",
+   "index": 61,
+   "lang": "en",
+   "paragraph": 29,
+   "audio_start": 665.42,
+   "audio_end": 677.26,
+   "master_start": 738.54,
+   "master_end": 750.38,
+   "original": "Thursday, February 22, 1940 ¶ In the evening I went to see Sgt. Świtajewski but didn't find him in, as he had gone on leave.",
+   "source_pl_approx": "22 II 40 Czwartek ¶ Wieczór poszedłem do plut.",
+   "spoken": "Thursday, February twenty-second, nineteen forty. In the evening eye went to see Sergeant Świtajewski but didn't find him in, as he had gone on leave.",
+   "respellings": [
+    "22 1940 → twenty second nineteen forty",
+    "Sgt → Sergeant"
+   ],
+   "heard": "Thursday, February 22, 1940. In the evening I went to see Sergeant Svetaevsky but didn't find him in, as he had gone on leave.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207061,
+   "on_screen": [
+    {
+     "t": 738.54,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en062",
+   "index": 62,
+   "lang": "en",
+   "paragraph": 29,
+   "audio_start": 677.96,
+   "audio_end": 692.68,
+   "master_start": 751.08,
+   "master_end": 765.8,
+   "original": "Then I went to the cinema, where they were showing a film with Marta Eggerth — in Poland, I believe, it was shown under the title \"The Nightingale of Vienna\" — along with a very silly French comedy and a P.A.T.",
+   "source_pl_approx": "22 II 40 Czwartek ¶ Wieczór poszedłem do plut. Świtajewskiego lecz go nie zastałem bo wyjechał na urlop. Następnie poszedłem do kina gdzie grali film z Martą Egert, w Polsce zdaje się był wyświetlany pod tytułem „Słowik z Wiednia\" i jeszcze do tego bardzo głupia komedia francuzka i dodatek",
+   "spoken": "Then eye went to the cinema, where they were showing a film with Marta Eggerth — in Poland, eye believe, it was shown under the title \"The Nightingale of Vienna\" — along with a very silly French comedy and a P.A.T.",
+   "respellings": [],
+   "heard": "Then I went to the cinema, where they were showing a film with Marta Egerth. In Poland, I believe, it was shown under the title The Nightingale of Vienna. Along with a very silly French comedy and a P.A.T.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207062,
+   "on_screen": [
+    {
+     "t": 751.08,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en063",
+   "index": 63,
+   "lang": "en",
+   "paragraph": 29,
+   "audio_start": 693.38,
+   "audio_end": 694.09,
+   "master_start": 766.5,
+   "master_end": 767.21,
+   "original": "newsreel.",
+   "source_pl_approx": "Następnie poszedłem do kina gdzie grali film z Martą Egert, w Polsce zdaje się był wyświetlany pod tytułem „Słowik z Wiednia\" i jeszcze do tego bardzo głupia komedia francuzka i dodatek P.",
+   "spoken": "newsreel.",
+   "respellings": [],
+   "heard": "Newsreel.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207063,
+   "on_screen": [
+    {
+     "t": 766.5,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en064",
+   "index": 64,
+   "lang": "en",
+   "paragraph": 30,
+   "audio_start": 695.19,
+   "audio_end": 704.61,
+   "master_start": 768.31,
+   "master_end": 777.73,
+   "original": "Friday, February 23, 1940 ¶ I buy myself a pocket flashlight, paying 18 francs.",
+   "source_pl_approx": "A.T. ¶ 23 II 40 Piątek ¶ Kupuję sobie latarkę kieszonkową płacąc 18 frank.",
+   "spoken": "Friday, February twenty-third, nineteen forty. Eye buy myself a pocket flashlight, paying eighteen francs.",
+   "respellings": [
+    "23 1940 → twenty third nineteen forty",
+    "18 → eighteen"
+   ],
+   "heard": "Friday, February 23, 1940. I buy myself a pocket flashlight, paying 18 francs.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207064,
+   "on_screen": [
+    {
+     "t": 768.31,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en065",
+   "index": 65,
+   "lang": "en",
+   "paragraph": 31,
+   "audio_start": 705.71,
+   "audio_end": 719.5,
+   "master_start": 778.83,
+   "master_end": 792.62,
+   "original": "Saturday, February 24, 1940 ¶ At 1 p.m. we're supposed to leave for Serignan or Orange to bathe, but we're late, and the bus pulls away right from under our noses.",
+   "source_pl_approx": "24 II 40 Sobota ¶ O godz.",
+   "spoken": "Saturday, February twenty-fourth, nineteen forty. At one P M we're supposed to leave for Say-ree-nyahn or Oranzh to bathe, but we're late, and the bus pulls away right from under our noses.",
+   "respellings": [
+    "24 1940 → twenty fourth nineteen forty",
+    "1 → one",
+    "Serignan → Say ree nyahn",
+    "Orange → Oranzh"
+   ],
+   "heard": "Saturday, February 24, 1940. At 1 pm, we are supposed to leave for Say Rinyahan or Oranstubayth, but we are late, and the bus pulls away right from under our noses.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207065,
+   "on_screen": [
+    {
+     "t": 778.83,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en066",
+   "index": 66,
+   "lang": "en",
+   "paragraph": 31,
+   "audio_start": 720.2,
+   "audio_end": 732.41,
+   "master_start": 793.32,
+   "master_end": 805.53,
+   "original": "We set off on foot, and along the way we try hitchhiking; one car picked up three of the men, who had our laundry with them, while Cpl. Dierzyk and I go on foot.",
+   "source_pl_approx": "24 II 40 Sobota ¶ O godz. 13 mamy odjechać do Serignan lub Orange ażeby się wykąpać lecz spaźniamy się i autobus odjeżdża nam z przed nosa. Idziemy pieszo a w drodze robimu „Auto Stop\" i jeden samochód zabrał trzech którzy mieli i naszą bieliznę a ja z kpr.",
+   "spoken": "We set off on foot, and along the way we try hitchhiking; one car picked up three of the men, who had our laundry with them, while Corporal Dierzyk and eye go on foot.",
+   "respellings": [
+    "Cpl → Corporal"
+   ],
+   "heard": "We set off on foot, and along the way we try hitchhiking, Onna Kar picked up three of the men, who had our laundry with them, while Corporal Dierzig and I go on foot.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207066,
+   "on_screen": [
+    {
+     "t": 793.32,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en067",
+   "index": 67,
+   "lang": "en",
+   "paragraph": 31,
+   "audio_start": 733.11,
+   "audio_end": 737.22,
+   "master_start": 806.23,
+   "master_end": 810.34,
+   "original": "For the first time this year I saw a tree in bloom.",
+   "source_pl_approx": "Idziemy pieszo a w drodze robimu „Auto Stop\" i jeden samochód zabrał trzech którzy mieli i naszą bieliznę a ja z kpr. Dierzykiem idziemy pieszo. Pierwszy raz w tym roku zobaczyłem kwitnące drzewo.",
+   "spoken": "For the first time this year eye saw a tree in bloom.",
+   "respellings": [],
+   "heard": "For the first time this year I saw a tree in bloom.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207067,
+   "on_screen": [
+    {
+     "t": 806.23,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03en068",
+   "index": 68,
+   "lang": "en",
+   "paragraph": 32,
+   "audio_start": 738.32,
+   "audio_end": 754.8,
+   "master_start": 811.44,
+   "master_end": 827.92,
+   "original": "In Serignan I bathed under the shower, while Cpl. Dierzyk went on to Orange, since he didn't want to bathe there; afterward I had to put the same clothes back on, since his and my laundry were with the ones who had gone to Orange.",
+   "source_pl_approx": "Pierwszy raz w tym roku zobaczyłem kwitnące drzewo. ¶ W Serignan ja się wykąpałem pod prysznicem a kpr.",
+   "spoken": "In Say-ree-nyahn eye bathed under the shower, while Corporal Dierzyk went on to Oranzh, since he didn't want to bathe there; afterward eye had to put the same clothes back on, since his and my laundry were with the ones who had gone to Oranzh.",
+   "respellings": [
+    "Serignan → Say ree nyahn",
+    "Cpl → Corporal",
+    "Orange → Oranzh",
+    "Orange → Oranzh"
+   ],
+   "heard": "In Sairinjahan I bathed under the shower, while Corporal Dierzik went onto Oran's, since he didn't want to bathe there. Afterward I had to put the same clothes back on, since his and my laundry were with the ones who had gone to Oran's.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 207573,
+   "on_screen": [
+    {
+     "t": 811.44,
+     "state": "avatar + journal 22R"
+    },
+    {
+     "t": 813.18,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en069",
+   "index": 69,
+   "lang": "en",
+   "paragraph": 33,
+   "audio_start": 755.9,
+   "audio_end": 768.84,
+   "master_start": 829.02,
+   "master_end": 841.96,
+   "original": "On the way back, with one of the corporals from my company as my companion, we hitchhike. In the car that stopped for us rode our 2nd Lt., who gave us a lift to Ste Cecile.",
+   "source_pl_approx": "W Serignan ja się wykąpałem pod prysznicem a kpr. Dierzyk pojechał do Oranże bo nie chciał się kąpać i puźniej zakładam tą samą bieliznę a jego i moją bieliznę mieli ci co pojechali do Orange.",
+   "spoken": "On the way back, with one of the corporals from my company as my companion, we hitchhike. In the car that stopped for us rode our second Lt., who gave us a lift to Saint Say-seel.",
+   "respellings": [
+    "2nd → second",
+    "Ste Cecile → Saint Say seel"
+   ],
+   "heard": "On the way back, with one of the corporals from my company as my companion, we hitchhike. In the car that stopped for us rode our second Lutathena who gave us a lift to Saint Seysil.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207069,
+   "on_screen": [
+    {
+     "t": 829.02,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en070",
+   "index": 70,
+   "lang": "en",
+   "paragraph": 34,
+   "audio_start": 769.94,
+   "audio_end": 773.13,
+   "master_start": 843.06,
+   "master_end": 846.25,
+   "original": "I received a letter from Walczak and Miler.",
+   "source_pl_approx": "W drodze powrotnej mając za towarzysza jednego z kpr z mojej kompanii robimy Auto Stop. W zatrzymanym samochodzie jechał nasz podpor. i zabrał nas do S­te Cecile.",
+   "spoken": "Eye received a letter from Walczak and Miler.",
+   "respellings": [],
+   "heard": "I received a letter from Walczak and Miller.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207070,
+   "on_screen": [
+    {
+     "t": 843.06,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en071",
+   "index": 71,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 774.23,
+   "audio_end": 778.48,
+   "master_start": 847.35,
+   "master_end": 851.6,
+   "original": "Sunday, February 25, 1940",
+   "source_pl_approx": "i zabrał nas do S­te Cecile. ¶ Otrzymałem list od Walczaka i Milera.",
+   "spoken": "Sunday, February twenty-fifth, nineteen forty.",
+   "respellings": [
+    "25 1940 → twenty fifth nineteen forty"
+   ],
+   "heard": "Sunday, February 25, 1940.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207071,
+   "on_screen": [
+    {
+     "t": 847.35,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en072",
+   "index": 72,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 779.18,
+   "audio_end": 798.72,
+   "master_start": 852.3,
+   "master_end": 871.84,
+   "original": "After the service, at which the parish priest (a Frenchman who doesn't know Polish) intoned \"Boże coś Polskę,\" I lost 6 francs playing cards with Sgt. Gbur.",
+   "source_pl_approx": "Otrzymałem list od Walczaka i Milera. ¶ Niedziela 25 II 40 ¶ Po nabożeństwie na którym ks.",
+   "spoken": "After the service, at which the parish priest, a Frenchman who doesn't know Polish, intoned the hymn \"Bozheh, tsosh Polskeh,\" which begins, God, who for so many centuries surrounded Poland with glory, Eye lost six francs playing cards with Sergeant Gbur.",
+   "respellings": [
+    "Boże coś Polskę → the hymn Bozheh tsosh Polskeh which begins God who for so many centuries surrounded Poland with glory",
+    "6 → six",
+    "Sgt → Sergeant"
+   ],
+   "heard": "After the service, at which the parish priest, a Frenchman who doesn't know Polish, intoned the hymn, Bozech coś polski, which begins, God, who for so many centuries surrounded Poland with glory, I lost six francs playing cards with Sergeant Gbur.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207072,
+   "on_screen": [
+    {
+     "t": 852.3,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en073",
+   "index": 73,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 799.42,
+   "audio_end": 811.23,
+   "master_start": 872.54,
+   "master_end": 884.35,
+   "original": "At 2 p.m. we go on a trip into the mountains, with a French corporal named Roman and Cpl. Świątkowski Tadeusz. We walked over three hours one way.",
+   "source_pl_approx": "Niedziela 25 II 40 ¶ Po nabożeństwie na którym ks. proboszcz (francuz i po polsku nie umie) zaintonował Boże coś Polskę.",
+   "spoken": "At two P M we go on a trip into the mountains, with a French corporal named Roman and Corporal Świątkowski Tadeusz. We walked over three hours one way.",
+   "respellings": [
+    "2 → two",
+    "Cpl → Corporal"
+   ],
+   "heard": "At 4 pm we go on a trip into the mountains with a French corporal named Roman and corporal Świątkowski Tadeusz. We walked over 3 hours one way.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207174,
+   "on_screen": [
+    {
+     "t": 872.54,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en074",
+   "index": 74,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 811.93,
+   "audio_end": 822.61,
+   "master_start": 885.05,
+   "master_end": 895.73,
+   "original": "In the town of Gigondes we stopped to buy wine. When the restaurant owner learned we were Poles, he wouldn't take payment from us for the 2 liters of wine.",
+   "source_pl_approx": "proboszcz (francuz i po polsku nie umie) zaintonował Boże coś Polskę. Przegrałem w karty z p. sier. Gburem 6 franków. O godz. 14 idziemy na wycieczkę w góry i kpr. Francuzem Romanem i kpr. Świątkowskim Tadeuszem.",
+   "spoken": "In the town of Zhee-gohnd we stopped to buy wine. When the restaurant owner learned we were Poles, he wouldn't take payment from us for the two liters of wine.",
+   "respellings": [
+    "Gigondes → Zhee gohnd",
+    "2 → two"
+   ],
+   "heard": "In the town of Zhigond we stopped to buy wine. When the restaurant owner learned we were Polish, he wouldn't take payment from us for the two liters of wine.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207074,
+   "on_screen": [
+    {
+     "t": 885.05,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en075",
+   "index": 75,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 823.31,
+   "audio_end": 837.83,
+   "master_start": 896.43,
+   "master_end": 910.95,
+   "original": "On top of the rocks we built a cairn of stones with a note bearing a suitable inscription, tucked inside my old worn coin purse. Then we sang the national anthem and headed back down.",
+   "source_pl_approx": "Szliśmy przeszło 3 godziny w jedną stronę. W miejscowości Gigondes zatrzymaliśmy się celem kupna wina. Restaurator gdy się dowiedział że jesteśmy Polakami nie chciał od nas zapłaty za 2 litry wina.",
+   "spoken": "On top of the rocks we built a cairn of stones with a note bearing a suitable inscription, tucked inside my old worn coin purse. Then we sang the national anthem and headed back down.",
+   "respellings": [],
+   "heard": "On top of the rocks we built a cairn of stones with a note bearing a suitable inscription, tucked inside my old worn coin purse. Then we sang the national anthem and headed back down.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207075,
+   "on_screen": [
+    {
+     "t": 896.43,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en076",
+   "index": 76,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 838.53,
+   "audio_end": 852.18,
+   "master_start": 911.65,
+   "master_end": 925.3,
+   "original": "Along the way we stopped once more at the little café mentioned above, and ate a supper consisting of an omelet, 2 liters of wine, roasted potatoes, cheese, and stewed pears.",
+   "source_pl_approx": "Restaurator gdy się dowiedział że jesteśmy Polakami nie chciał od nas zapłaty za 2 litry wina. Na szczycie skał ustawiliśmy kopiec z kamieni z kartką zaopatrzoną w odpowiedni napis i schowaną w starą moją podkówkę (portmonetkę). Następnie odśpiewaliśmy hymn narodowy i hajda w dół. Po drogę znów odwiedzamy wspomnianą …",
+   "spoken": "Along the way we stopped once more at the little café mentioned above, and ate a supper consisting of an omelet, two liters of wine, roasted potatoes, cheese, and stewed pears.",
+   "respellings": [
+    "2 → two"
+   ],
+   "heard": "Along the way we stopped once more at the little cafe mentioned above and at a supper consisting of an omelette, two liters of wine, roasted potatoes, cheese and stewed pears.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207076,
+   "on_screen": [
+    {
+     "t": 911.65,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en077",
+   "index": 77,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 852.88,
+   "audio_end": 859.33,
+   "master_start": 926.0,
+   "master_end": 932.45,
+   "original": "In the place there were also 3 officers of the French air force and 6 privates of the same unit.",
+   "source_pl_approx": "Po drogę znów odwiedzamy wspomnianą wyżej Cafejkę, zjadamy kolację składającą się z omletu 2 litrów wina, kartofli przypiekanych, sera i kompotu z gruszek. W lokalu znajdowało się jeszcze 3 oficerów lotnictwa Francuskiego i 6 szeregowych tej samej formacji.",
+   "spoken": "In the place there were also three officers of the French air force and six privates of the same unit.",
+   "respellings": [
+    "3 → three",
+    "6 → six"
+   ],
+   "heard": "In the place there were also three officers of the French Air Force and six privates of the same unit.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207077,
+   "on_screen": [
+    {
+     "t": 926.0,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en078",
+   "index": 78,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 860.03,
+   "audio_end": 870.16,
+   "master_start": 933.15,
+   "master_end": 943.28,
+   "original": "The restaurant owner's daughters, very pretty and pleasant girls, took such good care of us that I count that evening among the nicest of my life.",
+   "source_pl_approx": "W lokalu znajdowało się jeszcze 3 oficerów lotnictwa Francuskiego i 6 szeregowych tej samej formacji. Córki właściciela restauracji bardzo ładne i sympatyczne dziewczynki tak się nami zajęły że uważam ten wieczór za jeden najmilszy w życiu. Powróciłem do Ste Cecile o godz.",
+   "spoken": "The restaurant owner's daughters, very pretty and pleasant girls, took such good care of us that eye count that evening among the nicest of my life.",
+   "respellings": [],
+   "heard": "The restaurant owner's daughters, very pretty and pleasant girls, took such good care of us that I count that evening among the nicest of my life.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207078,
+   "on_screen": [
+    {
+     "t": 933.15,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en079",
+   "index": 79,
+   "lang": "en",
+   "paragraph": 35,
+   "audio_start": 870.86,
+   "audio_end": 875.98,
+   "master_start": 943.98,
+   "master_end": 949.1,
+   "original": "I returned to Ste Cecile at 24:30 (half past midnight).",
+   "source_pl_approx": "Powróciłem do Ste Cecile o godz. 2430.",
+   "spoken": "Eye returned to Saint Say-seel at twenty-four:thirty, half past midnight,.",
+   "respellings": [
+    "Ste Cecile → Saint Say seel",
+    "24 30 → twenty four thirty"
+   ],
+   "heard": "Haie returned to Saint Seysil at 24.30, half past midnight.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 207584,
+   "on_screen": [
+    {
+     "t": 943.98,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03en080",
+   "index": 80,
+   "lang": "en",
+   "paragraph": 36,
+   "audio_start": 877.08,
+   "audio_end": 886.04,
+   "master_start": 950.2,
+   "master_end": 959.16,
+   "original": "Monday, February 26, 1940 ¶ I am very tired from yesterday's outing, and the toe which",
+   "source_pl_approx": "26 II 40 Poniedziałek ¶ Jestem bardzo zmęczony wczorajszą wycieczką i palec który ¶ sobie na owej wycieczce przytłukłem boli mnie bardzo i spuchł.",
+   "spoken": "Monday, February twenty-sixth, nineteen forty. Eye am very tired from yesterday's outing, and the toe which",
+   "respellings": [
+    "26 1940 → twenty sixth nineteen forty"
+   ],
+   "heard": "Monday, February 26th, 1940. I am very tired from yesterday's outing, and the toe which",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207080,
+   "on_screen": [
+    {
+     "t": 950.2,
+     "state": "avatar + journal 23L"
+    },
+    {
+     "t": 956.75,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03en081",
+   "index": 81,
+   "lang": "en",
+   "paragraph": 37,
+   "audio_start": 887.14,
+   "audio_end": 900.59,
+   "master_start": 960.26,
+   "master_end": 973.71,
+   "original": "I bruised on that outing hurts a great deal and has swollen up. In the evening, night exercises. The men carry them out quite willingly, regarding them more as entertainment.",
+   "source_pl_approx": "26 II 40 Poniedziałek ¶ Jestem bardzo zmęczony wczorajszą wycieczką i palec który ¶ sobie na owej wycieczce przytłukłem boli mnie bardzo i spuchł. Wieczorem nocne ćwiczenia. Wiara bardzo chętnie je wykonuje uważając je więcej za rozrywkę.",
+   "spoken": "Eye bruised on that outing hurts a great deal and has swollen up. In the evening, night exercises. The men carry them out quite willingly, regarding them more as entertainment.",
+   "respellings": [],
+   "heard": "I bruised on that outing hurts a great deal and has swollen up. In the evening night exercises, the men carry them out quite willingly, regarding them more as entertainment.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207081,
+   "on_screen": [
+    {
+     "t": 960.26,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03en082",
+   "index": 82,
+   "lang": "en",
+   "paragraph": 38,
+   "audio_start": 901.69,
+   "audio_end": 913.12,
+   "master_start": 974.81,
+   "master_end": 986.24,
+   "original": "Tuesday, February 27, 1940 ¶ I take up my first duty as company duty NCO in France, after a 5-month break.",
+   "source_pl_approx": "27 II 40 Wtorek ¶ Obejmuję pierwszą służbę podoficera służb. komp. we Francji po 5 miesięcznej przerwie.",
+   "spoken": "Tuesday, February twenty-seventh, nineteen forty. Eye take up my first duty as company duty NCO in France, after a five-month break.",
+   "respellings": [
+    "27 1940 → twenty seventh nineteen forty",
+    "5 → five"
+   ],
+   "heard": "Tuesday, February 27th, 1940. I take up my first duty as company duty NCO in France after a five-month break.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207082,
+   "on_screen": [
+    {
+     "t": 974.81,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03en083",
+   "index": 83,
+   "lang": "en",
+   "paragraph": 39,
+   "audio_start": 914.22,
+   "audio_end": 929.58,
+   "master_start": 987.34,
+   "master_end": 1002.7,
+   "original": "Wednesday, February 28, 1940 ¶ The duty private overslept and woke me half an hour late, that is, at 7. Even so, the company made it to assembly on time.",
+   "source_pl_approx": "28 II 40 Środa ¶ Strzelec Służbowy zaspał i obudził mnie o pół godziny za późno to jest o 7. Mimo to Komp. zdążyła na zbiórkę.",
+   "spoken": "Wednesday, February twenty-eighth, nineteen forty. The duty private overslept and woke me half an hour late, that is, at seven. Even so, the company made it to assembly on time.",
+   "respellings": [
+    "28 1940 → twenty eighth nineteen forty",
+    "7 → seven"
+   ],
+   "heard": "Wednesday, February 28, 1940. The duty private overslept and woke me half an hour late, that is, at 7. Even so, the company made it to assembly on time.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207083,
+   "on_screen": [
+    {
+     "t": 987.34,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03en084",
+   "index": 84,
+   "lang": "en",
+   "paragraph": 40,
+   "audio_start": 930.68,
+   "audio_end": 935.97,
+   "master_start": 1003.8,
+   "master_end": 1009.09,
+   "original": "Thursday, February 29, 1940 ¶ Nothing to note.",
+   "source_pl_approx": "29 II 40 Czwartek ¶ Nic do zanotowania.",
+   "spoken": "Thursday, February twenty-ninth, nineteen forty. Nothing to note.",
+   "respellings": [
+    "29 1940 → twenty ninth nineteen forty"
+   ],
+   "heard": "Thursday, February 29, 1940. Nothing to note.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207084,
+   "on_screen": [
+    {
+     "t": 1003.8,
+     "state": "avatar + journal 23R"
+    },
+    {
+     "t": 1008.07,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en085",
+   "index": 85,
+   "lang": "en",
+   "paragraph": 41,
+   "audio_start": 937.07,
+   "audio_end": 947.95,
+   "master_start": 1010.19,
+   "master_end": 1021.07,
+   "original": "Friday, March 1, 1940 ¶ During drills I lost my watch, but it was found by one of the privates.",
+   "source_pl_approx": "1 III Piątek ¶ Na ćwiczeniach zgubiłem zegarek lecz został znaleziony przez jednego ze strzel.",
+   "spoken": "Friday, March first, nineteen forty. During drills eye lost my watch, but it was found by one of the privates.",
+   "respellings": [
+    "1 1940 → first nineteen forty"
+   ],
+   "heard": "Friday, March 1st, 1940. During drills I lost my watch, but it was found by one of the privates.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207186,
+   "on_screen": [
+    {
+     "t": 1010.19,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en086",
+   "index": 86,
+   "lang": "en",
+   "paragraph": 41,
+   "audio_start": 948.65,
+   "audio_end": 961.49,
+   "master_start": 1021.77,
+   "master_end": 1034.61,
+   "original": "We draw our pay, totaling 452 francs; I set aside 20 of it for a shared supper. Everyone billeted together plays a card game called \"a thousand.\"",
+   "source_pl_approx": "1 III Piątek ¶ Na ćwiczeniach zgubiłem zegarek lecz został znaleziony przez jednego ze strzel. Pobieramy pensję w sumie 452 franki, 20 z tego na wspólną kolację przeznaczam. Wszyscy mieszkający na kwaterze grają w tysiąca w karty.",
+   "spoken": "We draw our pay, totaling four hundred fifty-two francs; eye set aside twenty of it for a shared supper. Everyone billeted together plays a card game called \"a thousand.\"",
+   "respellings": [
+    "452 → four hundred fifty two",
+    "20 → twenty"
+   ],
+   "heard": "We draw our pay, totaling 452 francs. I set aside 20 of it for a shared supper. Everyone billeted together plays a card game called A Thousand.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207086,
+   "on_screen": [
+    {
+     "t": 1021.77,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en087",
+   "index": 87,
+   "lang": "en",
+   "paragraph": 42,
+   "audio_start": 962.59,
+   "audio_end": 970.23,
+   "master_start": 1035.71,
+   "master_end": 1043.35,
+   "original": "Saturday, March 2, 1940 ¶ I bought myself a pocketknife, paying 10 francs.",
+   "source_pl_approx": "2 III Sobota ¶ Kupiłem sobie scyzoryk zapłaciwszy 10 fr.",
+   "spoken": "Saturday, March second, nineteen forty. Eye bought myself a pocketknife, paying ten francs.",
+   "respellings": [
+    "2 1940 → second nineteen forty",
+    "10 → ten"
+   ],
+   "heard": "Saturday, March 2nd, 1940, I bought myself a pocket knife, paying 10 francs.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207087,
+   "on_screen": [
+    {
+     "t": 1035.71,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en088",
+   "index": 88,
+   "lang": "en",
+   "paragraph": 43,
+   "audio_start": 971.33,
+   "audio_end": 979.44,
+   "master_start": 1044.45,
+   "master_end": 1052.56,
+   "original": "Sunday, March 3, 1940 ¶ I write back to Grześkowiak and take a little walk toward Tulette.",
+   "source_pl_approx": "3 III Niedziela ¶ Odpisuję list Grześkowiakowi i robię sobie spacerek w stronę Tulette.",
+   "spoken": "Sunday, March third, nineteen forty. Eye write back to Grześkowiak and take a little walk toward Too-let.",
+   "respellings": [
+    "3 1940 → third nineteen forty",
+    "Tulette → Too let"
+   ],
+   "heard": "Sunday, March 3, 1940. I ride back to Grzeskowiak and take a little walk toward Tulec.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207088,
+   "on_screen": [
+    {
+     "t": 1044.45,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en089",
+   "index": 89,
+   "lang": "en",
+   "paragraph": 44,
+   "audio_start": 980.54,
+   "audio_end": 992.97,
+   "master_start": 1053.66,
+   "master_end": 1066.09,
+   "original": "Monday, March 4, 1940 ¶ I received a letter from Lt. Gulin. Irenka hasn't written back for quite a while now, so I intend to write to her.",
+   "source_pl_approx": "4 III Poniedziałek ¶ Otrzymałem list od por. Gulina. Coś Irenka długo nie odpisuje więc zamierzam pisać.",
+   "spoken": "Monday, March fourth, nineteen forty. Eye received a letter from Lieutenant Gulin. Irenka hasn't written back for quite a while now, so eye intend to write to her.",
+   "respellings": [
+    "4 1940 → fourth nineteen forty",
+    "Lt → Lieutenant"
+   ],
+   "heard": "Monday, March 4, 1940, I received a letter from Lieutenant Gulin. Irenka hasn't written back for quite a while now, so I intend to write to her.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207089,
+   "on_screen": [
+    {
+     "t": 1053.66,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en090",
+   "index": 90,
+   "lang": "en",
+   "paragraph": 45,
+   "audio_start": 994.07,
+   "audio_end": 999.98,
+   "master_start": 1067.19,
+   "master_end": 1073.1,
+   "original": "Tuesday, March 5, 1940 — We get new officers",
+   "source_pl_approx": "5 III Wtorek – Mamy nowych oficerów ¶ 6 III Środa - Nic ważnego ¶ 7 III Czwartek – Kpt.",
+   "spoken": "Tuesday, March fifth, nineteen forty. — We get new officers",
+   "respellings": [
+    "5 1940 → fifth nineteen forty"
+   ],
+   "heard": "Tuesday, March 5th, 1940. We get new officers.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207090,
+   "on_screen": [
+    {
+     "t": 1067.19,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en091",
+   "index": 91,
+   "lang": "en",
+   "paragraph": 46,
+   "audio_start": 1001.08,
+   "audio_end": 1015.15,
+   "master_start": 1074.2,
+   "master_end": 1088.27,
+   "original": "Wednesday, March 6, 1940 - Nothing important ¶ Thursday, March 7, 1940 — Capt. Kruczyński conducts a records inspection.",
+   "source_pl_approx": "5 III Wtorek – Mamy nowych oficerów ¶ 6 III Środa - Nic ważnego ¶ 7 III Czwartek – Kpt. Kruczyński robi ewidencję.",
+   "spoken": "Wednesday, March sixth, nineteen forty. Nothing important. Thursday, March seventh, nineteen forty — Captain Kruczyński conducts a records inspection.",
+   "respellings": [
+    "6 1940 → sixth nineteen forty",
+    "7 1940 Capt → seventh nineteen forty Captain"
+   ],
+   "heard": "Wednesday, March 6, 1940. Nothing important. Thursday, March 7, 1940. Captain Kruczyński conducts a records inspection.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207091,
+   "on_screen": [
+    {
+     "t": 1074.2,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en092",
+   "index": 92,
+   "lang": "en",
+   "paragraph": 47,
+   "audio_start": 1016.25,
+   "audio_end": 1029.87,
+   "master_start": 1089.37,
+   "master_end": 1102.99,
+   "original": "Friday, March 8, 1940 - Nothing important. ¶ Saturday, March 9, 1940 - The 1st Battalion went to fetch tanks.",
+   "source_pl_approx": "8 III Piątek - Nic ważnego. ¶ 9 III Sobota - 1 Baon pojechał po czołgi.",
+   "spoken": "Friday, March eighth, nineteen forty. Nothing important. Saturday, March ninth, nineteen forty - The first Battalion went to fetch tanks.",
+   "respellings": [
+    "8 1940 → eighth nineteen forty",
+    "9 1940 → ninth nineteen forty",
+    "1st → first"
+   ],
+   "heard": "Friday, March 8, 1940. Nothing important. Saturday, March 9, 1940. The 1st battalion went to fetch tanks.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207092,
+   "on_screen": [
+    {
+     "t": 1089.37,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en093",
+   "index": 93,
+   "lang": "en",
+   "paragraph": 48,
+   "audio_start": 1030.97,
+   "audio_end": 1035.81,
+   "master_start": 1104.09,
+   "master_end": 1108.93,
+   "original": "Sunday, March 10, 1940 — I'm on duty.",
+   "source_pl_approx": "10 III Niedziela – Mam służbę.",
+   "spoken": "Sunday, March tenth, nineteen forty. — Eye'm on duty.",
+   "respellings": [
+    "10 1940 → tenth nineteen forty"
+   ],
+   "heard": "Sunday, March 10th, 1940. I'm on duty.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207093,
+   "on_screen": [
+    {
+     "t": 1104.09,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en094",
+   "index": 94,
+   "lang": "en",
+   "paragraph": 49,
+   "audio_start": 1036.91,
+   "audio_end": 1047.4,
+   "master_start": 1110.03,
+   "master_end": 1120.52,
+   "original": "Monday, March 11, 1940 ¶ Tuesday, March 12, 1940 — Nothing important, the equipment hasn't arrived.",
+   "source_pl_approx": "11 III Poniedziałek ¶ 12 III Wtorek Nic ważnego sprzęt nie przyszedł.",
+   "spoken": "Monday, March eleventh, nineteen forty. Tuesday, March twelfth, nineteen forty — Nothing important, the equipment hasn't arrived.",
+   "respellings": [
+    "11 1940 → eleventh nineteen forty",
+    "12 1940 → twelfth nineteen forty"
+   ],
+   "heard": "Tuesday, March 11, 1940. Tuesday, March 12, 1940. Nothing important. The equipment hasn't arrived.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207094,
+   "on_screen": [
+    {
+     "t": 1110.03,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en095",
+   "index": 95,
+   "lang": "en",
+   "paragraph": 50,
+   "audio_start": 1048.5,
+   "audio_end": 1064.2,
+   "master_start": 1121.62,
+   "master_end": 1137.32,
+   "original": "Wednesday, March 13, 1940 ¶ Thursday, March 14, 1940 — Gen. Maczek arrived at the camp together with some French general. Today the tanks were brought to Cenle.",
+   "source_pl_approx": "13 III Środa ¶ 14 III Czwartek Do obozu przyjechał gen. Maczek z jakimś generałem francuskim. Dziś przyprowadzono czołgi do Cenle.",
+   "spoken": "Wednesday, March thirteenth, nineteen forty. Thursday, March fourteenth, nineteen forty — General Maczek arrived at the camp together with some French general. Today the tanks were brought to Cenle.",
+   "respellings": [
+    "13 1940 → thirteenth nineteen forty",
+    "14 1940 Gen → fourteenth nineteen forty General"
+   ],
+   "heard": "Wednesday, March 13, 1940. Thursday, March 14, 1940. General Maciek arrived at the camp together with some French general. Today the tanks were brought to Senle.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207095,
+   "on_screen": [
+    {
+     "t": 1121.62,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en096",
+   "index": 96,
+   "lang": "en",
+   "paragraph": 51,
+   "audio_start": 1065.3,
+   "audio_end": 1070.84,
+   "master_start": 1138.42,
+   "master_end": 1143.96,
+   "original": "Friday, March 15, 1940 — Nothing to note",
+   "source_pl_approx": "15 III Piątek – Nic do zanotowania ¶ 16 III Sobota – Fasujemy sprzęt pancerny i ja zostaję kierowcą.",
+   "spoken": "Friday, March fifteenth, nineteen forty. — Nothing to note",
+   "respellings": [
+    "15 1940 → fifteenth nineteen forty"
+   ],
+   "heard": "Friday, March 15, 1940. Nothing to note.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207096,
+   "on_screen": [
+    {
+     "t": 1138.42,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en097",
+   "index": 97,
+   "lang": "en",
+   "paragraph": 52,
+   "audio_start": 1071.94,
+   "audio_end": 1083.59,
+   "master_start": 1145.06,
+   "master_end": 1156.71,
+   "original": "Saturday, March 16, 1940 — We're issued armored equipment and I become a driver. After lunch I go to bathe in Orange. ¶ 12",
+   "source_pl_approx": "15 III Piątek – Nic do zanotowania ¶ 16 III Sobota – Fasujemy sprzęt pancerny i ja zostaję kierowcą. Po obiedzie jadę do kompieli do Oranż.",
+   "spoken": "Saturday, March sixteenth, nineteen forty. — We're issued armored equipment and eye become a driver. After lunch eye go to bathe in Oranzh.",
+   "respellings": [
+    "16 1940 → sixteenth nineteen forty",
+    "Orange 12 → Oranzh"
+   ],
+   "heard": "Saturday, March 16, 1940. We're issued armored equipment and I become a driver. After lunch I go to bathe in Orance.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207097,
+   "on_screen": [
+    {
+     "t": 1145.06,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en098",
+   "index": 98,
+   "lang": "en",
+   "paragraph": 53,
+   "audio_start": 1084.69,
+   "audio_end": 1090.33,
+   "master_start": 1157.81,
+   "master_end": 1163.45,
+   "original": "Sunday, March 17, 1940 — Palm Sunday",
+   "source_pl_approx": "12 ¶ 17 III Niedziela Palmowa ¶ Bardzo piękne nabożeństwo w czasie którego jeden z oficerów ślicznie grał na skrzypcach.",
+   "spoken": "Sunday, March seventeenth, nineteen forty. — Palm Sunday",
+   "respellings": [
+    "17 1940 → seventeenth nineteen forty"
+   ],
+   "heard": "Sunday, March 17, 1940. Palm Sunday.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207098,
+   "on_screen": [
+    {
+     "t": 1157.81,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en099",
+   "index": 99,
+   "lang": "en",
+   "paragraph": 54,
+   "audio_start": 1091.43,
+   "audio_end": 1101.85,
+   "master_start": 1164.55,
+   "master_end": 1174.97,
+   "original": "A very beautiful service, during which one of the officers played the violin beautifully. After the service, the first briefing with the new company commander.",
+   "source_pl_approx": "12 ¶ 17 III Niedziela Palmowa ¶ Bardzo piękne nabożeństwo w czasie którego jeden z oficerów ślicznie grał na skrzypcach.",
+   "spoken": "A very beautiful service, during which one of the officers played the violin beautifully. After the service, the first briefing with the new company commander.",
+   "respellings": [],
+   "heard": "A very beautiful service, during which one of the officers played the violin beautifully. After the service, the first briefing with the new company commander.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207099,
+   "on_screen": [
+    {
+     "t": 1164.55,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03en100",
+   "index": 100,
+   "lang": "en",
+   "paragraph": 54,
+   "audio_start": 1102.55,
+   "audio_end": 1110.64,
+   "master_start": 1175.67,
+   "master_end": 1183.76,
+   "original": "After lunch I'm on duty as commander of the garrison guard. This is the first guard duty on French soil.",
+   "source_pl_approx": "12 ¶ 17 III Niedziela Palmowa ¶ Bardzo piękne nabożeństwo w czasie którego jeden z oficerów ślicznie grał na skrzypcach. Po nabożeństwie pierwsza odprawa z nowym dowódcą kompanii.",
+   "spoken": "After lunch Eye'm on duty as commander of the garrison guard. This is the first guard duty on French soil.",
+   "respellings": [],
+   "heard": "After lunch I'm on duty as commander of the garrison guard. This is the first guard duty on French soil.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207100,
+   "on_screen": [
+    {
+     "t": 1175.67,
+     "state": "avatar + journal 24L"
+    },
+    {
+     "t": 1183.64,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en101",
+   "index": 101,
+   "lang": "en",
+   "paragraph": 54,
+   "audio_start": 1111.34,
+   "audio_end": 1118.4,
+   "master_start": 1184.46,
+   "master_end": 1191.52,
+   "original": "It was made eventful by the arrest of Cpl. Maczewski Edward for breaking a comrade's leg while drunk.",
+   "source_pl_approx": "Po nabożeństwie pierwsza odprawa z nowym dowódcą kompanii. Po obiedzie pełnię służbę dow-cy warty garnizonowej. Jest to pierwsza warta na terenie Francji.",
+   "spoken": "It was made eventful by the arrest of Corporal Maczewski Edward for breaking a comrade's leg while drunk.",
+   "respellings": [
+    "Cpl → Corporal"
+   ],
+   "heard": "It was made eventful by the arrest of Corporal Maczewski-Edward for breaking a comrade's leg while drunk.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207101,
+   "on_screen": [
+    {
+     "t": 1184.46,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en102",
+   "index": 102,
+   "lang": "en",
+   "paragraph": 54,
+   "audio_start": 1119.1,
+   "audio_end": 1126.01,
+   "master_start": 1192.22,
+   "master_end": 1199.13,
+   "original": "The arrest protected him from being beaten by the comrades who stood up in defense of the injured man.",
+   "source_pl_approx": "Miałem ją urozmaiconą aresztowaniem kpr. Maczewskiego Edwarda za złamanie nogi kolędze w stanie nietrzeźwym. Areszt ochronił go od pobicia przez kolegów stających w obronie pokrzywdzonego.",
+   "spoken": "The arrest protected him from being beaten by the comrades who stood up in defense of the injured man.",
+   "respellings": [],
+   "heard": "The arrest protected him from being beaten by the comrades who stood up in defense of the injured man.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207102,
+   "on_screen": [
+    {
+     "t": 1192.22,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en103",
+   "index": 103,
+   "lang": "en",
+   "paragraph": 54,
+   "audio_start": 1126.71,
+   "audio_end": 1137.46,
+   "master_start": 1199.83,
+   "master_end": 1210.58,
+   "original": "The second man arrested, for drunkenness, was a Pole, a corporal who had come from Romania, but the duty officer had him released.",
+   "source_pl_approx": "Areszt ochronił go od pobicia przez kolegów stających w obronie pokrzywdzonego. Drugim aresztowanym za pijaństwo był jeden kpr. z Rumunii Polak ale oficer inspekcyjny kazał go wypuścić.",
+   "spoken": "The second man arrested, for drunkenness, was a Pole, a corporal who had come from Romania, but the duty officer had him released.",
+   "respellings": [],
+   "heard": "The second man arrested for drunkenness was a Pole, a corporal, who had come from Romania, but the duty officer had him released.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207103,
+   "on_screen": [
+    {
+     "t": 1199.83,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en104",
+   "index": 104,
+   "lang": "en",
+   "paragraph": 55,
+   "audio_start": 1138.56,
+   "audio_end": 1154.44,
+   "master_start": 1211.68,
+   "master_end": 1227.56,
+   "original": "Monday, March 18, 1940 ¶ I rest after finishing my duty. The company returns from tank exercises full of enthusiasm. I learned that my tank has been given to another company.",
+   "source_pl_approx": "18 III Poniedziałek ¶ Spoczywam po zdanej służbie. Kompania powraca z ćwiczeń z czołgami z wielkim zapałem. Dowiedziałem się, że mój czołg jest oddany innej kompanii.",
+   "spoken": "Monday, March eighteenth, nineteen forty. Eye rest after finishing my duty. The company returns from tank exercises full of enthusiasm. Eye learned that my tank has been given to another company.",
+   "respellings": [
+    "18 1940 → eighteenth nineteen forty"
+   ],
+   "heard": "Monday, March 18, 1940. I rest after finishing my duty. The company returns from tank exercises full of enthusiasm. I learned that my tank has been given to another company.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207104,
+   "on_screen": [
+    {
+     "t": 1211.68,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en105",
+   "index": 105,
+   "lang": "en",
+   "paragraph": 56,
+   "audio_start": 1155.54,
+   "audio_end": 1165.8,
+   "master_start": 1228.66,
+   "master_end": 1238.92,
+   "original": "Tuesday, March 19, 1940 ¶ A memorial service for the soul of the late Marshal Piłsudski, and normal duties.",
+   "source_pl_approx": "19 III Wtorek ¶ Nabożeństwo żałobne za duszę ś.p.",
+   "spoken": "Tuesday, March nineteenth, nineteen forty. A memorial service for the soul of the late Marshal Piłsudski, and normal duties.",
+   "respellings": [
+    "19 1940 → nineteenth nineteen forty"
+   ],
+   "heard": "Tuesday, March 19, 1940. A memorial service for the soul of the late Marshal Piusudski and normal duties.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207206,
+   "on_screen": [
+    {
+     "t": 1228.66,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en106",
+   "index": 106,
+   "lang": "en",
+   "paragraph": 57,
+   "audio_start": 1166.9,
+   "audio_end": 1173.13,
+   "master_start": 1240.02,
+   "master_end": 1246.25,
+   "original": "Wednesday, March 20, 1940 — The British bomb Germany.",
+   "source_pl_approx": "Marszałka Piłsudskiego i normalne zajęcia. ¶ 20 III Środa Anglicy bombardują Niemcy.",
+   "spoken": "Wednesday, March twentieth, nineteen forty. — The British bomb Germany.",
+   "respellings": [
+    "20 1940 → twentieth nineteen forty"
+   ],
+   "heard": "Wednesday, March 20, 1940, the British bomb Germany",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207106,
+   "on_screen": [
+    {
+     "t": 1240.02,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en107",
+   "index": 107,
+   "lang": "en",
+   "paragraph": 58,
+   "audio_start": 1174.23,
+   "audio_end": 1179.94,
+   "master_start": 1247.35,
+   "master_end": 1253.06,
+   "original": "Thursday, March 21, 1940 — Nothing important.",
+   "source_pl_approx": "21 III Czwartek Nic ważnego.",
+   "spoken": "Thursday, March twenty-first, nineteen forty. — Nothing important.",
+   "respellings": [
+    "21 1940 → twenty first nineteen forty"
+   ],
+   "heard": "Thursday, March 21st, 1940. Nothing important.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207107,
+   "on_screen": [
+    {
+     "t": 1247.35,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en108",
+   "index": 108,
+   "lang": "en",
+   "paragraph": 59,
+   "audio_start": 1181.04,
+   "audio_end": 1188.12,
+   "master_start": 1254.16,
+   "master_end": 1261.24,
+   "original": "Friday, March 22, 1940 — Nothing important.",
+   "source_pl_approx": "22 III Piątek Nic ważnego.",
+   "spoken": "Friday, March twenty-second, nineteen forty. — Nothing important.",
+   "respellings": [
+    "22 1940 → twenty second nineteen forty"
+   ],
+   "heard": "Friday, March 22, 1940. Nothing important.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207108,
+   "on_screen": [
+    {
+     "t": 1254.16,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en109",
+   "index": 109,
+   "lang": "en",
+   "paragraph": 60,
+   "audio_start": 1189.22,
+   "audio_end": 1207.25,
+   "master_start": 1262.34,
+   "master_end": 1280.37,
+   "original": "Saturday, March 23, 1940 — Preparations for the święcone [the Easter blessing of food], and before evening the Polish święcone on the assembly square of the 2nd Battalion.",
+   "source_pl_approx": "23 III Sobota Przygotowania do święconego a przed wieczorem polskie święcone na placu alarmowym 2-go Baonu. Na środku placu ustawione było 5 stołów ozdobionych flagami państw sprzymieżonych nakrytych prześcieradłami aby zastąpić obrusy.",
+   "spoken": "Saturday, March twenty-third, nineteen forty. — Preparations for the święcone [the Easter blessing of food], and before evening the Polish święcone on the assembly square of the second Battalion.",
+   "respellings": [
+    "23 1940 → twenty third nineteen forty",
+    "2nd → second"
+   ],
+   "heard": "of Saturday March 23rd 1940. Preparations for the Święcone Saturday March 23rd 1940. Preparations for the Święcone Schmitz. You pin the e3 stud and they start its hotmove.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 207614,
+   "on_screen": [
+    {
+     "t": 1262.34,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en110",
+   "index": 110,
+   "lang": "en",
+   "paragraph": 60,
+   "audio_start": 1207.95,
+   "audio_end": 1217.9,
+   "master_start": 1281.07,
+   "master_end": 1291.02,
+   "original": "In the middle of the square, 5 tables were set up, decorated with the flags of the allied nations and covered with sheets in place of tablecloths.",
+   "source_pl_approx": "Na środku placu ustawione było 5 stołów ozdobionych flagami państw sprzymieżonych nakrytych prześcieradłami aby zastąpić obrusy. Każda kompania przyniosła swoje jajka wędliny i wina oczywiście w pewnym procencie. Wszystko przypominało nam święcone w kraju.",
+   "spoken": "In the middle of the square, five tables were set up, decorated with the flags of the allied nations and covered with sheets in place of tablecloths.",
+   "respellings": [
+    "5 → five"
+   ],
+   "heard": "In the middle of the square, five tables were set up, decorated with the flags of the allied nations and covered with sheets in place of tablecloths.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207110,
+   "on_screen": [
+    {
+     "t": 1281.07,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en111",
+   "index": 111,
+   "lang": "en",
+   "paragraph": 60,
+   "audio_start": 1218.6,
+   "audio_end": 1229.61,
+   "master_start": 1291.72,
+   "master_end": 1302.73,
+   "original": "Each company brought its own eggs, cold cuts, and wine — a certain proportion of it, of course. Everything reminded us of the święcone back home.",
+   "source_pl_approx": "Wszystko przypominało nam święcone w kraju. ¶ Z jednej strony stołów ustawił się 1 Baon a z drugiej 2-gi Baon.",
+   "spoken": "Each company brought its own eggs, cold cuts, and wine — a certain proportion of it, of course. Everything reminded us of the święcone back home.",
+   "respellings": [],
+   "heard": "Each company brought its own eggs, cold cuts and wine, a certain proportion of it, of course. Everything reminded us of the Święcone back home.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207111,
+   "on_screen": [
+    {
+     "t": 1291.72,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en112",
+   "index": 112,
+   "lang": "en",
+   "paragraph": 61,
+   "audio_start": 1230.71,
+   "audio_end": 1237.92,
+   "master_start": 1303.83,
+   "master_end": 1311.04,
+   "original": "On one side of the tables the 1st Battalion lined up, and on the other, the 2nd Battalion.",
+   "source_pl_approx": "Z jednej strony stołów ustawił się 1 Baon a z drugiej 2-gi Baon. ¶ Dookoła nas pełno tutejszej ludności przyglądało się temu tradycyjnemu obchodowi z wielkim zaciekawieniem, bo u nich tego nie ma.",
+   "spoken": "On one side of the tables the first Battalion lined up, and on the other, the second Battalion.",
+   "respellings": [
+    "1st → first",
+    "2nd → second"
+   ],
+   "heard": "On one side of the tables the first battalion lined up, and on the other the second battalion.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207112,
+   "on_screen": [
+    {
+     "t": 1303.83,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en113",
+   "index": 113,
+   "lang": "en",
+   "paragraph": 62,
+   "audio_start": 1239.02,
+   "audio_end": 1248.07,
+   "master_start": 1312.14,
+   "master_end": 1321.19,
+   "original": "All around us plenty of the local people watched this traditional observance with great curiosity, since they have nothing like it themselves.",
+   "source_pl_approx": "Dookoła nas pełno tutejszej ludności przyglądało się temu tradycyjnemu obchodowi z wielkim zaciekawieniem, bo u nich tego nie ma. ¶ Nadchodzą D-cy Baonów mjr. Zyrkiewicz i mjr.",
+   "spoken": "All around us plenty of the local people watched this traditional observance with great curiosity, since they have nothing like it themselves.",
+   "respellings": [],
+   "heard": "All around us plenty of the local people watched this traditional observance with great curiosity, since they have nothing like it themselves.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207113,
+   "on_screen": [
+    {
+     "t": 1312.14,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en114",
+   "index": 114,
+   "lang": "en",
+   "paragraph": 63,
+   "audio_start": 1249.17,
+   "audio_end": 1261.52,
+   "master_start": 1322.29,
+   "master_end": 1334.64,
+   "original": "The battalion commanders arrive, Maj. Zyrkiewicz and Maj. Harbowski; one of the captains gives the report, there is a greeting, and each major passes along the front of his Battalion.",
+   "source_pl_approx": "Zyrkiewicz i mjr. Harbowski, jeden z kpt zdaje raport, przywitanie i każdy z mjr. przechodzi przed frontem swego Batalionu. ¶ W między czasie nadszedł ks.",
+   "spoken": "The battalion commanders arrive, Major Zyrkiewicz and Major Harbowski; one of the captains gives the report, there is a greeting, and each major passes along the front of his Battalion.",
+   "respellings": [
+    "Maj → Major",
+    "Maj → Major"
+   ],
+   "heard": "The battalion commanders arrive, Major Zyrkiewicz and Major Harbowski. One of the captains gives the report, there is a greeting, and each major passes along the front of his battalion.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207114,
+   "on_screen": [
+    {
+     "t": 1322.29,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en115",
+   "index": 115,
+   "lang": "en",
+   "paragraph": 64,
+   "audio_start": 1262.62,
+   "audio_end": 1276.11,
+   "master_start": 1335.74,
+   "master_end": 1349.23,
+   "original": "Meanwhile the chaplain arrived, visiting us for the first time, and gave a moving address. He then blessed the tables and shared an egg with the battalion commanders and the delegates of each company.",
+   "source_pl_approx": "kapelan który do nas przybył po raz pierwszy i wygłosił wzruszające przemówienie. Następnie poświęcił stoły i podzielił się jajkiem z d-cami Baonów i z delegatami każdej kompanii.",
+   "spoken": "Meanwhile the chaplain arrived, visiting us for the first time, and gave a moving address. He then blessed the tables and shared an egg with the battalion commanders and the delegates of each company.",
+   "respellings": [],
+   "heard": "Meanwhile the chaplain arrived, visiting us for the first time, and gave a moving address. He then blessed the tables and shared an egg with the battalion commanders and the delegates of each company.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207115,
+   "on_screen": [
+    {
+     "t": 1335.74,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03en116",
+   "index": 116,
+   "lang": "en",
+   "paragraph": 65,
+   "audio_start": 1277.21,
+   "audio_end": 1282.07,
+   "master_start": 1350.33,
+   "master_end": 1355.19,
+   "original": "After that the companies dispersed, taking their święcone food with them.",
+   "source_pl_approx": "Poczem kompanie się rozeszły zabierając swoje święcone.",
+   "spoken": "After that the companies dispersed, taking their święcone food with them.",
+   "respellings": [],
+   "heard": "After that the companies dispersed, taking their święcone food with them.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 207116,
+   "on_screen": [
+    {
+     "t": 1350.33,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  }
+ ]
+}

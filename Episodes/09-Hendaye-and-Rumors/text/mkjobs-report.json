@@ -1,0 +1,32 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 19,
+  "items": 118,
+  "digits_left": [],
+  "longest": 384,
+  "first": "September thirtieth, nineteen forty, Monday. In the afternoon our French friends came to visit us. J",
+  "last": "dependence Day, we do not work. Besides that, we honored the holiday by singing the National Anthem.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 93,
+  "digits_left": [],
+  "longest": 344,
+  "first": "trzydziestego września tysiąc dziewięćset czterdziestego roku Poniedziałek. Po południu przyszli nas",
+  "last": "Święto Niepodległości nie pracujemy. Prucz tego święto uczciliśmy odśpiewaniem Hymnu Narodowego.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diary production status</title>
+<style>
+:root{--bg:#12161c;--panel:#1b212b;--line:#2a3340;--tx:#e6ebf2;--mut:#8b97a8;--ok:#2fb36d;--run:#3b8eea;--warn:#e0a526;--err:#e5484d;--idle:#6b7686;--todo:#2a3340}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 "Segoe UI",system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:5}
+h1{font-size:18px;margin:0;font-weight:600}
+.badge{font-size:26px;font-weight:700;letter-spacing:.06em;padding:6px 22px;border-radius:10px;color:#fff;background:var(--idle)}
+.badge.ok{background:var(--ok)}.badge.idle{background:var(--idle)}.badge.stalled{background:var(--warn);color:#111}.badge.error{background:var(--err)}.badge.nodata{background:#444}
+.reason{color:var(--mut);flex:1 1 300px;min-width:200px}
+.age{font-variant-numeric:tabular-nums;color:var(--mut);white-space:nowrap}
+.age.bad{color:#fff;background:var(--err);padding:3px 10px;border-radius:6px;font-weight:600}
+#alert{display:none;background:var(--err);color:#fff;padding:10px 20px;font-weight:600}
+main{padding:16px 20px;display:grid;gap:16px;max-width:1500px;margin:auto}
+section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin:0 0 10px;font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.card{border:1px solid var(--line);border-left:4px solid var(--run);border-radius:8px;padding:10px 12px;background:#161b23}
+.card .t{font-weight:600}.card .s{color:var(--mut);font-size:12px}
+.bar{height:8px;background:var(--todo);border-radius:5px;overflow:hidden;margin:8px 0 4px}
+.bar>i{display:block;height:100%;background:var(--run)}
+.bar.ind>i{width:30%!important;animation:ind 1.4s linear infinite}
+@keyframes ind{0%{margin-left:-30%}100%{margin-left:100%}}
+.none{color:var(--mut);font-style:italic}
+table{width:100%;border-collapse:collapse}
+td,th{padding:5px 6px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:500;font-size:12px}
+.chip{display:inline-block;padding:2px 8px;margin:1px 3px 1px 0;border-radius:11px;font-size:12px;background:var(--todo);color:var(--mut);white-space:nowrap;border:1px solid transparent}
+.chip.done{background:rgba(47,179,109,.18);color:#6fe0a5;border-color:rgba(47,179,109,.4)}
+.chip.done.imp{opacity:.65;border-style:dashed}
+.chip.running{background:rgba(59,142,234,.2);color:#8fc0ff;border-color:var(--run);animation:pulse 1.6s ease-in-out infinite}
+.chip.stale{background:rgba(224,165,38,.18);color:#f0c566;border-color:rgba(224,165,38,.5)}
+@keyframes pulse{50%{opacity:.55}}
+.lang{font-weight:700;color:var(--mut);width:28px}
+.ep{white-space:nowrap;font-weight:600}
+.small{font-size:12px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.tile{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#161b23}
+.tile.live{border-color:#3a5a45}.tile .n{color:var(--mut);font-size:12px}.tile .tt{font-weight:600;margin:1px 0 4px}
+.fin{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;margin-right:4px;background:var(--todo);color:var(--mut)}.fin.y{background:var(--ok);color:#fff}
+.meter{height:10px;background:var(--todo);border-radius:5px;overflow:hidden}.meter>i{display:block;height:100%;background:var(--run)}
+.kv{display:grid;grid-template-columns:90px 1fr;gap:6px 10px;align-items:center}
+.events div{padding:3px 0;border-bottom:1px solid var(--line);font-size:13px}
+.events .info{color:var(--tx)}.events .warn{color:var(--warn)}.events .error{color:var(--err);font-weight:600}
+.events time{color:var(--mut);margin-right:8px;font-variant-numeric:tabular-nums}.events .src{color:var(--mut);margin-right:6px;font-size:12px}
+pre{margin:6px 0 0;white-space:pre-wrap;word-break:break-all;font:12px/1.4 Consolas,monospace;color:#b8c4d4;max-height:340px;overflow:auto}
+summary{cursor:pointer;color:var(--mut)}
+.open li{margin:3px 0}.open h3{font-size:13px;margin:8px 0 2px}
+</style></head><body>
+<header>
+  <h1>Diary production</h1>
+  <div id="badge" class="badge nodata">...</div>
+  <div class="reason" id="reason">waiting for status.json</div>
+  <div class="age" id="age">data age: -</div>
+</header>
+<div id="alert"></div>
+<main>
+  <section><h2>Running now</h2><div id="jobs" class="cards"></div></section>
+  <section><h2>Episode pipeline</h2><div id="pipe" style="overflow-x:auto"></div></section>
+  <section><h2>19 episodes</h2><div id="grid" class="grid"></div></section>
+  <div class="cols">
+    <section><h2>GPU and disk</h2><div id="hw"></div></section>
+    <section><h2>Open items</h2><div id="open" class="open"></div></section>
+  </div>
+  <section><h2>Events (newest first)</h2><div id="events" class="events"></div></section>
+  <section><details><summary id="logsum">Log tail</summary><pre id="log"></pre></details></section>
+</main>
+<script>
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var D=null, lastOK=0, lastErr="", STAGES=["voice","master","lipsync","compose","final"];
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function dur(s){s=Math.max(0,Math.round(s));var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return h?h+"h "+m+"m":m?m+"m "+x+"s":x+"s"}
+function ago(e){return e?dur(Date.now()/1000-e)+" ago":"never"}
+function chip(name,s){
+  if(!s) return '<span class="chip">'+name+'</span>';
+  var c=(s.total!=null&&s.total>0&&name!=="final"&&name!=="master")?' '+(s.done==null?0:s.done)+'/'+s.total:'';
+  var cls="chip "+esc(s.state)+(s.implied?" imp":"");
+  var tip=esc((s.detail||"")+(s.implied?" (implied: episode released)":"")+(s.mtime?" - "+new Date(s.mtime*1000).toLocaleString():""));
+  return '<span class="'+cls+'" title="'+tip+'">'+name+c+'</span>';
+}
+function renderJobs(){
+  var h="";
+  (D.jobs||[]).forEach(function(j){
+    var p=j.progress, pct=p?Math.min(100,p.pct):0, live=p&&p.live;
+    var sub=[];
+    if(j.ep!=null) sub.push("Ep"+j.ep+(j.lang?" "+j.lang.toUpperCase():""));
+    if(j.detail) sub.push(j.detail);
+    var extra=p?esc(p.label)+(live&&live.pct!=null?" - seg "+live.seg+" "+Math.round(live.pct)+"%"+(live.rate?" @ "+live.rate+" fps":"")+(live.eta_s?" - ETA "+dur(live.eta_s):""):""):"";
+    h+='<div class="card"><div class="t">'+esc(j.label)+'</div><div class="s">'+esc(sub.join(" - "))+'</div>'+
+       '<div class="bar'+(p?'':' ind')+'"><i style="width:'+pct+'%"></i></div>'+
+       '<div class="s">'+(extra||"in progress")+'</div><div class="s">running '+esc(j.runtime||"?")+' - pid '+j.pid+'</div></div>';
+  });
+  $("jobs").innerHTML=h||'<div class="none">Nothing running.</div>';
+}
+function renderPipe(){
+  var h='<table><tr><th>Ep</th><th>Title</th><th></th><th>Stages</th><th>Last activity</th></tr>';
+  var eps=(D.episodes||[]).filter(function(e){return e.started});
+  eps.forEach(function(e){
+    ["en","pl"].forEach(function(l,i){
+      var st=(e.langs||{})[l]||{};
+      h+='<tr>'+(i==0?'<td class="ep" rowspan="2">'+e.n+'</td><td rowspan="2">'+esc(e.title)+(e.config?'':'<div class="small">no config</div>')+'</td>':'')+
+        '<td class="lang">'+l.toUpperCase()+'</td><td>'+STAGES.map(function(s){return chip(s,st[s])}).join("")+'</td>'+
+        (i==0?'<td rowspan="2" class="small">'+ago(e.activity)+'</td>':'')+'</tr>';
+    });
+  });
+  var rest=(D.episodes||[]).length-eps.length;
+  $("pipe").innerHTML=(eps.length?h+'</table>':'<div class="none">No episode has started.</div>')+(rest>0?'<div class="small" style="margin-top:6px">'+rest+' more episodes not started (see grid).</div>':'');
+}
+function pre(e){var p=e.prereq; if(!p) return "";
+  var c=p.ready?(p.ready_video?"var(--ok)":"var(--ok)"):"var(--err)";
+  var t=p.ready?(p.ready_video?"READY to release":"READY: produce voice"):("blocked: "+p.open_voice.join(", ")+(p.open_questions?" ("+p.open_questions+" Q)":""));
+  return '<div class="small" style="color:'+c+'" title="'+esc(p.open+" of "+p.total+" prerequisites open. Next: "+p.next)+'">'+esc(t)+'</div>';
+}
+function renderGrid(){
+  var h="";
+  (D.episodes||[]).forEach(function(e){
+    var fin=function(l){var s=((e.langs||{})[l]||{}).final;return '<span class="fin '+(s&&s.state==="done"?'y':'')+'" title="'+esc(s&&s.file||'')+'">'+l.toUpperCase()+' final</span>'};
+    h+='<div class="tile'+(e.started?' live':'')+'"><div class="n">Ep '+e.n+(e.config?' - config':'')+'</div><div class="tt">'+esc(e.title)+'</div>'+fin("en")+fin("pl")+
+       pre(e)+'<div class="small">'+(e.started?'last activity '+ago(e.activity):'not started')+'</div></div>';
+  });
+  $("grid").innerHTML=h||'<div class="none">no data</div>';
+}
+function renderHW(){
+  var g=D.gpu||{}, d=D.disk||{}, h='<div class="kv">';
+  if(g.error) h+='<div>GPU</div><div class="none">'+esc(g.error)+'</div>';
+  else{
+    var mp=g.mem_total_mb?100*g.mem_used_mb/g.mem_total_mb:0;
+    h+='<div>GPU</div><div>'+esc(g.name||"")+' - '+g.temp_c+' C</div>'+
+       '<div>Util</div><div><div class="meter"><i style="width:'+(g.util_pct||0)+'%"></i></div>'+g.util_pct+'%</div>'+
+       '<div>VRAM</div><div><div class="meter"><i style="width:'+mp+'%"></i></div>'+(g.mem_used_mb/1024).toFixed(1)+' / '+(g.mem_total_mb/1024).toFixed(1)+' GB</div>';
+  }
+  if(d.error) h+='<div>Disk</div><div class="none">'+esc(d.error)+'</div>';
+  else{var up=d.total_gb?100*(d.total_gb-d.free_gb)/d.total_gb:0;
+    h+='<div>Disk '+esc(d.drive)+'</div><div><div class="meter"><i style="width:'+up+'%;background:'+(d.free_gb<50?'var(--err)':'var(--ok)')+'"></i></div>'+d.free_gb+' GB free of '+d.total_gb+' GB</div>';}
+  $("hw").innerHTML=h+'</div>';
+}
+function renderEvents(){
+  var ev=(D.events||[]).slice().reverse(), h="";
+  ev.forEach(function(o){
+    var t=o.ts||""; try{t=new Date(o.ts).toLocaleTimeString()+" "+new Date(o.ts).toLocaleDateString(undefined,{month:"short",day:"numeric"})}catch(e){}
+    h+='<div class="'+esc(o.level||"info")+'"><time>'+esc(t)+'</time><span class="src">['+esc(o.source||"?")+']</span>'+esc(o.msg||"")+'</div>';
+  });
+  $("events").innerHTML=h||'<div class="none">No events yet. Pipeline scripts can call tools\\status\\emit.py.</div>';
+}
+function renderLog(){
+  var l=D.log_tail||{}; $("logsum").textContent="Log tail"+(l.file?" - "+l.file:"");
+  $("log").textContent=(l.lines||[]).join("\n")||"(no log)";
+}
+function renderHealth(){
+  var h=D.health||{}, s=h.state||"nodata"; $("badge").className="badge "+s; $("badge").textContent=s.toUpperCase();
+  $("reason").textContent=h.reason||"";
+}
+function render(){
+  if(!D||typeof D!=="object") return;
+  [renderHealth,renderJobs,renderPipe,renderGrid,renderHW,renderEvents,renderLog].forEach(function(f){try{f()}catch(e){console.error(f.name,e)}});
+}
+function tickAge(){
+  var a=$("age"), al=$("alert");
+  if(!D||!D.generated_epoch){
+    a.textContent="data age: unknown"; a.className="age bad";
+    al.style.display="block"; al.textContent="No usable status data"+(lastErr?" ("+lastErr+")":"")+". The collector may not be running: run tools\\status\\start.ps1."; return;
+  }
+  var age=Math.round(Date.now()/1000-D.generated_epoch);
+  a.textContent="data age: "+age+" s"; a.className="age"+(age>90?" bad":"");
+  if(age>90){al.style.display="block";al.textContent="Collector is not updating (last data "+dur(age)+" old). Status below is STALE. Run tools\\status\\start.ps1 (or check the DiaryStatusCollector task)."}
+  else al.style.display="none";
+}
+function load(){
+  fetch("status.json?ts="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text()})
+   .then(function(t){var j=JSON.parse(t); if(!j||typeof j!=="object")throw new Error("bad json"); D=j; lastErr=""; lastOK=Date.now(); render(); tickAge()})
+   .catch(function(e){lastErr=String(e.message||e); tickAge()});
+}
+function loadOpen(){
+  fetch("open-items.md?ts="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error();return r.text()}).then(function(t){
+    var h="",inl=false;
+    t.split(/\r?\n/).forEach(function(ln){
+      var m=/^\s*[-*]\s+(.*)$/.exec(ln);
+      if(m){if(!inl){h+="<ul>";inl=true}h+="<li>"+esc(m[1])+"</li>"}
+      else{if(inl){h+="</ul>";inl=false} var hm=/^#+\s*(.*)$/.exec(ln); if(hm) h+="<h3>"+esc(hm[1])+"</h3>"; else if(ln.trim()) h+="<div class='small'>"+esc(ln)+"</div>"}
+    });
+    if(inl)h+="</ul>"; $("open").innerHTML=h||'<div class="none">empty</div>';
+  }).catch(function(){$("open").innerHTML='<div class="none">No open-items.md</div>'});
+}
+load(); loadOpen(); setInterval(load,5000); setInterval(loadOpen,30000); setInterval(tickAge,1000);
+</script></body></html>

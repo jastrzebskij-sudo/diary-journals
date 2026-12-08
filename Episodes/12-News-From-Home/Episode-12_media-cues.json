@@ -1,0 +1,227 @@
+[
+    {
+        "chunk_id":  "e12en000",
+        "also_chunks":  [
+                            "e12en001",
+                            "e12en002",
+                            "e12en003",
+                            "e12en014",
+                            "e12en015",
+                            "e12en016"
+                        ],
+        "cue":  "Polish Mass with French crowd; choir; football vs Saida",
+        "type":  "portrait",
+        "have":  "in-journal photos (Mar-Apr scans)",
+        "candidate_url":  null,
+        "licence":  "family journal",
+        "risk":  "none",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e12en018",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Yugoslavia signs accession to the Axis, 25 Mar",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://encyclopedia.ushmm.org/content/en/photo/signing-of-the-tripartite-pact",
+        "licence":  "USHMM shows Bulgaria 1 Mar, not Yugoslavia; no rights statement; Yugoslav signing NEED-AGENT",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e12en021",
+        "also_chunks":  [
+                            "e12en022",
+                            "e12en023",
+                            "e12en024"
+                        ],
+        "cue":  "Yugoslav coup 27 Mar; King Peter takes power",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\12-News-From-Home\\images\\archival\\yugoslav-coup-demonstrations-pancevo-27mar1941.jpg",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:King_Peter_II_of_Yugoslavia.jpg",
+        "licence":  "Held image: Historical Archive of Pancevo via Wikimedia Serbia, VRT 201811301000 (clear). Peter II portrait licence unverified",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e12en023",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Keren and Harar captured by British",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://www.iwm.org.uk/collections/item/object/205665205",
+        "licence":  "IWM item; terms unverified (IWM non-commercial likely); also AWM 007079 and Commons Category:Battle_of_Keren",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e12en036",
+        "also_chunks":  [
+                            "e12en037"
+                        ],
+        "cue":  "Count Teleki death, 3 Apr",
+        "type":  "portrait",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\12-News-From-Home\\images\\archival\\teleki-portrait-1941-NAC-2-16542.jpg",
+        "candidate_url":  "https://audiovis.nac.gov.pl/",
+        "licence":  "NAC; public domain per manifest.csv row",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e12en038",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Germans take Benghazi; Rommel",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\12-News-From-Home\\images\\archival\\rommel-north-africa-BA-146-1980-024-27A.jpg",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B11231,_Nordafrika,_Truppenparade_in_Tripolis.jpg",
+        "licence":  "Bundesarchiv via Commons; CC BY-SA 3.0 de pattern (held image per manifest); confirm on file page",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e12en045",
+        "also_chunks":  [
+                            "e12en048"
+                        ],
+        "cue":  "Germans attack Yugoslavia and Greece 6-7 Apr; intro clip; Belgrade damage still",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\12-News-From-Home\\clips\\candidates\\ep12_intro_1_nara-wwf-battle-of-russia_1941-04-06_german-invasion-yugoslavia-greece.mp4",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-1005,_Belgrad,_Zerst%C3%B6rungen.jpg",
+        "licence":  "WWF film: US Army, PD as US government work, underlying newsreel material not verified. Belgrade still: Bundesarchiv pattern, confirm date and licence",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e12en045",
+        "also_chunks":  [
+                            "e12en085"
+                        ],
+        "cue":  "Sikorski signs Polish army agreement in Canada; leaves for Washington",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\01-Invasion-and-Flight\\images\\archival\\sikorski-portrait-208-PU-186A-1.jpg",
+        "candidate_url":  "https://collection.ingeniumcanada.org/en/id/45294-2",
+        "licence":  "Held portrait: NARA page says Possibly Restricted - Copyright; Ingenium Halifax photo rights not read",
+        "risk":  "restricted",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e12en046",
+        "also_chunks":  [
+                            "e12en050"
+                        ],
+        "cue":  "Addis Ababa and Massawa taken by British",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://www.iwm.org.uk/collections/item/object/205226270",
+        "licence":  "IWM item; terms unverified; Commons K325 Addis Ababa file also candidate",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e12en042",
+        "also_chunks":  [
+                            "e12en043",
+                            "e12en044"
+                        ],
+        "cue":  "Palm Sunday: Communion; Maj. Wysoczanski briefing",
+        "type":  "portrait",
+        "have":  "in-journal only",
+        "candidate_url":  null,
+        "licence":  "none found for Maj. Wysoczanski",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e12en052",
+        "also_chunks":  [
+                            "e12en053",
+                            "e12en092"
+                        ],
+        "cue":  "Saida ravine with stream and flowers",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT: Saida postcards / Commons Category:Saida_Department",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e12en064",
+        "also_chunks":  [
+                            "e12en090"
+                        ],
+        "cue":  "Soap ration cards; Palmolive",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Tickets_de_rationnement.JPG",
+        "licence":  "Commons file; date and licence unverified",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e12en066",
+        "also_chunks":  [
+                            "e12en070",
+                            "e12en071",
+                            "e12en076",
+                            "e12en086"
+                        ],
+        "cue":  "Easter 13 Apr: blessing of food, eagle and flags; Petain joke",
+        "type":  "portrait",
+        "have":  "in-journal photo: Saida 13 April 1941 Easter blessing",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:P%C3%A9tain_-_Portrait_photographique_1941.jpg",
+        "licence":  "Petain portrait: Commons, licence unverified",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e12en089",
+        "also_chunks":  [
+                            "e12en090"
+                        ],
+        "cue":  "Germans enter Egypt; map of Cyrenaica retreat",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT: West Point Atlas (US Army, PD) or IWM map",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e12en091",
+        "also_chunks":  [
+                            "e12en092",
+                            "e12en096",
+                            "e12en098",
+                            "e12en100",
+                            "e12en107"
+                        ],
+        "cue":  "Concert at Pallace cinema 18 Apr: programme, songs",
+        "type":  "document",
+        "have":  "in-journal: loose Saida concert programme, nb1 scans 85-86 (Images\\_85, _86; confirm it is this concert)",
+        "candidate_url":  null,
+        "licence":  "family journal; sheet music/recordings NEED-AGENT (Polona)",
+        "risk":  "none",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e12en045",
+        "also_chunks":  [
+                            "e12en048",
+                            "e12en085"
+                        ],
+        "cue":  "Balkans campaign; Anzacs sail to Greece (intro #2)",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\12-News-From-Home\\clips\\candidates\\ep12_intro_2_awm_1941-03_anzacs-leave-for-greece.mp4",
+        "candidate_url":  "https://www.awm.gov.au/collection/F01235",
+        "licence":  "AWM F01235, Public Domain Mark; silent",
+        "risk":  "clear",
+        "priority":  2
+    }
+]

@@ -1,0 +1,41 @@
+{
+ "lang": "en",
+ "total": 1372.1126875,
+ "segs": [
+  {
+   "k": 0,
+   "start": 0.0,
+   "end": 275.36,
+   "dur": 275.36,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\02-Winter-Quarters\\audio\\refs\\ep02_en_v6_seg0.wav"
+  },
+  {
+   "k": 1,
+   "start": 275.36,
+   "end": 585.08,
+   "dur": 309.72,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\02-Winter-Quarters\\audio\\refs\\ep02_en_v6_seg1.wav"
+  },
+  {
+   "k": 2,
+   "start": 585.08,
+   "end": 872.32,
+   "dur": 287.24,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\02-Winter-Quarters\\audio\\refs\\ep02_en_v6_seg2.wav"
+  },
+  {
+   "k": 3,
+   "start": 872.32,
+   "end": 1174.88,
+   "dur": 302.56,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\02-Winter-Quarters\\audio\\refs\\ep02_en_v6_seg3.wav"
+  },
+  {
+   "k": 4,
+   "start": 1174.88,
+   "end": 1372.11,
+   "dur": 197.23,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\02-Winter-Quarters\\audio\\refs\\ep02_en_v6_seg4.wav"
+  }
+ ]
+}

@@ -1,0 +1,3106 @@
+{
+ "episode": 3,
+ "lang": "pl",
+ "version": "v1",
+ "generated": "2026-12-07",
+ "total_seconds": 1214.83,
+ "opener": 71.12,
+ "speech_starts": 73.12,
+ "credits_start": 1199.83,
+ "alignment_ratio_original": 0.813,
+ "chunks": [
+  {
+   "id": "e03pl000",
+   "index": 0,
+   "lang": "pl",
+   "paragraph": 0,
+   "audio_start": 0,
+   "audio_end": 9.16,
+   "master_start": 73.12,
+   "master_end": 82.28,
+   "original": "30 I 40 Wtorek Wieczór kpr Francóz zabiera mnie na gorące wino.",
+   "source_pl_approx": "",
+   "spoken": "trzydziestego stycznia tysiąc dziewięćset czterdziestego roku Wtorek. Wieczór kapral Francóz zabiera mnie na gorące wino.",
+   "respellings": [
+    "30 I 40 → trzydziestego stycznia tysiąc dziewięćset czterdziestego roku",
+    "kpr → kapral"
+   ],
+   "heard": "30 stycznia 1940 roku wtorek Wieczór Capral Francos zabiera mnie na gorące wino",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208303,
+   "on_screen": [
+    {
+     "t": 73.12,
+     "state": "avatar → journal transition"
+    },
+    {
+     "t": 75.32,
+     "state": "avatar + journal 19R"
+    },
+    {
+     "t": 79.12,
+     "state": "avatar + journal 19R + title lower-third"
+    }
+   ]
+  },
+  {
+   "id": "e03pl001",
+   "index": 1,
+   "lang": "pl",
+   "paragraph": 1,
+   "audio_start": 10.26,
+   "audio_end": 17.48,
+   "master_start": 83.38,
+   "master_end": 90.6,
+   "original": "31 I 40 Środa Przygotowania do wyjazdu.",
+   "source_pl_approx": "",
+   "spoken": "trzydziestego pierwszego stycznia tysiąc dziewięćset czterdziestego roku Środa. Przygotowania do wyjazdu.",
+   "respellings": [
+    "31 I 40 → trzydziestego pierwszego stycznia tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "31 stycznia 1940 roku środa Przygotowania do wyjazdu",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208001,
+   "on_screen": [
+    {
+     "t": 83.38,
+     "state": "avatar + journal 19R + title lower-third"
+    },
+    {
+     "t": 89.12,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl002",
+   "index": 2,
+   "lang": "pl",
+   "paragraph": 2,
+   "audio_start": 18.58,
+   "audio_end": 34.74,
+   "master_start": 91.7,
+   "master_end": 107.86,
+   "original": "1 luty 1940 r. O godz. 5 obudził mnie kpr. Biliński że mam z nim i p. Wolskim jechać na dworzec w AUGAN z prowiantem, Przed wyjazdem otrzymuję żołd 21 franków.",
+   "source_pl_approx": "",
+   "spoken": "pierwszego lutego tysiąc dziewięćset czterdziestego roku. O godzinie piątej obudził mnie kapral Biliński że mam z nim i panem Wolskim jechać na dworzec w AUGAN z prowiantem, Przed wyjazdem otrzymuję żołd dwadzieścia jeden franków.",
+   "respellings": [
+    "1 luty 1940 r → pierwszego lutego tysiąc dziewięćset czterdziestego roku",
+    "godz 5 → godzinie piątej",
+    "kpr → kapral",
+    "p → panem",
+    "21 → dwadzieścia jeden"
+   ],
+   "heard": "1 lutego 1940 roku. O godzinie 5 obudził mnie Kapral Biliński, że mam z nim i panem Wolskim jechać na dworzec w Ałgan z Prowiantem, przed wyjazdem otrzymuję żołd 21 franków.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208305,
+   "on_screen": [
+    {
+     "t": 91.7,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl003",
+   "index": 3,
+   "lang": "pl",
+   "paragraph": 2,
+   "audio_start": 35.44,
+   "audio_end": 50.83,
+   "master_start": 108.56,
+   "master_end": 123.95,
+   "original": "O godz. 7³⁰ jesteśmy na dworcu w AUGAN. Dworzec zastajemy pusty bo zawiadowca jeden jedyny człowiek który załatwia wszystkie sprawy związane z obsługą stacji poszedł do Cafe. Wreszcie go znajdujemy.",
+   "source_pl_approx": "",
+   "spoken": "O godzinie siódmej trzydzieści jesteśmy na dworcu w AUGAN. Dworzec zastajemy pusty bo zawiadowca jeden jedyny człowiek który załatwia wszystkie sprawy związane z obsługą stacji poszedł do Cafe. Wreszcie go znajdujemy.",
+   "respellings": [
+    "godz 7³⁰ → godzinie siódmej trzydzieści"
+   ],
+   "heard": "O godzinie 7.30 jesteśmy na Dworcu Wałgan. Dworzec Zastajemy Pusty Bozawiadowca jeden jedyny człowiek, który załatwia wszystkie sprawy związane z obsługą stacji poszedł do kafe. Wreszcie go znajdujemy.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208003,
+   "on_screen": [
+    {
+     "t": 108.56,
+     "state": "avatar + journal 19R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl004",
+   "index": 4,
+   "lang": "pl",
+   "paragraph": 2,
+   "audio_start": 51.53,
+   "audio_end": 65.62,
+   "master_start": 124.65,
+   "master_end": 138.74,
+   "original": "Powoli napływają oddziały i o godz. 14⁴⁵ odjeżdża transport przez Guer i Rennes, Turs, Burches, Lyon do stacji Orange. Podróż trwała 38 godzin.",
+   "source_pl_approx": "",
+   "spoken": "Powoli napływają oddziały i o godzinie czternastej czterdzieści pięć odjeżdża transport przez Guer i Rennes, Turs, Burches, Lyon do stacji Orange. Podróż trwała trzydzieści osiem godzin.",
+   "respellings": [
+    "godz 14⁴⁵ → godzinie czternastej czterdzieści pięć",
+    "38 → trzydzieści osiem"
+   ],
+   "heard": "powoli napływają oddziały i o godzinie 14.45 odjeżdża transport przez Gwer i Renne, Tours, Burgess, Lyon do stacji Orange. Podróż trwała 38 godzin.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208307,
+   "on_screen": [
+    {
+     "t": 124.65,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl005",
+   "index": 5,
+   "lang": "pl",
+   "paragraph": 3,
+   "audio_start": 66.72,
+   "audio_end": 71.1,
+   "master_start": 139.84,
+   "master_end": 144.22,
+   "original": "3 II 40 Sobota",
+   "source_pl_approx": "",
+   "spoken": "trzeciego lutego tysiąc dziewięćset czterdziestego roku Sobota.",
+   "respellings": [
+    "3 II 40 → trzeciego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "3 lutego 1940 roku sobota",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208005,
+   "on_screen": [
+    {
+     "t": 139.84,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl006",
+   "index": 6,
+   "lang": "pl",
+   "paragraph": 4,
+   "audio_start": 72.2,
+   "audio_end": 91.41,
+   "master_start": 145.32,
+   "master_end": 164.53,
+   "original": "Wyładowujemy się na dworcu nowe przydziały. Ja jestem przydzielony do Centrum Wyszkolenia Broni Pancernej. Dowódcą jest tu por. Jaroński Józef, szefem st. sier. Sagański Aleksander. Są tu też plut. Świtajewski Albert.",
+   "source_pl_approx": "",
+   "spoken": "Wyładowujemy się na dworcu nowe przydziały. Ja jestem przydzielony do Centrum Wyszkolenia Broni Pancernej. Dowódcą jest tu porucznik Jaroński Józef, szefem starszy sierżant Sagański Aleksander. Są tu też plutonowy Świtajewski Albert.",
+   "respellings": [
+    "por → porucznik",
+    "st sier → starszy sierżant",
+    "plut → plutonowy"
+   ],
+   "heard": "Wyładowujemy się na dworcu nowe przydziały. Ja jestem przydzielony do Centrum Wyszkolenia Broni Pancernej. Dowódcą jest tu porucznik Jaroński Józef, szefem starszy sierżant Sagański Aleksander. Są tu też plutonowy Świtajewski Albert.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208107,
+   "on_screen": [
+    {
+     "t": 145.32,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl007",
+   "index": 7,
+   "lang": "pl",
+   "paragraph": 5,
+   "audio_start": 92.51,
+   "audio_end": 102.1,
+   "master_start": 165.63,
+   "master_end": 175.22,
+   "original": "Zakwaterowano nas w miejscowości Serignan. Same kwatery są już za miastem w wozowniach i stajniach ale dość względnie wyglądają.",
+   "source_pl_approx": "",
+   "spoken": "Zakwaterowano nas w miejscowości Serignan. Same kwatery są już za miastem w wozowniach i stajniach ale dość względnie wyglądają.",
+   "respellings": [],
+   "heard": "zakwaterowano nas w miejscowości Serignan. Same kwatery są już za miastem w wozowniach i stajniach, ale dość względnie wyglądają.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208007,
+   "on_screen": [
+    {
+     "t": 165.63,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl008",
+   "index": 8,
+   "lang": "pl",
+   "paragraph": 6,
+   "audio_start": 103.2,
+   "audio_end": 122.5,
+   "master_start": 176.32,
+   "master_end": 195.62,
+   "original": "Okolica bardzo ładna bo dookoła otaczają nas góry a jeden nawet b. wysoki szczyt jeszcze śniegiem pokryty chociaż w całej okolicy nie widać śniegu a temperatura w południe dochodzi do 20 stopni ciepła. Pola są tu jak żwirowiska tyle na nich leży kamieni i wszędzie tylko widać winnice.",
+   "source_pl_approx": "",
+   "spoken": "Okolica bardzo ładna bo dookoła otaczają nas góry a jeden nawet bardzo wysoki szczyt jeszcze śniegiem pokryty chociaż w całej okolicy nie widać śniegu a temperatura w południe dochodzi do dwudziestu stopni ciepła. Pola są tu jak żwirowiska tyle na nich leży kamieni i wszędzie tylko widać winnice.",
+   "respellings": [
+    "b → bardzo",
+    "20 → dwudziestu"
+   ],
+   "heard": "Okolica bardzo ładna, bo dookoła otaczają nas góry, a jeden nawet bardzo wysoki szczyt jeszcze śniegiem pokryty, chociaż w całej okolicy nie widać śniegu, a temperatura w południe dochodzi do 20 stopni ciepła. Pola są tu jak żwirowiska, tyle na nich leży kamieni i wszędzie tylko widać winnice.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208109,
+   "on_screen": [
+    {
+     "t": 176.32,
+     "state": "avatar + journal 20L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl009",
+   "index": 9,
+   "lang": "pl",
+   "paragraph": 6,
+   "audio_start": 123.2,
+   "audio_end": 128.27,
+   "master_start": 196.32,
+   "master_end": 201.39,
+   "original": "Ja zaraz po przybyciu na miejsce zostaję wyznaczony na podoficera mundurowego.",
+   "source_pl_approx": "",
+   "spoken": "Ja zaraz po przybyciu na miejsce zostaję wyznaczony na podoficera mundurowego.",
+   "respellings": [],
+   "heard": "Ja zaraz po przybyciu na miejsce zostaję wyznaczony na podoficera mundurowego.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208009,
+   "on_screen": [
+    {
+     "t": 196.32,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl010",
+   "index": 10,
+   "lang": "pl",
+   "paragraph": 7,
+   "audio_start": 129.37,
+   "audio_end": 133.72,
+   "master_start": 202.49,
+   "master_end": 206.84,
+   "original": "4 II 40 Sobota",
+   "source_pl_approx": "",
+   "spoken": "czwartego lutego tysiąc dziewięćset czterdziestego roku Niedziela.",
+   "respellings": [
+    "4 II 40 Sobota → czwartego lutego tysiąc dziewięćset czterdziestego roku Niedziela"
+   ],
+   "heard": "4 lutego 1940 roku niedziela.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208010,
+   "on_screen": [
+    {
+     "t": 202.49,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl011",
+   "index": 11,
+   "lang": "pl",
+   "paragraph": 8,
+   "audio_start": 134.82,
+   "audio_end": 148.72,
+   "master_start": 207.94,
+   "master_end": 221.84,
+   "original": "Oddaję magazyn w którym znajduje się 250 koców sierż. Kasprowiczowi a ja zostaję podoficerem kancelaryjnym. Szef funduje obiad w restauracji bo prowianty nie przywieźli.",
+   "source_pl_approx": "",
+   "spoken": "Oddaję magazyn w którym znajduje się dwieście pięćdziesiąt koców sierżantowi Kasprowiczowi a ja zostaję podoficerem kancelaryjnym. Szef funduje obiad w restauracji bo prowianty nie przywieźli.",
+   "respellings": [
+    "250 → dwieście pięćdziesiąt",
+    "sierż → sierżantowi"
+   ],
+   "heard": "Oddaję magazyn, w którym znajduje się 250 koców sierżantowi Kasprowiczowi, a ja zostaję pod oficerem kancelaryjnym. Szef funduje obiad w restauracji, bo prowianty nie przywieźli.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208112,
+   "on_screen": [
+    {
+     "t": 207.94,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl012",
+   "index": 12,
+   "lang": "pl",
+   "paragraph": 9,
+   "audio_start": 149.82,
+   "audio_end": 153.81,
+   "master_start": 222.94,
+   "master_end": 226.93,
+   "original": "5 II 40 Niedziela",
+   "source_pl_approx": "",
+   "spoken": "piątego lutego tysiąc dziewięćset czterdziestego roku Niedziela.",
+   "respellings": [
+    "5 II 40 → piątego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "5 lutego 1940 roku niedziela",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208012,
+   "on_screen": [
+    {
+     "t": 222.94,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl013",
+   "index": 13,
+   "lang": "pl",
+   "paragraph": 10,
+   "audio_start": 154.91,
+   "audio_end": 175.73,
+   "master_start": 228.03,
+   "master_end": 248.85,
+   "original": "Prowiantu nam nie przywieźli i nie mamy co jeść. Świtajewski kupuje boczek chleb cukier herbatę do którego to prowiantu przydał się mój czajnik kupiony w Coetquidan i patelnia. Po południu idę z kpr. Francuzem i strz. z cenzusem Witkowskim na wycieczkę w góry. Widok był cudowny.",
+   "source_pl_approx": "",
+   "spoken": "Prowiantu nam nie przywieźli i nie mamy co jeść. Świtajewski kupuje boczek chleb cukier herbatę do którego to prowiantu przydał się mój czajnik kupiony w Coetquidan i patelnia. Po południu idę z kapralem Francuzem i strzelcem z cenzusem Witkowskim na wycieczkę w góry. Widok był cudowny.",
+   "respellings": [
+    "kpr → kapralem",
+    "strz → strzelcem"
+   ],
+   "heard": "Prowiantu nam nie przywieźli i nie mamy co jeść. Świtajewski kupuje boczek, chleb, cukier, herbatę, do którego to prowiantu przydał się mój czajnik kupiony w Coet, Quidan i Patelnia. Po południu idę z kapralem francuszem i strzelcem z cenzusem witkowskim na wycieczkę w góry. Widok był cudowny.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208013,
+   "on_screen": [
+    {
+     "t": 228.03,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl014",
+   "index": 14,
+   "lang": "pl",
+   "paragraph": 10,
+   "audio_start": 176.43,
+   "audio_end": 179.67,
+   "master_start": 249.55,
+   "master_end": 252.79,
+   "original": "Szczególnie ten wysoki szczyt pięknie wyglądał.",
+   "source_pl_approx": "",
+   "spoken": "Szczególnie ten wysoki szczyt pięknie wyglądał.",
+   "respellings": [],
+   "heard": "Szczególnie ten wysoki szczyt pięknie wyglądał.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208014,
+   "on_screen": [
+    {
+     "t": 249.55,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl015",
+   "index": 15,
+   "lang": "pl",
+   "paragraph": 11,
+   "audio_start": 180.77,
+   "audio_end": 185.09,
+   "master_start": 253.89,
+   "master_end": 258.21,
+   "original": "6 II 40 Wtorek",
+   "source_pl_approx": "",
+   "spoken": "szóstego lutego tysiąc dziewięćset czterdziestego roku Wtorek.",
+   "respellings": [
+    "6 II 40 → szóstego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "6 lutego 1940 roku wtorek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208015,
+   "on_screen": [
+    {
+     "t": 253.89,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl016",
+   "index": 16,
+   "lang": "pl",
+   "paragraph": 12,
+   "audio_start": 186.19,
+   "audio_end": 204.68,
+   "master_start": 259.31,
+   "master_end": 277.8,
+   "original": "Czas zchodzi na robieniu spisów. Wieczór wychodzę na spacer z kpr. Francuzem w czasie przechadzki spotykamy inż. Witkowskiego i p. Gilewskiego. W toku rozmowy powiada p. Witkowski że chodził przed chwilą szukać piwniczki którą w niedzielnej przechadzce po górach znaleźliśmy.",
+   "source_pl_approx": "",
+   "spoken": "Czas zchodzi na robieniu spisów. Wieczór wychodzę na spacer z kapralem Francuzem w czasie przechadzki spotykamy inżyniera Witkowskiego i pana Gilewskiego. W toku rozmowy powiada pan Witkowski że chodził przed chwilą szukać piwniczki którą w niedzielnej przechadzce po górach znaleźliśmy.",
+   "respellings": [
+    "kpr → kapralem",
+    "inż → inżyniera",
+    "p → pana",
+    "p → pan"
+   ],
+   "heard": "Czas schodzi na robieniu spisów. Wieczór wychodzę na spacer z kaprałem francuszem. W czasie przechadzki spotykamy inżyniera Witkowskiego i pana Gilewskiego. W toku rozmowy powiada pan Witkowski, że chodził przed chwilą szukać piwniczki, którą w niedzielnej przechadzce po górach znaleźliśmy.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208016,
+   "on_screen": [
+    {
+     "t": 259.31,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl017",
+   "index": 17,
+   "lang": "pl",
+   "paragraph": 12,
+   "audio_start": 205.38,
+   "audio_end": 225.63,
+   "master_start": 278.5,
+   "master_end": 298.75,
+   "original": "Ja założyłem się z nim o 1 litr wina grzanego że ja znajdę mimo ciemności. Udaliśmy się na poszukiwanie odległej 2 km w górach i w lesie położonej piwnicy. Znalazłem ją wygrywając zakład. Lecz nie było pieniędzy na wino bo inż. Miał 1 fr. 50 cm.",
+   "source_pl_approx": "",
+   "spoken": "Ja założyłem się z nim o jeden litr wina grzanego że ja znajdę mimo ciemności. Udaliśmy się na poszukiwanie odległej dwa kilometry w górach i w lesie położonej piwnicy. Znalazłem ją wygrywając zakład. Lecz nie było pieniędzy na wino bo inżynier Miał jeden frank pięćdziesiąt centymów.",
+   "respellings": [
+    "1 → jeden",
+    "2 km → dwa kilometry",
+    "inż → inżynier",
+    "1 fr 50 cm → jeden frank pięćdziesiąt centymów"
+   ],
+   "heard": "Ja założyłem się z nim o jeden litr wina grzanego, że ja znajdę mimo ciemności. Udaliśmy się na poszukiwanie odległej 2 km w górach i w lesie położonej piwnicy. Znalazłem ją wygrywając zakład. Lecz nie było pieniędzy na wino, bo inżynier miał 1,50 frank.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208017,
+   "on_screen": [
+    {
+     "t": 278.5,
+     "state": "avatar + journal 20R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl018",
+   "index": 18,
+   "lang": "pl",
+   "paragraph": 12,
+   "audio_start": 226.33,
+   "audio_end": 232.05,
+   "master_start": 299.45,
+   "master_end": 305.17,
+   "original": "W drodze powrotnej usiedliśmy przed kafejką gdzie siedział i popijał szef Sagański.",
+   "source_pl_approx": "",
+   "spoken": "W drodze powrotnej usiedliśmy przed kafejką gdzie siedział i popijał szef Sagański.",
+   "respellings": [],
+   "heard": "W drodze powrotnej usiedliśmy przed kafejką, gdzie siedział i popijał szef Sagański.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208018,
+   "on_screen": [
+    {
+     "t": 299.45,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl019",
+   "index": 19,
+   "lang": "pl",
+   "paragraph": 13,
+   "audio_start": 233.15,
+   "audio_end": 246.02,
+   "master_start": 306.27,
+   "master_end": 319.14,
+   "original": "Po pewnym czasie wyszedł i pyta się co my tu robimy. A gdy się dowiedział o zakładzie pożyczył od jednego plutonowego 5 franków i pożyczył mi. Poszło nas 5 na wino które było bardzo dobre.",
+   "source_pl_approx": "",
+   "spoken": "Po pewnym czasie wyszedł i pyta się co my tu robimy. A gdy się dowiedział o zakładzie pożyczył od jednego plutonowego pięć franków i pożyczył mi. Poszło nas pięciu na wino które było bardzo dobre.",
+   "respellings": [
+    "5 → pięć",
+    "5 → pięciu"
+   ],
+   "heard": "Po pewnym czasie wyszedł i pyta się co my tu robimy. A gdy się dowiedział o zakładzie pożyczył od jednego plutonowego 5 franków i pożyczył mi, poczło nas pięciu na wino które było bardzo dobre.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208019,
+   "on_screen": [
+    {
+     "t": 306.27,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl020",
+   "index": 20,
+   "lang": "pl",
+   "paragraph": 14,
+   "audio_start": 247.12,
+   "audio_end": 253.44,
+   "master_start": 320.24,
+   "master_end": 326.56,
+   "original": "7 II 40 Środa Popielec",
+   "source_pl_approx": "",
+   "spoken": "siódmego lutego tysiąc dziewięćset czterdziestego roku Środa. Popielec",
+   "respellings": [
+    "7 II 40 → siódmego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "7 lutego 1940 roku środa Popielec",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208020,
+   "on_screen": [
+    {
+     "t": 320.24,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl021",
+   "index": 21,
+   "lang": "pl",
+   "paragraph": 15,
+   "audio_start": 254.54,
+   "audio_end": 256.68,
+   "master_start": 327.66,
+   "master_end": 329.8,
+   "original": "Rano komp. Poszła do kościoła.",
+   "source_pl_approx": "",
+   "spoken": "Rano kompania poszła do kościoła.",
+   "respellings": [
+    "komp → kompania"
+   ],
+   "heard": "Rano kompania poszła do kościoła.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208021,
+   "on_screen": [
+    {
+     "t": 327.66,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl022",
+   "index": 22,
+   "lang": "pl",
+   "paragraph": 16,
+   "audio_start": 257.78,
+   "audio_end": 263.06,
+   "master_start": 330.9,
+   "master_end": 336.18,
+   "original": "Wieczór rozkazem z baonu przeniesiono mnie do 2-go baonu",
+   "source_pl_approx": "",
+   "spoken": "Wieczór rozkazem z batalionu przeniesiono mnie do drugiego batalionu pierwszej kompanii.",
+   "respellings": [
+    "baonu → batalionu",
+    "2 go baonu → drugiego batalionu pierwszej kompanii"
+   ],
+   "heard": "Wieczór rozkazem z batalionu przeniesiono mnie do drugiego batalionu pierwszej kompanii.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208022,
+   "on_screen": [
+    {
+     "t": 330.9,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl023",
+   "index": 23,
+   "lang": "pl",
+   "paragraph": 17,
+   "audio_start": 264.16,
+   "audio_end": 268.2,
+   "master_start": 337.28,
+   "master_end": 341.32,
+   "original": "1 komp. ¶ 8 II 40 Czwartek",
+   "source_pl_approx": "",
+   "spoken": "ósmego lutego tysiąc dziewięćset czterdziestego roku Czwartek.",
+   "respellings": [
+    "1 komp 8 II 40 → ósmego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "8 lutego 1940 roku czwartek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208023,
+   "on_screen": [
+    {
+     "t": 337.28,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl024",
+   "index": 24,
+   "lang": "pl",
+   "paragraph": 18,
+   "audio_start": 269.3,
+   "audio_end": 284.82,
+   "master_start": 342.42,
+   "master_end": 357.94,
+   "original": "Szef rozmawiał z por. o pozostawieniu mnie w Centr. Wyszk. lecz nic się nie dało zrobić, po obiedzie odchodzimy do S<sup>te</sup> Cecyle do 2131km. Kwaterę dostaję dobrą śpi nas 8 podoficerów.",
+   "source_pl_approx": "",
+   "spoken": "Szef rozmawiał z porucznikiem o pozostawieniu mnie w Centrum Wyszkolenia lecz nic się nie dało zrobić, po obiedzie odchodzimy do Sainte Cecyle do dwóch tysięcy stu trzydziestu jeden kilometrów. Kwaterę dostaję dobrą śpi nas ośmiu podoficerów.",
+   "respellings": [
+    "por → porucznikiem",
+    "Centr Wyszk → Centrum Wyszkolenia",
+    "S sup te sup → Sainte",
+    "2131km → dwóch tysięcy stu trzydziestu jeden kilometrów",
+    "8 → ośmiu"
+   ],
+   "heard": "Sik szef rozmawiał z porucznikiem o pozostawieniu mnie w centrum wyszkolenia, lecz nic się nie dało zrobić, po obiedzie odchodzimy do Sainte-Cesyle do 2131 km. Kwaterę dostaje dobrą śpina z ośmiu podoficerów.",
+   "gate_status": "ok",
+   "gate_why": "manual-accept after retries: LISTEN",
+   "seed": 208529,
+   "on_screen": [
+    {
+     "t": 342.42,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl025",
+   "index": 25,
+   "lang": "pl",
+   "paragraph": 19,
+   "audio_start": 285.92,
+   "audio_end": 290.31,
+   "master_start": 359.04,
+   "master_end": 363.43,
+   "original": "9 II 40 Piątek",
+   "source_pl_approx": "",
+   "spoken": "dziewiątego lutego tysiąc dziewięćset czterdziestego roku Piątek.",
+   "respellings": [
+    "9 II 40 → dziewiątego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "9 lutego 1940 roku piątek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208025,
+   "on_screen": [
+    {
+     "t": 359.04,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl026",
+   "index": 26,
+   "lang": "pl",
+   "paragraph": 20,
+   "audio_start": 291.41,
+   "audio_end": 307.97,
+   "master_start": 364.53,
+   "master_end": 381.09,
+   "original": "Przed południem terenoznawstwo pogadanka, po południu ćwiczenia, wieczór idę po zaległy żołd dostaję za 1 dzień 175 cnt ale nie miałem wydać nic więc dostałem 2 franki. Wieczór idę wcześnie spać.",
+   "source_pl_approx": "",
+   "spoken": "Przed południem terenoznawstwo pogadanka, po południu ćwiczenia, wieczór idę po zaległy żołd dostaję za jeden dzień sto siedemdziesiąt pięć centymów ale nie miałem wydać nic więc dostałem dwa franki. Wieczór idę wcześnie spać.",
+   "respellings": [
+    "1 → jeden",
+    "175 cnt → sto siedemdziesiąt pięć centymów",
+    "2 → dwa"
+   ],
+   "heard": "Przed południem terenoznawstwo pogadanka, po południu ćwiczenia, wieczór idę po zaległy żołd dostaję za jeden dzień 175 centymów ale nie miałem wydać nic więc dostałem 2 franki. Wieczór idę wcześnie spać.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208026,
+   "on_screen": [
+    {
+     "t": 364.53,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl027",
+   "index": 27,
+   "lang": "pl",
+   "paragraph": 21,
+   "audio_start": 309.07,
+   "audio_end": 324.27,
+   "master_start": 382.19,
+   "master_end": 397.39,
+   "original": "10 II 40 Sobota Terenoznawstwo, a po południu wolne na prani i pożądki. Pierwszy raz we Francji biorę się za pranie na które składa się 2 ręczniki 1 husteczka 2 pary skarpet.",
+   "source_pl_approx": "",
+   "spoken": "dziesiątego lutego tysiąc dziewięćset czterdziestego roku Sobota. Terenoznawstwo, a po południu wolne na prani i pożądki. Pierwszy raz we Francji biorę się za pranie na które składa się dwa ręczniki jedna husteczka dwie pary skarpet.",
+   "respellings": [
+    "10 II 40 → dziesiątego lutego tysiąc dziewięćset czterdziestego roku",
+    "2 → dwa",
+    "1 → jedna",
+    "2 → dwie"
+   ],
+   "heard": "10 lutego 1940 roku sobota Terenoznawstwo, a po południu wolne na prani i porządki Pierwszy raz we Francji biorę się za pranie na które składa się dwa ręczniki, jedna chusteczka, dwie pary skarpet",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208027,
+   "on_screen": [
+    {
+     "t": 382.19,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl028",
+   "index": 28,
+   "lang": "pl",
+   "paragraph": 21,
+   "audio_start": 324.97,
+   "audio_end": 330.44,
+   "master_start": 398.09,
+   "master_end": 403.56,
+   "original": "Do tej pory jakoś się składało że ktoś mi uprał bo miałem parę franków teraz kryzys.",
+   "source_pl_approx": "",
+   "spoken": "Do tej pory jakoś się składało że ktoś mi uprał bo miałem parę franków teraz kryzys.",
+   "respellings": [],
+   "heard": "Do tej pory jakoś się składało, że ktoś mi uprał, bo miałem parę franków teraz kryzys.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208028,
+   "on_screen": [
+    {
+     "t": 398.09,
+     "state": "avatar + journal 21L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl029",
+   "index": 29,
+   "lang": "pl",
+   "paragraph": 22,
+   "audio_start": 331.54,
+   "audio_end": 344.66,
+   "master_start": 404.66,
+   "master_end": 417.78,
+   "original": "11 II 40 Niedziela Nabożeństwo żałobne z powodu śmierci jednego z obywateli miasta S<sup>te</sup>Cecile les Vignes i z tego powodu nie śpiewamy w kościele.",
+   "source_pl_approx": "",
+   "spoken": "jedenastego lutego tysiąc dziewięćset czterdziestego roku Niedziela. Nabożeństwo żałobne z powodu śmierci jednego z obywateli miasta Sainte Cecile les Vignes i z tego powodu nie śpiewamy w kościele.",
+   "respellings": [
+    "11 II 40 → jedenastego lutego tysiąc dziewięćset czterdziestego roku",
+    "S sup te sup → Sainte"
+   ],
+   "heard": "11 lutego 1940 roku niedziela nabożeństwo żałobne z powodu śmierci jednego z obywateli miasta Saint Cecilé Les Vignes i z tego powodu nie śpiewamy w kościele",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208130,
+   "on_screen": [
+    {
+     "t": 404.66,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl030",
+   "index": 30,
+   "lang": "pl",
+   "paragraph": 23,
+   "audio_start": 345.76,
+   "audio_end": 362.22,
+   "master_start": 418.88,
+   "master_end": 435.34,
+   "original": "Po południu spotykam kpr. z cenz. Francuza Romana i jego kolegę i idziemy na wino które kosztuje 2 fr 50 cmt litr lecz w lokalu pić go nie wolno, więc pożyczamy szklanek i na ulicy siedząc na kamieniach przy wejściu do sklepu popijamy.",
+   "source_pl_approx": "",
+   "spoken": "Po południu spotykam kaprala z cenzusem Francuza Romana i jego kolegę i idziemy na wino które kosztuje dwa franki pięćdziesiąt centymów litr lecz w lokalu pić go nie wolno, więc pożyczamy szklanek i na ulicy siedząc na kamieniach przy wejściu do sklepu popijamy.",
+   "respellings": [
+    "kpr → kaprala",
+    "cenz → cenzusem",
+    "2 fr 50 cmt → dwa franki pięćdziesiąt centymów"
+   ],
+   "heard": "Po południu spotykam Capralla z cenzusem francusa Romana i jego kolegę i idziemy na wino, które kosztuje 2.50 litr, lecz w lokalu pić go nie wolno, więc pożyczamy szklanek i na ulicy siedząc na kamieniach przy wejściu do sklepu popijamy.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208030,
+   "on_screen": [
+    {
+     "t": 418.88,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl031",
+   "index": 31,
+   "lang": "pl",
+   "paragraph": 23,
+   "audio_start": 362.92,
+   "audio_end": 380.82,
+   "master_start": 436.04,
+   "master_end": 453.94,
+   "original": "O 3³⁰ rozchodzimy się na kolację umawiając spotkanie o 4¹⁵. Po spotkaniu idziemy na spacer do Rochegide a po powrocie do Cafejki na gorące wino z cynamonem i goździkami. Przypominamy sobie wtorkowe wino z pomarańczami w Serignan.",
+   "source_pl_approx": "",
+   "spoken": "O trzeciej trzydzieści rozchodzimy się na kolację umawiając spotkanie o czwartej piętnaście. Po spotkaniu idziemy na spacer do Rochegide a po powrocie do Cafejki na gorące wino z cynamonem i goździkami. Przypominamy sobie wtorkowe wino z pomarańczami w Serignan.",
+   "respellings": [
+    "3³⁰ → trzeciej trzydzieści",
+    "4¹⁵ → czwartej piętnaście"
+   ],
+   "heard": "O 3.30 rozchodzimy się na kolację umawiając spotkanie o 4.15. Po spotkaniu idziemy na spacer do Rossegide, a po powrocie do kafejki na gorące wino z cynamonem i goździkami. Przypominamy sobie wtorkowe wino z pomarańczami w Serignan.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208031,
+   "on_screen": [
+    {
+     "t": 436.04,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl032",
+   "index": 32,
+   "lang": "pl",
+   "paragraph": 24,
+   "audio_start": 381.92,
+   "audio_end": 383.91,
+   "master_start": 455.04,
+   "master_end": 457.03,
+   "original": "12 II Poniedziałek",
+   "source_pl_approx": "",
+   "spoken": "dwunastego lutego Poniedziałek.",
+   "respellings": [
+    "12 II → dwunastego lutego"
+   ],
+   "heard": "12 lutego poniedziałek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208032,
+   "on_screen": [
+    {
+     "t": 455.04,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl033",
+   "index": 33,
+   "lang": "pl",
+   "paragraph": 25,
+   "audio_start": 385.01,
+   "audio_end": 402.75,
+   "master_start": 458.13,
+   "master_end": 475.87,
+   "original": "Mimo deszczowej pogody ćwiczenia, po południu na gimnastyce małe starcie z jednym kapr. miał ppor. zastępca d-cy komp. Podoficerom zawodowym wypłacono 1-szą pensję. Mnie zapisano jako nadterm.",
+   "source_pl_approx": "",
+   "spoken": "Mimo deszczowej pogody ćwiczenia, po południu na gimnastyce małe starcie z jednym kapralem miał podporucznik zastępca dowódcy kompanii. Podoficerom zawodowym wypłacono pierwszą pensję. Mnie zapisano jako nadterminowego.",
+   "respellings": [
+    "kapr → kapralem",
+    "ppor → podporucznik",
+    "d cy komp → dowódcy kompanii",
+    "1 szą → pierwszą",
+    "nadterm → nadterminowego"
+   ],
+   "heard": "Mimo deszczowej pogody ćwiczenia, po południu na gimnastyce małe starcie, z jednym kapralem miał podporucznik zastępca dowódcy kompanii. Pod oficerą zawodowym wypłacono pierwszą pensję. Mnie zapisano jako nadterminowego.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208134,
+   "on_screen": [
+    {
+     "t": 458.13,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl034",
+   "index": 34,
+   "lang": "pl",
+   "paragraph": 26,
+   "audio_start": 403.85,
+   "audio_end": 406.22,
+   "master_start": 476.97,
+   "master_end": 479.34,
+   "original": "13 II Wtorek",
+   "source_pl_approx": "",
+   "spoken": "trzynastego lutego Wtorek.",
+   "respellings": [
+    "13 II → trzynastego lutego"
+   ],
+   "heard": "13 lutego wtorek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208438,
+   "on_screen": [
+    {
+     "t": 476.97,
+     "state": "avatar + journal 21R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl035",
+   "index": 35,
+   "lang": "pl",
+   "paragraph": 27,
+   "audio_start": 407.32,
+   "audio_end": 426.8,
+   "master_start": 480.44,
+   "master_end": 499.92,
+   "original": "Pogoda zmieniła się w ciągu nocy. Silny wiatr i mróz do 5 stopni. Mimo to idziemy na ćwiczenia lecz d-ca Baonu wrócił nas z drogi. Otrzymałem list od Irenki C. Od kilku dni listy są kontrolowane przez d-ców komp.",
+   "source_pl_approx": "",
+   "spoken": "Pogoda zmieniła się w ciągu nocy. Silny wiatr i mróz do pięciu stopni. Mimo to idziemy na ćwiczenia lecz dowódca Batalionu wrócił nas z drogi. Otrzymałem list od Irenki C. Od kilku dni listy są kontrolowane przez dowódców kompanii.",
+   "respellings": [
+    "5 → pięciu",
+    "d ca Baonu → dowódca Batalionu",
+    "d ców komp → dowódców kompanii"
+   ],
+   "heard": "Pogoda zmieniła się w ciągu nocy. Silny wiatr i mróz do 5 stopni. Mimo to idziemy na ćwiczenia, lecz dowódca batalionu wrócił nas z drogi. Otrzymałem list od Irenki C. Od kilku dni listy są kontrolowane przez dowódców kompanii.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208035,
+   "on_screen": [
+    {
+     "t": 480.44,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl036",
+   "index": 36,
+   "lang": "pl",
+   "paragraph": 27,
+   "audio_start": 427.5,
+   "audio_end": 432.89,
+   "master_start": 500.62,
+   "master_end": 506.01,
+   "original": "D-cy Komp. zwracają uwagę na pisanie listów i mają świętą rację.",
+   "source_pl_approx": "",
+   "spoken": "Dowódcy Kompanii zwracają uwagę na pisanie listów i mają świętą rację.",
+   "respellings": [
+    "D cy Komp → Dowódcy Kompanii"
+   ],
+   "heard": "Dowódcy kompani zwracają uwagę na pisanie listów i mają świętą rację.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208036,
+   "on_screen": [
+    {
+     "t": 500.62,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl037",
+   "index": 37,
+   "lang": "pl",
+   "paragraph": 28,
+   "audio_start": 433.99,
+   "audio_end": 438.88,
+   "master_start": 507.11,
+   "master_end": 512.0,
+   "original": "14 II 40 Środa",
+   "source_pl_approx": "",
+   "spoken": "czternastego lutego tysiąc dziewięćset czterdziestego roku Środa.",
+   "respellings": [
+    "14 II 40 → czternastego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "14 lutego 1940 roku środa",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208037,
+   "on_screen": [
+    {
+     "t": 507.11,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl038",
+   "index": 38,
+   "lang": "pl",
+   "paragraph": 29,
+   "audio_start": 439.98,
+   "audio_end": 447.69,
+   "master_start": 513.1,
+   "master_end": 520.81,
+   "original": "Pogoda nic się nie zmieniła. Ja z sierż. Gburem i jednym st. strz. mam służbę rontu.",
+   "source_pl_approx": "",
+   "spoken": "Pogoda nic się nie zmieniła. Ja z sierżantem Gburem i jednym starszym strzelcem mam służbę rontu.",
+   "respellings": [
+    "sierż → sierżantem",
+    "st strz → starszym strzelcem"
+   ],
+   "heard": "Pogoda nic się nie zmieniła. Ja z sierżantem Gburem i jednym starszym strzelcem mam służbę rądu.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208038,
+   "on_screen": [
+    {
+     "t": 513.1,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl039",
+   "index": 39,
+   "lang": "pl",
+   "paragraph": 30,
+   "audio_start": 448.79,
+   "audio_end": 453.0,
+   "master_start": 521.91,
+   "master_end": 526.12,
+   "original": "15 II 40 Czwartek",
+   "source_pl_approx": "",
+   "spoken": "piętnastego lutego tysiąc dziewięćset czterdziestego roku Czwartek.",
+   "respellings": [
+    "15 II 40 → piętnastego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "15 lutego 1940 roku czwartek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208039,
+   "on_screen": [
+    {
+     "t": 521.91,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl040",
+   "index": 40,
+   "lang": "pl",
+   "paragraph": 31,
+   "audio_start": 454.1,
+   "audio_end": 462.38,
+   "master_start": 527.22,
+   "master_end": 535.5,
+   "original": "Pogoda bez zmian, przed południem spoczywam po roncie i robię pranie chusteczek. Po południu nauka śpiewu.",
+   "source_pl_approx": "",
+   "spoken": "Pogoda bez zmian, przed południem spoczywam po roncie i robię pranie chusteczek. Po południu nauka śpiewu.",
+   "respellings": [],
+   "heard": "Pogoda bez zmian, przed południem spoczywam po rońcie i robię pranie chusteczek. Po południu nauka śpiewu.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208141,
+   "on_screen": [
+    {
+     "t": 527.22,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl041",
+   "index": 41,
+   "lang": "pl",
+   "paragraph": 32,
+   "audio_start": 463.48,
+   "audio_end": 467.73,
+   "master_start": 536.6,
+   "master_end": 540.85,
+   "original": "16 II 40 Piątek",
+   "source_pl_approx": "",
+   "spoken": "szesnastego lutego tysiąc dziewięćset czterdziestego roku Piątek.",
+   "respellings": [
+    "16 II 40 → szesnastego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "16 lutego 1940 roku piątek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208142,
+   "on_screen": [
+    {
+     "t": 536.6,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl042",
+   "index": 42,
+   "lang": "pl",
+   "paragraph": 33,
+   "audio_start": 468.83,
+   "audio_end": 471.17,
+   "master_start": 541.95,
+   "master_end": 544.29,
+   "original": "Pranie 2 koszul i 2 kaleson.",
+   "source_pl_approx": "",
+   "spoken": "Pranie dwóch koszul i dwóch kaleson.",
+   "respellings": [
+    "2 → dwóch",
+    "2 → dwóch"
+   ],
+   "heard": "Pranie dwóch koszul i dwóch kaleson.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208042,
+   "on_screen": [
+    {
+     "t": 541.95,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl043",
+   "index": 43,
+   "lang": "pl",
+   "paragraph": 34,
+   "audio_start": 472.27,
+   "audio_end": 477.72,
+   "master_start": 545.39,
+   "master_end": 550.84,
+   "original": "17 II 40 Sobota",
+   "source_pl_approx": "",
+   "spoken": "siedemnastego lutego tysiąc dziewięćset czterdziestego roku Sobota.",
+   "respellings": [
+    "17 II 40 → siedemnastego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "17 lutego 1940 roku sobota",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208043,
+   "on_screen": [
+    {
+     "t": 545.39,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl044",
+   "index": 44,
+   "lang": "pl",
+   "paragraph": 35,
+   "audio_start": 478.82,
+   "audio_end": 498.86,
+   "master_start": 551.94,
+   "master_end": 571.98,
+   "original": "Dostaję list od Grześkowiaka Czesława, donosi że został mianowany kpr. Otrzymuję przekaz na paczkę od Irenki C. Poszedłem po nią do Serignan ale okazało się że trzeba po nią iść do Orange więc powróciłem bo do Orange nie wolno chodzić z powodu epidemii zapalenia opon muzgowych.",
+   "source_pl_approx": "",
+   "spoken": "Dostaję list od Grześkowiaka Czesława, donosi że został mianowany kapralem. Otrzymuję przekaz na paczkę od Irenki C. Poszedłem po nią do Serignan ale okazało się że trzeba po nią iść do Orange więc powróciłem bo do Orange nie wolno chodzić z powodu epidemii zapalenia opon muzgowych.",
+   "respellings": [
+    "kpr → kapralem"
+   ],
+   "heard": "Dostaje list od Grześkowiaka Czesława. Donosi, że został mianowany kapralem. Otrzymuje przekaz na paczkę od Irenki C. Poszedłem po nią do Serignan, ale okazało się, że trzeba po nią iść do Oranż, więc powróciłem, bo do Oranż nie wolno chodzić z powodu epidemii zapalenia opon mózgowych.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208044,
+   "on_screen": [
+    {
+     "t": 551.94,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl045",
+   "index": 45,
+   "lang": "pl",
+   "paragraph": 35,
+   "audio_start": 499.56,
+   "audio_end": 509.0,
+   "master_start": 572.68,
+   "master_end": 582.12,
+   "original": "Oddałem ten przekaz w restauracji naprzeciwko przystanku autobusowego ażeby ją szofer przywiózł. Ma być w poniedziałek po południu.",
+   "source_pl_approx": "",
+   "spoken": "Oddałem ten przekaz w restauracji naprzeciwko przystanku autobusowego ażeby ją szofer przywiózł. Ma być w poniedziałek po południu.",
+   "respellings": [],
+   "heard": "Oddałem ten przekaz w restauracji naprzeciwko przystanku autobusowego, ażeby ją szofer przywiózł. Ma być w poniedziałek po południu.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208045,
+   "on_screen": [
+    {
+     "t": 572.68,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl046",
+   "index": 46,
+   "lang": "pl",
+   "paragraph": 36,
+   "audio_start": 510.1,
+   "audio_end": 514.21,
+   "master_start": 583.22,
+   "master_end": 587.33,
+   "original": "18 II 40 Niedziela",
+   "source_pl_approx": "",
+   "spoken": "osiemnastego lutego tysiąc dziewięćset czterdziestego roku Niedziela.",
+   "respellings": [
+    "18 II 40 → osiemnastego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "18 lutego 1904 40 roku niedziela",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208046,
+   "on_screen": [
+    {
+     "t": 583.22,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl047",
+   "index": 47,
+   "lang": "pl",
+   "paragraph": 37,
+   "audio_start": 515.31,
+   "audio_end": 526.57,
+   "master_start": 588.43,
+   "master_end": 599.69,
+   "original": "W kościele na mszy spotkałem plut. Świtajewskiego i on mi powiedział że st. sier. Sagański jeździ z pułk. Dworakiem. Do południa prasuję bieliznę.",
+   "source_pl_approx": "",
+   "spoken": "W kościele na mszy spotkałem plutonowego Świtajewskiego i on mi powiedział że starszy sierżant Sagański jeździ z pułkownikiem Dworakiem. Do południa prasuję bieliznę.",
+   "respellings": [
+    "plut → plutonowego",
+    "st sier → starszy sierżant",
+    "pułk → pułkownikiem"
+   ],
+   "heard": "W kościele na mszy spotkałem plutonowego Świtajewskiego i on mi powiedział, że starszy sierżant Sagański jeździ z pułkownikiem Dworakiem. Do południa prasuje bieliznę.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208047,
+   "on_screen": [
+    {
+     "t": 588.43,
+     "state": "avatar + journal 22L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl048",
+   "index": 48,
+   "lang": "pl",
+   "paragraph": 38,
+   "audio_start": 527.67,
+   "audio_end": 532.38,
+   "master_start": 600.79,
+   "master_end": 605.5,
+   "original": "19 II 40 Poniedziałek",
+   "source_pl_approx": "",
+   "spoken": "dziewiętnastego lutego tysiąc dziewięćset czterdziestego roku Poniedziałek.",
+   "respellings": [
+    "19 II 40 → dziewiętnastego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "19 lutego 1940 roku poniedziałek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208048,
+   "on_screen": [
+    {
+     "t": 600.79,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl049",
+   "index": 49,
+   "lang": "pl",
+   "paragraph": 39,
+   "audio_start": 533.48,
+   "audio_end": 535.54,
+   "master_start": 606.6,
+   "master_end": 608.66,
+   "original": "Nic ważnego do zanotowania.",
+   "source_pl_approx": "",
+   "spoken": "Nic ważnego do zanotowania.",
+   "respellings": [],
+   "heard": "Nic ważnego do zanotowania.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208251,
+   "on_screen": [
+    {
+     "t": 606.6,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl050",
+   "index": 50,
+   "lang": "pl",
+   "paragraph": 40,
+   "audio_start": 536.64,
+   "audio_end": 540.69,
+   "master_start": 609.76,
+   "master_end": 613.81,
+   "original": "20 II 40 Wtorek",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego lutego tysiąc dziewięćset czterdziestego roku Wtorek.",
+   "respellings": [
+    "20 II 40 → dwudziestego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "20 lutego 1940 roku wtorek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208050,
+   "on_screen": [
+    {
+     "t": 609.76,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl051",
+   "index": 51,
+   "lang": "pl",
+   "paragraph": 41,
+   "audio_start": 541.79,
+   "audio_end": 560.58,
+   "master_start": 614.91,
+   "master_end": 633.7,
+   "original": "Zostaje wyjaśniona sprawa mej weryfikacji i pobieram pensję w sumie 262 franki. Przy pobieraniu pensji spotykam st. sierż. Sagańskiego który mi oddał 15 franków za czajnik pozostawiony jemu w Serignan. Wieczorem oblewamy pensję koniakiem.",
+   "source_pl_approx": "",
+   "spoken": "Zostaje wyjaśniona sprawa mej weryfikacji i pobieram pensję w sumie dwieście sześćdziesiąt dwa franki. Przy pobieraniu pensji spotykam starszego sierżanta Sagańskiego który mi oddał piętnaście franków za czajnik pozostawiony jemu w Serignan. Wieczorem oblewamy pensję koniakiem.",
+   "respellings": [
+    "262 → dwieście sześćdziesiąt dwa",
+    "st sierż → starszego sierżanta",
+    "15 → piętnaście"
+   ],
+   "heard": "Zostaje wyjaśniona sprawa mej weryfikacji i pobieram pensje w sumie 262 franki. Przy pobieraniu pensji spotykam starszego sierżanta Sagańskiego, który mi oddał 15 franków za czajnik pozostawiony jemu w serii Gnan. Wieczorem oblewamy pensje koniakiem.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208051,
+   "on_screen": [
+    {
+     "t": 614.91,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl052",
+   "index": 52,
+   "lang": "pl",
+   "paragraph": 42,
+   "audio_start": 561.68,
+   "audio_end": 566.37,
+   "master_start": 634.8,
+   "master_end": 639.49,
+   "original": "21 II 40 Środa",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego pierwszego lutego tysiąc dziewięćset czterdziestego roku Środa.",
+   "respellings": [
+    "21 II 40 → dwudziestego pierwszego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "21 lutego 1940 roku środa",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208052,
+   "on_screen": [
+    {
+     "t": 634.8,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl053",
+   "index": 53,
+   "lang": "pl",
+   "paragraph": 43,
+   "audio_start": 567.47,
+   "audio_end": 573.51,
+   "master_start": 640.59,
+   "master_end": 646.63,
+   "original": "Odsyłam por. Łowczowskiemu 50 franków a wieczorem piszę do por. ¶ 10",
+   "source_pl_approx": "",
+   "spoken": "Odsyłam porucznikowi Łowczowskiemu pięćdziesiąt franków a wieczorem piszę do porucznika",
+   "respellings": [
+    "por → porucznikowi",
+    "50 → pięćdziesiąt",
+    "por 10 → porucznika"
+   ],
+   "heard": "Odsyłam porucznikowi Łowczowskiemu 50 franków, a wieczorem piszę do porucznika.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208053,
+   "on_screen": [
+    {
+     "t": 640.59,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl054",
+   "index": 54,
+   "lang": "pl",
+   "paragraph": 44,
+   "audio_start": 574.61,
+   "audio_end": 578.17,
+   "master_start": 647.73,
+   "master_end": 651.29,
+   "original": "Łowczowskiego list i do Grześkowiaka i Irenki C.",
+   "source_pl_approx": "",
+   "spoken": "Łowczowskiego list i do Grześkowiaka i Irenki C.",
+   "respellings": [],
+   "heard": "Łowczowskiego list i do Grześkowiaka i Irenki C",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208054,
+   "on_screen": [
+    {
+     "t": 647.73,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl055",
+   "index": 55,
+   "lang": "pl",
+   "paragraph": 45,
+   "audio_start": 579.27,
+   "audio_end": 589.83,
+   "master_start": 652.39,
+   "master_end": 662.95,
+   "original": "Pogoda jest wczoraj i dziś bardzo ładna i jest ciepło. Pożyczyłem kpr. Sułkowi 30 franków bo jedzie na urlop a nie ma na nic forsy.",
+   "source_pl_approx": "",
+   "spoken": "Pogoda jest wczoraj i dziś bardzo ładna i jest ciepło. Pożyczyłem kaprałowi Sułkowi trzydzieści franków bo jedzie na urlop a nie ma na nic forsy.",
+   "respellings": [
+    "kpr → kaprałowi",
+    "30 → trzydzieści"
+   ],
+   "heard": "Pogoda jest wczoraj i dziś bardzo ładna i jest ciepło. Pożyczyłem kaprałowi Sułkowi 30 franków, bo jedzie na urlop, a nie ma na nic forsy.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208055,
+   "on_screen": [
+    {
+     "t": 652.39,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl056",
+   "index": 56,
+   "lang": "pl",
+   "paragraph": 46,
+   "audio_start": 590.93,
+   "audio_end": 595.8,
+   "master_start": 664.05,
+   "master_end": 668.92,
+   "original": "22 II 40 Czwartek",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego drugiego lutego tysiąc dziewięćset czterdziestego roku Czwartek.",
+   "respellings": [
+    "22 II 40 → dwudziestego drugiego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "22 lutego 1940 roku czwartek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208056,
+   "on_screen": [
+    {
+     "t": 664.05,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl057",
+   "index": 57,
+   "lang": "pl",
+   "paragraph": 47,
+   "audio_start": 596.9,
+   "audio_end": 615.45,
+   "master_start": 670.02,
+   "master_end": 688.57,
+   "original": "Wieczór poszedłem do plut. Świtajewskiego lecz go nie zastałem bo wyjechał na urlop. Następnie poszedłem do kina gdzie grali film z Martą Egert, w Polsce zdaje się był wyświetlany pod tytułem „Słowik z Wiednia\" i jeszcze do tego bardzo głupia komedia francuzka i dodatek P.",
+   "source_pl_approx": "",
+   "spoken": "Wieczór poszedłem do plutonowego Świtajewskiego lecz go nie zastałem bo wyjechał na urlop. Następnie poszedłem do kina gdzie grali film z Martą Egert, w Polsce zdaje się był wyświetlany pod tytułem „Słowik z Wiednia\" i jeszcze do tego bardzo głupia komedia francuzka i dodatek PAT",
+   "respellings": [
+    "plut → plutonowego",
+    "P → PAT"
+   ],
+   "heard": "Wieczór poszedłem do plutonowego Świtajewskiego, lecz go nie zastałem, bo wyjechał na urlop. Następnie poszedłem do kina, gdzie grali film z Martą Egerth, w Polsce zdaje się był wyświetlany pod tytułem Słowik z Wiednia, i jeszcze do tego bardzo głupia komedia francuska i dodatek pa.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208057,
+   "on_screen": [
+    {
+     "t": 670.02,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl058",
+   "index": 58,
+   "lang": "pl",
+   "paragraph": 48,
+   "audio_start": 616.55,
+   "audio_end": 621.24,
+   "master_start": 689.67,
+   "master_end": 694.36,
+   "original": "A.T. ¶ 23 II 40 Piątek",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego trzeciego lutego tysiąc dziewięćset czterdziestego roku Piątek.",
+   "respellings": [
+    "A T 23 II 40 → dwudziestego trzeciego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "23 lutego 1940 roku piątek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208058,
+   "on_screen": [
+    {
+     "t": 689.67,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl059",
+   "index": 59,
+   "lang": "pl",
+   "paragraph": 49,
+   "audio_start": 622.34,
+   "audio_end": 626.49,
+   "master_start": 695.46,
+   "master_end": 699.61,
+   "original": "Kupuję sobie latarkę kieszonkową płacąc 18 frank.",
+   "source_pl_approx": "",
+   "spoken": "Kupuję sobie latarkę kieszonkową płacąc osiemnaście frank.",
+   "respellings": [
+    "18 → osiemnaście"
+   ],
+   "heard": "Kupuję sobie latarkę kieszonkową płacąc 18 frank.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208059,
+   "on_screen": [
+    {
+     "t": 695.46,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl060",
+   "index": 60,
+   "lang": "pl",
+   "paragraph": 50,
+   "audio_start": 627.59,
+   "audio_end": 632.65,
+   "master_start": 700.71,
+   "master_end": 705.77,
+   "original": "24 II 40 Sobota",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego czwartego lutego tysiąc dziewięćset czterdziestego roku Sobota.",
+   "respellings": [
+    "24 II 40 → dwudziestego czwartego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "24 lutego 1940 roku sobota",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208060,
+   "on_screen": [
+    {
+     "t": 700.71,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl061",
+   "index": 61,
+   "lang": "pl",
+   "paragraph": 51,
+   "audio_start": 633.75,
+   "audio_end": 651.49,
+   "master_start": 706.87,
+   "master_end": 724.61,
+   "original": "O godz. 13 mamy odjechać do Serignan lub Orange ażeby się wykąpać lecz spaźniamy się i autobus odjeżdża nam z przed nosa. Idziemy pieszo a w drodze robimu „Auto Stop\" i jeden samochód zabrał trzech którzy mieli i naszą bieliznę a ja z kpr. Dierzykiem idziemy pieszo.",
+   "source_pl_approx": "",
+   "spoken": "O godzinie trzynastej mamy odjechać do Serignan lub Orange ażeby się wykąpać lecz spaźniamy się i autobus odjeżdża nam z przed nosa. Idziemy pieszo a w drodze robimu „Auto Stop\" i jeden samochód zabrał trzech którzy mieli i naszą bieliznę a ja z kapralem Dierzykiem idziemy pieszo.",
+   "respellings": [
+    "godz 13 → godzinie trzynastej",
+    "kpr → kapralem"
+   ],
+   "heard": "O godzinie 13 mamy odjechać do serii Gnan lub Orange a żeby się wykąpać lecz spaźniamy się i autobus odjeżdża nam z przed nosa. Idziemy pieszo a w drodze robi mu auto stop i jeden samochód zabrał trzech, którzy mieli i naszą bieliznę a ja z kapralem Dierzykiem idziemy pieszo.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208061,
+   "on_screen": [
+    {
+     "t": 706.87,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl062",
+   "index": 62,
+   "lang": "pl",
+   "paragraph": 51,
+   "audio_start": 652.19,
+   "audio_end": 655.54,
+   "master_start": 725.31,
+   "master_end": 728.66,
+   "original": "Pierwszy raz w tym roku zobaczyłem kwitnące drzewo.",
+   "source_pl_approx": "",
+   "spoken": "Pierwszy raz w tym roku zobaczyłem kwitnące drzewo.",
+   "respellings": [],
+   "heard": "Pierwszy raz w tym roku zobaczyłem kwitnące drzewo.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208062,
+   "on_screen": [
+    {
+     "t": 725.31,
+     "state": "avatar + journal 22R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl063",
+   "index": 63,
+   "lang": "pl",
+   "paragraph": 52,
+   "audio_start": 656.64,
+   "audio_end": 669.08,
+   "master_start": 729.76,
+   "master_end": 742.2,
+   "original": "W Serignan ja się wykąpałem pod prysznicem a kpr. Dierzyk pojechał do Oranże bo nie chciał się kąpać i puźniej zakładam tą samą bieliznę a jego i moją bieliznę mieli ci co pojechali do Orange.",
+   "source_pl_approx": "",
+   "spoken": "W Serignan ja się wykąpałem pod prysznicem a kapral Dierzyk pojechał do Oranże bo nie chciał się kąpać i puźniej zakładam tą samą bieliznę a jego i moją bieliznę mieli ci co pojechali do Orange.",
+   "respellings": [
+    "kpr → kapral"
+   ],
+   "heard": "W Serignan ja się wykąpałem pod prysznicem, a kapral Dierzyk pojechał do Oranże, bo nie chciał się kąpać i później zakładam tą samą bieliznę, a jego i moją bieliznę mieli ci co pojechali do Oranż.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208063,
+   "on_screen": [
+    {
+     "t": 729.76,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl064",
+   "index": 64,
+   "lang": "pl",
+   "paragraph": 53,
+   "audio_start": 670.18,
+   "audio_end": 682.06,
+   "master_start": 743.3,
+   "master_end": 755.18,
+   "original": "W drodze powrotnej mając za towarzysza jednego z kpr z mojej kompanii robimy Auto Stop. W zatrzymanym samochodzie jechał nasz podpor. i zabrał nas do S­te Cecile.",
+   "source_pl_approx": "",
+   "spoken": "W drodze powrotnej mając za towarzysza jednego z kaprali z mojej kompanii robimy Auto Stop. W zatrzymanym samochodzie jechał nasz podporucznik i zabrał nas do Sainte Cecile.",
+   "respellings": [
+    "kpr → kaprali",
+    "podpor → podporucznik",
+    "S te → Sainte"
+   ],
+   "heard": "W drodze powrotnej mając za towarzysza jednego z kaprali z mojej kompanii robimy autostop. W zatrzymanym samochodzie jechał nasz podporucznik i zabrał nas do Sainte-Sessile.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208064,
+   "on_screen": [
+    {
+     "t": 743.3,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl065",
+   "index": 65,
+   "lang": "pl",
+   "paragraph": 54,
+   "audio_start": 683.16,
+   "audio_end": 685.83,
+   "master_start": 756.28,
+   "master_end": 758.95,
+   "original": "Otrzymałem list od Walczaka i Milera.",
+   "source_pl_approx": "",
+   "spoken": "Otrzymałem list od Walczaka i Milera.",
+   "respellings": [],
+   "heard": "Otrzymałem list od Walczaka i Millera.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208065,
+   "on_screen": [
+    {
+     "t": 756.28,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl066",
+   "index": 66,
+   "lang": "pl",
+   "paragraph": 55,
+   "audio_start": 686.93,
+   "audio_end": 691.83,
+   "master_start": 760.05,
+   "master_end": 764.95,
+   "original": "Niedziela 25 II 40",
+   "source_pl_approx": "",
+   "spoken": "Niedziela dwudziestego piątego lutego tysiąc dziewięćset czterdziestego roku",
+   "respellings": [
+    "25 II 40 → dwudziestego piątego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "Niedziela 25 lutego 1940 roku",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208066,
+   "on_screen": [
+    {
+     "t": 760.05,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl067",
+   "index": 67,
+   "lang": "pl",
+   "paragraph": 56,
+   "audio_start": 692.93,
+   "audio_end": 711.22,
+   "master_start": 766.05,
+   "master_end": 784.34,
+   "original": "Po nabożeństwie na którym ks. proboszcz (francuz i po polsku nie umie) zaintonował Boże coś Polskę. Przegrałem w karty z p. sier. Gburem 6 franków. O godz. 14 idziemy na wycieczkę w góry i kpr. Francuzem Romanem i kpr. Świątkowskim Tadeuszem.",
+   "source_pl_approx": "",
+   "spoken": "Po nabożeństwie na którym ksiądz proboszcz (francuz i po polsku nie umie) zaintonował Boże coś Polskę. Przegrałem w karty z panem sierżantem Gburem sześć franków. O godzinie czternastej idziemy na wycieczkę w góry i kapralem Francuzem Romanem i kapralem Świątkowskim Tadeuszem.",
+   "respellings": [
+    "ks → ksiądz",
+    "p sier → panem sierżantem",
+    "6 → sześć",
+    "godz 14 → godzinie czternastej",
+    "kpr → kapralem",
+    "kpr → kapralem"
+   ],
+   "heard": "Po nabożeństwie na którym ksiądz proboszcz Francji po polsku nie umie zaintonował Boże coś Polskę. Przegrałem w karty z panem sierżantem Gburem 6 franków. O godzinie 14 idziemy na wycieczkę w góry i kapralem francuszem Romanem i kapralem świątkowskim Tadeuszem.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208168,
+   "on_screen": [
+    {
+     "t": 766.05,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl068",
+   "index": 68,
+   "lang": "pl",
+   "paragraph": 56,
+   "audio_start": 711.92,
+   "audio_end": 726.08,
+   "master_start": 785.04,
+   "master_end": 799.2,
+   "original": "Szliśmy przeszło 3 godziny w jedną stronę. W miejscowości Gigondes zatrzymaliśmy się celem kupna wina. Restaurator gdy się dowiedział że jesteśmy Polakami nie chciał od nas zapłaty za 2 litry wina.",
+   "source_pl_approx": "",
+   "spoken": "Szliśmy przeszło trzy godziny w jedną stronę. W miejscowości Gigondas zatrzymaliśmy się celem kupna wina. Restaurator gdy się dowiedział że jesteśmy Polakami nie chciał od nas zapłaty za dwa litry wina.",
+   "respellings": [
+    "3 → trzy",
+    "Gigondes → Gigondas",
+    "2 → dwa"
+   ],
+   "heard": "Szliśmy przeszło 3 godziny w jedną stronę. W miejscowości Gigondas zatrzymaliśmy się celem kupna wina. Restaurator gdy się dowiedział, że jesteśmy Polakami nie chciał od nas zapłaty za 2 litry wina.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208169,
+   "on_screen": [
+    {
+     "t": 785.04,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl069",
+   "index": 69,
+   "lang": "pl",
+   "paragraph": 56,
+   "audio_start": 726.78,
+   "audio_end": 750.74,
+   "master_start": 799.9,
+   "master_end": 823.86,
+   "original": "Na szczycie skał ustawiliśmy kopiec z kamieni z kartką zaopatrzoną w odpowiedni napis i schowaną w starą moją podkówkę (portmonetkę). Następnie odśpiewaliśmy hymn narodowy i hajda w dół. Po drogę znów odwiedzamy wspomnianą wyżej Cafejkę, zjadamy kolację składającą się z omletu 2 litrów wina, kartofli przypiekanych, sera i kompotu z gruszek.",
+   "source_pl_approx": "",
+   "spoken": "Na szczycie skał ustawiliśmy kopiec z kamieni z kartką zaopatrzoną w odpowiedni napis i schowaną w starą moją podkówkę (portmonetkę). Następnie odśpiewaliśmy hymn narodowy i hajda w dół. Po drogę znów odwiedzamy wspomnianą wyżej Cafejkę, zjadamy kolację składającą się z omletu dwóch litrów wina, kartofli przypiekanych, sera i kompotu z gruszek.",
+   "respellings": [
+    "2 → dwóch"
+   ],
+   "heard": "Na szczycie skału ustawiliśmy kopiec z kamieni z kartką zaopatrzoną w odpowiedni napis i schowaną w starą moją podkówkę, następnie odśpiewaliśmy hymn narodowy i hajda w dół. Po drogę znów odwiedzamy wspomnianą wyżej kafejkę, zjadamy kolację składającą się z omletu 2 litrów wina, kartofli przypiekanych, sera i kompotu z gruszek.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208170,
+   "on_screen": [
+    {
+     "t": 799.9,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl070",
+   "index": 70,
+   "lang": "pl",
+   "paragraph": 56,
+   "audio_start": 751.44,
+   "audio_end": 768.01,
+   "master_start": 824.56,
+   "master_end": 841.13,
+   "original": "W lokalu znajdowało się jeszcze 3 oficerów lotnictwa Francuskiego i 6 szeregowych tej samej formacji. Córki właściciela restauracji bardzo ładne i sympatyczne dziewczynki tak się nami zajęły że uważam ten wieczór za jeden najmilszy w życiu.",
+   "source_pl_approx": "",
+   "spoken": "W lokalu znajdowało się jeszcze trzech oficerów lotnictwa Francuskiego i sześciu szeregowych tej samej formacji. Córki właściciela restauracji bardzo ładne i sympatyczne dziewczynki tak się nami zajęły że uważam ten wieczór za jeden najmilszy w życiu.",
+   "respellings": [
+    "3 → trzech",
+    "6 → sześciu"
+   ],
+   "heard": "W lokalu znajdowało się jeszcze trzech oficerów lotnictwa francuskiego i sześciuszeregowych tej samej formacji. Córki właściciela restauracji bardzo ładne i sympatyczne dziewczynki tak się nami zajęły, że uważam ten wieczór za jeden najmilszy w życiu.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208070,
+   "on_screen": [
+    {
+     "t": 824.56,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl071",
+   "index": 71,
+   "lang": "pl",
+   "paragraph": 56,
+   "audio_start": 768.71,
+   "audio_end": 773.42,
+   "master_start": 841.83,
+   "master_end": 846.54,
+   "original": "Powróciłem do Ste Cecile o godz. 2430.",
+   "source_pl_approx": "",
+   "spoken": "Powróciłem do Sainte Cecile o godzinie dwudziestej czwartej trzydzieści.",
+   "respellings": [
+    "Ste → Sainte",
+    "godz 2430 → godzinie dwudziestej czwartej trzydzieści"
+   ],
+   "heard": "Powróciłem do Sajente Cecile o godzinie 24.30.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208071,
+   "on_screen": [
+    {
+     "t": 841.83,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl072",
+   "index": 72,
+   "lang": "pl",
+   "paragraph": 57,
+   "audio_start": 774.52,
+   "audio_end": 779.84,
+   "master_start": 847.64,
+   "master_end": 852.96,
+   "original": "26 II 40 Poniedziałek",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego szóstego lutego tysiąc dziewięćset czterdziestego roku Poniedziałek.",
+   "respellings": [
+    "26 II 40 → dwudziestego szóstego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "26 lutego 1940 roku poniedziałek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208072,
+   "on_screen": [
+    {
+     "t": 847.64,
+     "state": "avatar + journal 23L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl073",
+   "index": 73,
+   "lang": "pl",
+   "paragraph": 58,
+   "audio_start": 780.94,
+   "audio_end": 796.44,
+   "master_start": 854.06,
+   "master_end": 869.56,
+   "original": "Jestem bardzo zmęczony wczorajszą wycieczką i palec który ¶ sobie na owej wycieczce przytłukłem boli mnie bardzo i spuchł. Wieczorem nocne ćwiczenia. Wiara bardzo chętnie je wykonuje uważając je więcej za rozrywkę.",
+   "source_pl_approx": "",
+   "spoken": "Jestem bardzo zmęczony wczorajszą wycieczką i palec który sobie na owej wycieczce przytłukłem boli mnie bardzo i spuchł. Wieczorem nocne ćwiczenia. Wiara bardzo chętnie je wykonuje uważając je więcej za rozrywkę.",
+   "respellings": [],
+   "heard": "Jestem bardzo zmęczony wczorajszą wycieczką i palec, który sobie na owej wycieczce przytłukłem boli mnie bardzo i spuchł. Wieczorem nocne ćwiczenia Wiara bardzo chętnie je wykonuje uważając je więcej za rozrywkę.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208073,
+   "on_screen": [
+    {
+     "t": 854.06,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl074",
+   "index": 74,
+   "lang": "pl",
+   "paragraph": 59,
+   "audio_start": 797.54,
+   "audio_end": 802.33,
+   "master_start": 870.66,
+   "master_end": 875.45,
+   "original": "27 II 40 Wtorek",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego siódmego lutego tysiąc dziewięćset czterdziestego roku Wtorek.",
+   "respellings": [
+    "27 II 40 → dwudziestego siódmego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "27 lutego 1940 roku wtorek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208074,
+   "on_screen": [
+    {
+     "t": 870.66,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl075",
+   "index": 75,
+   "lang": "pl",
+   "paragraph": 60,
+   "audio_start": 803.43,
+   "audio_end": 809.7,
+   "master_start": 876.55,
+   "master_end": 882.82,
+   "original": "Obejmuję pierwszą służbę podoficera służb. komp. we Francji po 5 miesięcznej przerwie.",
+   "source_pl_approx": "",
+   "spoken": "Obejmuję pierwszą służbę podoficera służbowego kompanii we Francji po pięciomiesięcznej przerwie.",
+   "respellings": [
+    "służb komp → służbowego kompanii",
+    "5 miesięcznej → pięciomiesięcznej"
+   ],
+   "heard": "Obejmuje pierwszą służbę podoficera służbowego kompani we Francji po pięciomiesięcznej przerwie.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208075,
+   "on_screen": [
+    {
+     "t": 876.55,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl076",
+   "index": 76,
+   "lang": "pl",
+   "paragraph": 61,
+   "audio_start": 810.8,
+   "audio_end": 815.68,
+   "master_start": 883.92,
+   "master_end": 888.8,
+   "original": "28 II 40 Środa",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego ósmego lutego tysiąc dziewięćset czterdziestego roku Środa.",
+   "respellings": [
+    "28 II 40 → dwudziestego ósmego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "28 lutego 1940 roku środa",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208076,
+   "on_screen": [
+    {
+     "t": 883.92,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl077",
+   "index": 77,
+   "lang": "pl",
+   "paragraph": 62,
+   "audio_start": 816.78,
+   "audio_end": 825.27,
+   "master_start": 889.9,
+   "master_end": 898.39,
+   "original": "Strzelec Służbowy zaspał i obudził mnie o pół godziny za późno to jest o 7. Mimo to Komp. zdążyła na zbiórkę.",
+   "source_pl_approx": "",
+   "spoken": "Strzelec Służbowy zaspał i obudził mnie o pół godziny za późno to jest o siódmej. Mimo to Kompania zdążyła na zbiórkę.",
+   "respellings": [
+    "7 → siódmej",
+    "Komp → Kompania"
+   ],
+   "heard": "Strzelec służbowy zaspał i obudził mnie o pół godziny za późno, to jest o siódmej. Mimo to kompania zdążyła na zbiórkę.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208178,
+   "on_screen": [
+    {
+     "t": 889.9,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl078",
+   "index": 78,
+   "lang": "pl",
+   "paragraph": 63,
+   "audio_start": 826.37,
+   "audio_end": 831.62,
+   "master_start": 899.49,
+   "master_end": 904.74,
+   "original": "29 II 40 Czwartek",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego dziewiątego lutego tysiąc dziewięćset czterdziestego roku Czwartek.",
+   "respellings": [
+    "29 II 40 → dwudziestego dziewiątego lutego tysiąc dziewięćset czterdziestego roku"
+   ],
+   "heard": "29 lutego 1940 roku czwartek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208078,
+   "on_screen": [
+    {
+     "t": 899.49,
+     "state": "avatar + journal 23R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl079",
+   "index": 79,
+   "lang": "pl",
+   "paragraph": 64,
+   "audio_start": 832.72,
+   "audio_end": 834.4,
+   "master_start": 905.84,
+   "master_end": 907.52,
+   "original": "Nic do zanotowania.",
+   "source_pl_approx": "",
+   "spoken": "Nic do zanotowania.",
+   "respellings": [],
+   "heard": "Nic do zanotowania.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208079,
+   "on_screen": [
+    {
+     "t": 905.84,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl080",
+   "index": 80,
+   "lang": "pl",
+   "paragraph": 65,
+   "audio_start": 835.5,
+   "audio_end": 837.19,
+   "master_start": 908.62,
+   "master_end": 910.31,
+   "original": "1 III Piątek",
+   "source_pl_approx": "",
+   "spoken": "pierwszego marca Piątek.",
+   "respellings": [
+    "1 III → pierwszego marca"
+   ],
+   "heard": "1 marca piątek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208080,
+   "on_screen": [
+    {
+     "t": 908.62,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl081",
+   "index": 81,
+   "lang": "pl",
+   "paragraph": 66,
+   "audio_start": 838.29,
+   "audio_end": 855.19,
+   "master_start": 911.41,
+   "master_end": 928.31,
+   "original": "Na ćwiczeniach zgubiłem zegarek lecz został znaleziony przez jednego ze strzel. Pobieramy pensję w sumie 452 franki, 20 z tego na wspólną kolację przeznaczam. Wszyscy mieszkający na kwaterze grają w tysiąca w karty.",
+   "source_pl_approx": "",
+   "spoken": "Na ćwiczeniach zgubiłem zegarek lecz został znaleziony przez jednego ze strzelców Pobieramy pensję w sumie czterysta pięćdziesiąt dwa franki, dwadzieścia z tego na wspólną kolację przeznaczam. Wszyscy mieszkający na kwaterze grają w tysiąca w karty.",
+   "respellings": [
+    "strzel → strzelców",
+    "452 → czterysta pięćdziesiąt dwa",
+    "20 → dwadzieścia"
+   ],
+   "heard": "Na ćwiczeniach zgubiłem zegarek lecz został znaleziony przez jednego ze strzelców. Pobieramy pensje w sumie 452 franki, 20 z tego na wspólną kolację przeznaczam. Wszyscy mieszkający na kwaterze grają w tysiąca w karty.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208081,
+   "on_screen": [
+    {
+     "t": 911.41,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl082",
+   "index": 82,
+   "lang": "pl",
+   "paragraph": 67,
+   "audio_start": 856.29,
+   "audio_end": 857.94,
+   "master_start": 929.41,
+   "master_end": 931.06,
+   "original": "2 III Sobota",
+   "source_pl_approx": "",
+   "spoken": "drugiego marca Sobota.",
+   "respellings": [
+    "2 III → drugiego marca"
+   ],
+   "heard": "2 marca sobota",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208082,
+   "on_screen": [
+    {
+     "t": 929.41,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl083",
+   "index": 83,
+   "lang": "pl",
+   "paragraph": 68,
+   "audio_start": 859.04,
+   "audio_end": 862.47,
+   "master_start": 932.16,
+   "master_end": 935.59,
+   "original": "Kupiłem sobie scyzoryk zapłaciwszy 10 fr.",
+   "source_pl_approx": "",
+   "spoken": "Kupiłem sobie scyzoryk zapłaciwszy dziesięć franków.",
+   "respellings": [
+    "10 fr → dziesięć franków"
+   ],
+   "heard": "Kupiłem sobie scyzoryk zapłaciwszy 10 franków.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208083,
+   "on_screen": [
+    {
+     "t": 932.16,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl084",
+   "index": 84,
+   "lang": "pl",
+   "paragraph": 69,
+   "audio_start": 863.57,
+   "audio_end": 865.25,
+   "master_start": 936.69,
+   "master_end": 938.37,
+   "original": "3 III Niedziela",
+   "source_pl_approx": "",
+   "spoken": "trzeciego marca Niedziela.",
+   "respellings": [
+    "3 III → trzeciego marca"
+   ],
+   "heard": "3 marca niedziela",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208084,
+   "on_screen": [
+    {
+     "t": 936.69,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl085",
+   "index": 85,
+   "lang": "pl",
+   "paragraph": 70,
+   "audio_start": 866.35,
+   "audio_end": 870.85,
+   "master_start": 939.47,
+   "master_end": 943.97,
+   "original": "Odpisuję list Grześkowiakowi i robię sobie spacerek w stronę Tulette.",
+   "source_pl_approx": "",
+   "spoken": "Odpisuję list Grześkowiakowi i robię sobie spacerek w stronę Tulette.",
+   "respellings": [],
+   "heard": "Odpisuję list Grześkowiakowi i robię sobie spacerek w stronę tu let.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208085,
+   "on_screen": [
+    {
+     "t": 939.47,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl086",
+   "index": 86,
+   "lang": "pl",
+   "paragraph": 71,
+   "audio_start": 871.95,
+   "audio_end": 873.88,
+   "master_start": 945.07,
+   "master_end": 947.0,
+   "original": "4 III Poniedziałek",
+   "source_pl_approx": "",
+   "spoken": "czwartego marca Poniedziałek.",
+   "respellings": [
+    "4 III → czwartego marca"
+   ],
+   "heard": "4 marca poniedziałek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208086,
+   "on_screen": [
+    {
+     "t": 945.07,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl087",
+   "index": 87,
+   "lang": "pl",
+   "paragraph": 72,
+   "audio_start": 874.98,
+   "audio_end": 882.18,
+   "master_start": 948.1,
+   "master_end": 955.3,
+   "original": "Otrzymałem list od por. Gulina. Coś Irenka długo nie odpisuje więc zamierzam pisać.",
+   "source_pl_approx": "",
+   "spoken": "Otrzymałem list od porucznika Gulina. Coś Irenka długo nie odpisuje więc zamierzam pisać.",
+   "respellings": [
+    "por → porucznika"
+   ],
+   "heard": "Otrzymałem list od porucznika Gulina. Coś Irena długo nie odpisuje więc zamierzam pisać.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208087,
+   "on_screen": [
+    {
+     "t": 948.1,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl088",
+   "index": 88,
+   "lang": "pl",
+   "paragraph": 73,
+   "audio_start": 883.28,
+   "audio_end": 887.47,
+   "master_start": 956.4,
+   "master_end": 960.59,
+   "original": "5 III Wtorek – Mamy nowych oficerów",
+   "source_pl_approx": "",
+   "spoken": "piątego marca Wtorek. Mamy nowych oficerów",
+   "respellings": [
+    "5 III → piątego marca"
+   ],
+   "heard": "5 marca wtorek Mamy nowych oficerów",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208088,
+   "on_screen": [
+    {
+     "t": 956.4,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl089",
+   "index": 89,
+   "lang": "pl",
+   "paragraph": 74,
+   "audio_start": 888.57,
+   "audio_end": 892.36,
+   "master_start": 961.69,
+   "master_end": 965.48,
+   "original": "6 III Środa - Nic ważnego",
+   "source_pl_approx": "",
+   "spoken": "szóstego marca Środa. Nic ważnego",
+   "respellings": [
+    "6 III → szóstego marca"
+   ],
+   "heard": "6 marca środa Nic ważnego",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208089,
+   "on_screen": [
+    {
+     "t": 961.69,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl090",
+   "index": 90,
+   "lang": "pl",
+   "paragraph": 75,
+   "audio_start": 893.46,
+   "audio_end": 898.67,
+   "master_start": 966.58,
+   "master_end": 971.79,
+   "original": "7 III Czwartek – Kpt. Kruczyński robi ewidencję.",
+   "source_pl_approx": "",
+   "spoken": "siódmego marca Czwartek. Kapitan Kruczyński robi ewidencję.",
+   "respellings": [
+    "7 III → siódmego marca",
+    "Kpt → Kapitan"
+   ],
+   "heard": "7 marca czwartek Kapitan Kruczyński robi ewidencję",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208090,
+   "on_screen": [
+    {
+     "t": 966.58,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl091",
+   "index": 91,
+   "lang": "pl",
+   "paragraph": 76,
+   "audio_start": 899.77,
+   "audio_end": 903.92,
+   "master_start": 972.89,
+   "master_end": 977.04,
+   "original": "8 III Piątek - Nic ważnego.",
+   "source_pl_approx": "",
+   "spoken": "ósmego marca Piątek. Nic ważnego.",
+   "respellings": [
+    "8 III → ósmego marca"
+   ],
+   "heard": "8 marca piątek Nic ważnego",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208091,
+   "on_screen": [
+    {
+     "t": 972.89,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl092",
+   "index": 92,
+   "lang": "pl",
+   "paragraph": 77,
+   "audio_start": 905.02,
+   "audio_end": 910.36,
+   "master_start": 978.14,
+   "master_end": 983.48,
+   "original": "9 III Sobota - 1 Baon pojechał po czołgi.",
+   "source_pl_approx": "",
+   "spoken": "dziewiątego marca Sobota. Pierwszy Batalion pojechał po czołgi.",
+   "respellings": [
+    "9 III → dziewiątego marca",
+    "1 Baon → Pierwszy Batalion"
+   ],
+   "heard": "9 marca sobota. Pierwszy batalion pojechał po czołgi.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208092,
+   "on_screen": [
+    {
+     "t": 978.14,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl093",
+   "index": 93,
+   "lang": "pl",
+   "paragraph": 78,
+   "audio_start": 911.46,
+   "audio_end": 915.12,
+   "master_start": 984.58,
+   "master_end": 988.24,
+   "original": "10 III Niedziela – Mam służbę.",
+   "source_pl_approx": "",
+   "spoken": "dziesiątego marca Niedziela. Mam służbę.",
+   "respellings": [
+    "10 III → dziesiątego marca"
+   ],
+   "heard": "10 marca niedziela mam służbę",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208093,
+   "on_screen": [
+    {
+     "t": 984.58,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl094",
+   "index": 94,
+   "lang": "pl",
+   "paragraph": 79,
+   "audio_start": 916.22,
+   "audio_end": 918.45,
+   "master_start": 989.34,
+   "master_end": 991.57,
+   "original": "11 III Poniedziałek",
+   "source_pl_approx": "",
+   "spoken": "jedenastego marca Poniedziałek.",
+   "respellings": [
+    "11 III → jedenastego marca"
+   ],
+   "heard": "11 marca poniedziałek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208195,
+   "on_screen": [
+    {
+     "t": 989.34,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl095",
+   "index": 95,
+   "lang": "pl",
+   "paragraph": 80,
+   "audio_start": 919.55,
+   "audio_end": 924.71,
+   "master_start": 992.67,
+   "master_end": 997.83,
+   "original": "12 III Wtorek Nic ważnego sprzęt nie przyszedł.",
+   "source_pl_approx": "",
+   "spoken": "dwunastego marca Wtorek. Nic ważnego sprzęt nie przyszedł.",
+   "respellings": [
+    "12 III → dwunastego marca"
+   ],
+   "heard": "12 marca wtorek. Nic ważnego sprzęt nie przyszedł.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208095,
+   "on_screen": [
+    {
+     "t": 992.67,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl096",
+   "index": 96,
+   "lang": "pl",
+   "paragraph": 81,
+   "audio_start": 925.81,
+   "audio_end": 927.46,
+   "master_start": 998.93,
+   "master_end": 1000.58,
+   "original": "13 III Środa",
+   "source_pl_approx": "",
+   "spoken": "trzynastego marca Środa.",
+   "respellings": [
+    "13 III → trzynastego marca"
+   ],
+   "heard": "13 marca środa",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208096,
+   "on_screen": [
+    {
+     "t": 998.93,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl097",
+   "index": 97,
+   "lang": "pl",
+   "paragraph": 82,
+   "audio_start": 928.56,
+   "audio_end": 939.35,
+   "master_start": 1001.68,
+   "master_end": 1012.47,
+   "original": "14 III Czwartek Do obozu przyjechał gen. Maczek z jakimś generałem francuskim. Dziś przyprowadzono czołgi do Cenle.",
+   "source_pl_approx": "",
+   "spoken": "czternastego marca Czwartek. Do obozu przyjechał generał Maczek z jakimś generałem francuskim. Dziś przyprowadzono czołgi do Cenle.",
+   "respellings": [
+    "14 III → czternastego marca",
+    "gen → generał"
+   ],
+   "heard": "14 marca czwartek Do obozu przyjechał generał Maczek z jakimś generałem francuskim. Dziś przyprowadzono czołgi do Cenne.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208097,
+   "on_screen": [
+    {
+     "t": 1001.68,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl098",
+   "index": 98,
+   "lang": "pl",
+   "paragraph": 83,
+   "audio_start": 940.45,
+   "audio_end": 945.21,
+   "master_start": 1013.57,
+   "master_end": 1018.33,
+   "original": "15 III Piątek – Nic do zanotowania",
+   "source_pl_approx": "",
+   "spoken": "piętnastego marca Piątek. Nic do zanotowania",
+   "respellings": [
+    "15 III → piętnastego marca"
+   ],
+   "heard": "15 marca piątek. Nic do zanotowania.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208098,
+   "on_screen": [
+    {
+     "t": 1013.57,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl099",
+   "index": 99,
+   "lang": "pl",
+   "paragraph": 84,
+   "audio_start": 946.31,
+   "audio_end": 955.76,
+   "master_start": 1019.43,
+   "master_end": 1028.88,
+   "original": "16 III Sobota – Fasujemy sprzęt pancerny i ja zostaję kierowcą. Po obiedzie jadę do kompieli do Oranż.",
+   "source_pl_approx": "",
+   "spoken": "szesnastego marca Sobota. Fasujemy sprzęt pancerny i ja zostaję kierowcą. Po obiedzie jadę do kompieli do Oranż.",
+   "respellings": [
+    "16 III → szesnastego marca"
+   ],
+   "heard": "16 marca sobota. Fasujemy sprzęt pancerny i ja zostaję kierowcą. Po obiedzie jadę do kąpieli do Orange.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208099,
+   "on_screen": [
+    {
+     "t": 1019.43,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl100",
+   "index": 100,
+   "lang": "pl",
+   "paragraph": 85,
+   "audio_start": 956.86,
+   "audio_end": 960.69,
+   "master_start": 1029.98,
+   "master_end": 1033.81,
+   "original": "12 ¶ 17 III Niedziela Palmowa",
+   "source_pl_approx": "",
+   "spoken": "siedemnastego marca Niedziela. Palmowa",
+   "respellings": [
+    "12 17 III → siedemnastego marca"
+   ],
+   "heard": "17 marca niedziela Palmowa",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208100,
+   "on_screen": [
+    {
+     "t": 1029.98,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl101",
+   "index": 101,
+   "lang": "pl",
+   "paragraph": 86,
+   "audio_start": 961.79,
+   "audio_end": 980.23,
+   "master_start": 1034.91,
+   "master_end": 1053.35,
+   "original": "Bardzo piękne nabożeństwo w czasie którego jeden z oficerów ślicznie grał na skrzypcach. Po nabożeństwie pierwsza odprawa z nowym dowódcą kompanii. Po obiedzie pełnię służbę dow-cy warty garnizonowej. Jest to pierwsza warta na terenie Francji.",
+   "source_pl_approx": "",
+   "spoken": "Bardzo piękne nabożeństwo w czasie którego jeden z oficerów ślicznie grał na skrzypcach. Po nabożeństwie pierwsza odprawa z nowym dowódcą kompanii. Po obiedzie pełnię służbę dowódcy warty garnizonowej. Jest to pierwsza warta na terenie Francji.",
+   "respellings": [
+    "dow cy → dowódcy"
+   ],
+   "heard": "Bardzo piękne nabożeństwo w czasie którego jeden z oficerów ślicznie grał na skrzypcach. Po nabożeństwie pierwsza odprawa z nowym dowódcą kompani. Po obiedzie pełnię służbę dowódcy warty garnizonowej. Jest to pierwsza warta na terenie Francji.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208101,
+   "on_screen": [
+    {
+     "t": 1034.91,
+     "state": "avatar + journal 24L"
+    }
+   ]
+  },
+  {
+   "id": "e03pl102",
+   "index": 102,
+   "lang": "pl",
+   "paragraph": 86,
+   "audio_start": 980.93,
+   "audio_end": 1001.72,
+   "master_start": 1054.05,
+   "master_end": 1074.84,
+   "original": "Miałem ją urozmaiconą aresztowaniem kpr. Maczewskiego Edwarda za złamanie nogi kolędze w stanie nietrzeźwym. Areszt ochronił go od pobicia przez kolegów stających w obronie pokrzywdzonego. Drugim aresztowanym za pijaństwo był jeden kpr. z Rumunii Polak ale oficer inspekcyjny kazał go wypuścić.",
+   "source_pl_approx": "",
+   "spoken": "Miałem ją urozmaiconą aresztowaniem kaprala Maczewskiego Edwarda za złamanie nogi kolędze w stanie nietrzeźwym. Areszt ochronił go od pobicia przez kolegów stających w obronie pokrzywdzonego. Drugim aresztowanym za pijaństwo był jeden kapral z Rumunii Polak ale oficer inspekcyjny kazał go wypuścić.",
+   "respellings": [
+    "kpr → kaprala",
+    "kpr → kapral"
+   ],
+   "heard": "Miałem ją urozmaitym aresztowaniem kaprala Maczewskiego Edwarda za złamanie nogi kolędze w stanie nietrzeźwym. Areszt ochronił go od pobicia przez kolegów stających w obronie pokrzywdzonego. Drugim aresztowanym za pijaństwo był jeden kapral z Rumunii Polak, ale oficer inspekcyjny kazał go wypuścić.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208102,
+   "on_screen": [
+    {
+     "t": 1054.05,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl103",
+   "index": 103,
+   "lang": "pl",
+   "paragraph": 87,
+   "audio_start": 1002.82,
+   "audio_end": 1005.04,
+   "master_start": 1075.94,
+   "master_end": 1078.16,
+   "original": "18 III Poniedziałek",
+   "source_pl_approx": "",
+   "spoken": "osiemnastego marca Poniedziałek.",
+   "respellings": [
+    "18 III → osiemnastego marca"
+   ],
+   "heard": "18 marca poniedziałek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208103,
+   "on_screen": [
+    {
+     "t": 1075.94,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl104",
+   "index": 104,
+   "lang": "pl",
+   "paragraph": 88,
+   "audio_start": 1006.14,
+   "audio_end": 1017.35,
+   "master_start": 1079.26,
+   "master_end": 1090.47,
+   "original": "Spoczywam po zdanej służbie. Kompania powraca z ćwiczeń z czołgami z wielkim zapałem. Dowiedziałem się, że mój czołg jest oddany innej kompanii.",
+   "source_pl_approx": "",
+   "spoken": "Spoczywam po zdanej służbie. Kompania powraca z ćwiczeń z czołgami z wielkim zapałem. Dowiedziałem się, że mój czołg jest oddany innej kompanii.",
+   "respellings": [],
+   "heard": "Spoczywam po zdanej służbie. Kompania powraca z ćwiczeń z czołgami z wielkim zapałem. Dowiedziałem się, że mój czołg jest oddany innej kompanii.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208205,
+   "on_screen": [
+    {
+     "t": 1079.26,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl105",
+   "index": 105,
+   "lang": "pl",
+   "paragraph": 89,
+   "audio_start": 1018.45,
+   "audio_end": 1020.38,
+   "master_start": 1091.57,
+   "master_end": 1093.5,
+   "original": "19 III Wtorek",
+   "source_pl_approx": "",
+   "spoken": "dziewiętnastego marca Wtorek.",
+   "respellings": [
+    "19 III → dziewiętnastego marca"
+   ],
+   "heard": "19 marca wtorek",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208105,
+   "on_screen": [
+    {
+     "t": 1091.57,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl106",
+   "index": 106,
+   "lang": "pl",
+   "paragraph": 90,
+   "audio_start": 1021.48,
+   "audio_end": 1027.65,
+   "master_start": 1094.6,
+   "master_end": 1100.77,
+   "original": "Nabożeństwo żałobne za duszę ś.p. Marszałka Piłsudskiego i normalne zajęcia.",
+   "source_pl_approx": "",
+   "spoken": "Nabożeństwo żałobne za duszę świętej pamięci Marszałka Piłsudskiego i normalne zajęcia.",
+   "respellings": [
+    "ś p → świętej pamięci"
+   ],
+   "heard": "Na Bożeństwo żałobne za dusze świętej pamięci marszałka Piłsudskiego i normalne zajęcia.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208106,
+   "on_screen": [
+    {
+     "t": 1094.6,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl107",
+   "index": 107,
+   "lang": "pl",
+   "paragraph": 91,
+   "audio_start": 1028.75,
+   "audio_end": 1033.9,
+   "master_start": 1101.87,
+   "master_end": 1107.02,
+   "original": "20 III Środa Anglicy bombardują Niemcy.",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego marca Środa. Anglicy bombardują Niemcy.",
+   "respellings": [
+    "20 III → dwudziestego marca"
+   ],
+   "heard": "20 marca środa. Anglicy bombardują Niemcy.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208107,
+   "on_screen": [
+    {
+     "t": 1101.87,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl108",
+   "index": 108,
+   "lang": "pl",
+   "paragraph": 92,
+   "audio_start": 1035.0,
+   "audio_end": 1039.67,
+   "master_start": 1108.12,
+   "master_end": 1112.79,
+   "original": "21 III Czwartek Nic ważnego.",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego pierwszego marca Czwartek. Nic ważnego.",
+   "respellings": [
+    "21 III → dwudziestego pierwszego marca"
+   ],
+   "heard": "21 marca czwartek Nic ważnego",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208108,
+   "on_screen": [
+    {
+     "t": 1108.12,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl109",
+   "index": 109,
+   "lang": "pl",
+   "paragraph": 93,
+   "audio_start": 1040.77,
+   "audio_end": 1045.61,
+   "master_start": 1113.89,
+   "master_end": 1118.73,
+   "original": "22 III Piątek Nic ważnego.",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego drugiego marca Piątek. Nic ważnego.",
+   "respellings": [
+    "22 III → dwudziestego drugiego marca"
+   ],
+   "heard": "22 marca piątek. Nic ważnego.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208109,
+   "on_screen": [
+    {
+     "t": 1113.89,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl110",
+   "index": 110,
+   "lang": "pl",
+   "paragraph": 94,
+   "audio_start": 1046.71,
+   "audio_end": 1065.78,
+   "master_start": 1119.83,
+   "master_end": 1138.9,
+   "original": "23 III Sobota Przygotowania do święconego a przed wieczorem polskie święcone na placu alarmowym 2-go Baonu. Na środku placu ustawione było 5 stołów ozdobionych flagami państw sprzymieżonych nakrytych prześcieradłami aby zastąpić obrusy.",
+   "source_pl_approx": "",
+   "spoken": "dwudziestego trzeciego marca Sobota. Przygotowania do święconego a przed wieczorem polskie święcone na placu alarmowym drugiego Batalionu. Na środku placu ustawione było pięć stołów ozdobionych flagami państw sprzymieżonych nakrytych prześcieradłami aby zastąpić obrusy.",
+   "respellings": [
+    "23 III → dwudziestego trzeciego marca",
+    "2 go Baonu → drugiego Batalionu",
+    "5 → pięć"
+   ],
+   "heard": "23 marca sobota. Przygotowania do święconego, a przed wieczorem polskie święcone na Placu Alarmowym II Batalionu. Na środku placu ustawione było 5 stołów ozdobionych flagami państw sprzymierzonych nakrytych prześcieradłami, aby zastąpić obrusy.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208110,
+   "on_screen": [
+    {
+     "t": 1119.83,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl111",
+   "index": 111,
+   "lang": "pl",
+   "paragraph": 94,
+   "audio_start": 1066.48,
+   "audio_end": 1074.67,
+   "master_start": 1139.6,
+   "master_end": 1147.79,
+   "original": "Każda kompania przyniosła swoje jajka wędliny i wina oczywiście w pewnym procencie. Wszystko przypominało nam święcone w kraju.",
+   "source_pl_approx": "",
+   "spoken": "Każda kompania przyniosła swoje jajka wędliny i wina oczywiście w pewnym procencie. Wszystko przypominało nam święcone w kraju.",
+   "respellings": [],
+   "heard": "Każda kompania przyniosła swoje jajka wędliny i wina oczywiście w pewnym procencie. Wszystko przypominało nam święcone w korekcie.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208111,
+   "on_screen": [
+    {
+     "t": 1139.6,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl112",
+   "index": 112,
+   "lang": "pl",
+   "paragraph": 95,
+   "audio_start": 1075.77,
+   "audio_end": 1080.78,
+   "master_start": 1148.89,
+   "master_end": 1153.9,
+   "original": "Z jednej strony stołów ustawił się 1 Baon a z drugiej 2-gi Baon.",
+   "source_pl_approx": "",
+   "spoken": "Z jednej strony stołów ustawił się Pierwszy Batalion a z drugiej drugi Batalion.",
+   "respellings": [
+    "1 Baon → Pierwszy Batalion",
+    "2 gi Baon → drugi Batalion"
+   ],
+   "heard": "Z jednej strony stołów ustawił się pierwszy batalion, a z drugiej drugi batalion.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208112,
+   "on_screen": [
+    {
+     "t": 1148.89,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl113",
+   "index": 113,
+   "lang": "pl",
+   "paragraph": 96,
+   "audio_start": 1081.88,
+   "audio_end": 1090.78,
+   "master_start": 1155.0,
+   "master_end": 1163.9,
+   "original": "Dookoła nas pełno tutejszej ludności przyglądało się temu tradycyjnemu obchodowi z wielkim zaciekawieniem, bo u nich tego nie ma.",
+   "source_pl_approx": "",
+   "spoken": "Dookoła nas pełno tutejszej ludności przyglądało się temu tradycyjnemu obchodowi z wielkim zaciekawieniem, bo u nich tego nie ma.",
+   "respellings": [],
+   "heard": "Dookoła nas pełno tutejszej ludności przyglądało się temu tradycyjnemu obchodowi z wielkim zaciekawieniem, bo u nich tego nie ma.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208113,
+   "on_screen": [
+    {
+     "t": 1155.0,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl114",
+   "index": 114,
+   "lang": "pl",
+   "paragraph": 97,
+   "audio_start": 1091.88,
+   "audio_end": 1103.62,
+   "master_start": 1165.0,
+   "master_end": 1176.74,
+   "original": "Nadchodzą D-cy Baonów mjr. Zyrkiewicz i mjr. Harbowski, jeden z kpt zdaje raport, przywitanie i każdy z mjr. przechodzi przed frontem swego Batalionu.",
+   "source_pl_approx": "",
+   "spoken": "Nadchodzą Dowódcy Batalionów major Zyrkiewicz i major Habowski, jeden z kapitanów zdaje raport, przywitanie i każdy z majorów przechodzi przed frontem swego Batalionu.",
+   "respellings": [
+    "D cy Baonów mjr → Dowódcy Batalionów major",
+    "mjr Harbowski → major Habowski",
+    "kpt → kapitanów",
+    "mjr → majorów"
+   ],
+   "heard": "Nadchodzą dowódcy batalionów Major Zyrkiewicz i Major Habowski, jeden z kapitanów zdaje raport, przywitanie i każdy z majorów przechodzi przed frontem swego batalionu.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208114,
+   "on_screen": [
+    {
+     "t": 1165.0,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl115",
+   "index": 115,
+   "lang": "pl",
+   "paragraph": 98,
+   "audio_start": 1104.72,
+   "audio_end": 1121.07,
+   "master_start": 1177.84,
+   "master_end": 1194.19,
+   "original": "W między czasie nadszedł ks. kapelan który do nas przybył po raz pierwszy i wygłosił wzruszające przemówienie. Następnie poświęcił stoły i podzielił się jajkiem z d-cami Baonów i z delegatami każdej kompanii.",
+   "source_pl_approx": "",
+   "spoken": "W między czasie nadszedł ksiądz kapelan który do nas przybył po raz pierwszy i wygłosił wzruszające przemówienie. Następnie poświęcił stoły i podzielił się jajkiem z dowódcami Batalionów i z delegatami każdej kompanii.",
+   "respellings": [
+    "ks → ksiądz",
+    "d cami Baonów → dowódcami Batalionów"
+   ],
+   "heard": "W międzyczasie nadszedł ksiądz kapelan, który do nas przybył po raz pierwszy i wygłosił wzruszające przemówienie. Następnie poświęcił stoły i podzielił się jajkiem z dowódcami batalionów i z delegatami każdej kompanii.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208216,
+   "on_screen": [
+    {
+     "t": 1177.84,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  },
+  {
+   "id": "e03pl116",
+   "index": 116,
+   "lang": "pl",
+   "paragraph": 99,
+   "audio_start": 1122.17,
+   "audio_end": 1125.71,
+   "master_start": 1195.29,
+   "master_end": 1198.83,
+   "original": "Poczem kompanie się rozeszły zabierając swoje święcone.",
+   "source_pl_approx": "",
+   "spoken": "Poczem kompanie się rozeszły zabierając swoje święcone.",
+   "respellings": [],
+   "heard": "po czym kompanie się rozeszły zabierając swoje święcone.",
+   "gate_status": "ok",
+   "gate_why": [],
+   "seed": 208217,
+   "on_screen": [
+    {
+     "t": 1195.29,
+     "state": "avatar + journal 24R"
+    }
+   ]
+  }
+ ]
+}

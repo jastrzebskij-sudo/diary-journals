@@ -1,0 +1,32 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 1,
+  "items": 123,
+  "digits_left": [],
+  "longest": 360,
+  "first": "September third, Tuesday. eye do my laundry, and in the afternoon peel potatoes, because our barrack",
+  "last": "oll call the captain announced that conditions there are poor and that the order has been withdrawn.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 80,
+  "digits_left": [],
+  "longest": 429,
+  "first": "trzeciego września Wtorek. Piorę bieliznę a po południu skrobanie kartofli bo nasz barak jest służbo",
+  "last": "Wieczorem na zbiórce kapitan oznajmił że warunki tam są złe i że rozkaz został odwołany.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

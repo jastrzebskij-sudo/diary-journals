@@ -18,10 +18,10 @@ Source: Jim, 2026-11-07. Purpose: Christmas 2026 gift (soft 2026-12-15, hard 202
 7. Audio and landmark fade to black briefly; journal and grandfather return and continue.
 
 ## Release plan (Jim, 2026-11-07)
-- Christmas premiere: Episodes 1-4 (Sep 1939 - Jun 1940), PL and EN, ending on the Fall of France as a cliffhanger.
-- Episodes 5-16 weekly from early January 2027 (scheduled in YouTube).
+- Christmas premiere (Jim, 2026-11-07): through the Fall of France as a cliffhanger. **NEEDS JIM'S DECISION after the 2026-11-30 rescope:** the series is now 19 episodes of ~20 min each; Ep1 is done (summary only, Sep-mid Dec 1939) and the Fall of France is Episode 5 (29 May - 2 Jul 1940). The old '1-4' premiere would now end on Ep4 (The Storm Breaks, 25 Mar - 28 May 1940, ends just before the Fall of France).
+- Remaining episodes weekly from early January 2027 (scheduled in YouTube); originally 5-16, now through 19.
 - Notebook 2 (Feb - ~Dec 1942) was never transcribed: transcribe and proofread in January, then continue the weekly series from about April.
-- The finale below closes the **last notebook 2 episode**, not Episode 16.
+- The finale below closes the **last notebook 2 episode**, not Episode 19 (the end of notebook 1).
 
 ## Finale (last episode of the whole series)
 - Over the last section, the Polish national anthem fades in behind grandfather's voice.

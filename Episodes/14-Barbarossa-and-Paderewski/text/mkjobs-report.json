@@ -1,0 +1,32 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 26,
+  "items": 106,
+  "digits_left": [],
+  "longest": 470,
+  "first": "June first, nineteen forty.-one, Sunday. As usual, with a service at which the choir sang despite ha",
+  "last": "June [sic] four, nineteen forty-one, Friday fifty men are now working at the stadium today.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 95,
+  "digits_left": [],
+  "longest": 413,
+  "first": "pierwszego czerwca tysiąc dziewięćset czterdziestego. pierwszego roku Niedziela",
+  "last": "dziewięćset czterdziestego. pierwszego roku Piątek Na stadionie pracuje dziś już pięćdziesiąt ludzi.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

@@ -66,3 +66,10 @@ _archive/
 /STATUS-PIPELINE.md
 /pipeline/ledger-brokkr.jsonl
 /pipeline/jobs/*.json.bak
+
+# Status page runtime state (regenerated every minute; not history)
+/status/status.json
+/status/events.jsonl
+/tools/status/collector_state.json
+/tools/status/*.log
+/tools/status/collector.pid

@@ -1,0 +1,34 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 90,
+  "digits_left": [
+   "e18en048"
+  ],
+  "longest": 441,
+  "first": "November twenty-fifth, nineteen forty.-one, Tuesday The food is very poor, and today, for instance, ",
+  "last": "t believe he could come, since it's too late. The weather is foul, with a strong wind and very cold.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 64,
+  "digits_left": [],
+  "longest": 703,
+  "first": "dwudziestego piątego listopada tysiąc dziewięćset czterdziestego. pierwszego roku Wtorek Wyżywienie ",
+  "last": "dza, ale nie wierzymy by mógł przyjechać, bo zapużno. Pogoda paskudna bo silny wiatr i bardzo zimno.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

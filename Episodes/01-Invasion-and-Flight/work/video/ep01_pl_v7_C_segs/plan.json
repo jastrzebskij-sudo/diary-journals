@@ -1,0 +1,41 @@
+{
+ "lang": "pl",
+ "total": 1354.2186666666666,
+ "segs": [
+  {
+   "k": 0,
+   "start": 0.0,
+   "end": 312.48,
+   "dur": 312.48,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\01-Invasion-and-Flight\\audio\\refs\\ep01_pl_v7_seg0.wav"
+  },
+  {
+   "k": 1,
+   "start": 312.48,
+   "end": 601.68,
+   "dur": 289.2,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\01-Invasion-and-Flight\\audio\\refs\\ep01_pl_v7_seg1.wav"
+  },
+  {
+   "k": 2,
+   "start": 601.68,
+   "end": 923.6,
+   "dur": 321.92,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\01-Invasion-and-Flight\\audio\\refs\\ep01_pl_v7_seg2.wav"
+  },
+  {
+   "k": 3,
+   "start": 923.6,
+   "end": 1193.6,
+   "dur": 270.0,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\01-Invasion-and-Flight\\audio\\refs\\ep01_pl_v7_seg3.wav"
+  },
+  {
+   "k": 4,
+   "start": 1193.6,
+   "end": 1354.22,
+   "dur": 160.62,
+   "wav": "D:\\Claude\\Projects\\Diary\\Episodes\\01-Invasion-and-Flight\\audio\\refs\\ep01_pl_v7_seg4.wav"
+  }
+ ]
+}

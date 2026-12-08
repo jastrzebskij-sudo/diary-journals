@@ -1,0 +1,32 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 119,
+  "digits_left": [],
+  "longest": 482,
+  "first": "August twentieth, nineteen forty.-one, Wednesday The shirt thieves, namely Walmus and Szymański Miec",
+  "last": "Eye saw it and liked it very much.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 89,
+  "digits_left": [],
+  "longest": 449,
+  "first": "dwudziestego sierpnia tysiąc dziewięćset czterdziestego. pierwszego roku Środa Złodziejaszki koszul ",
+  "last": "m „Taras Boulba”. Jest to film na tle walk Kozaków z Polakami. Byłem na nim i bardzo mi się podobał.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

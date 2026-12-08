@@ -1,0 +1,32 @@
+{
+ "en": {
+  "src": "script-EN.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 7,
+  "items": 109,
+  "digits_left": [],
+  "longest": 399,
+  "first": "March sixteenth, nineteen forty.-one, Sunday At the Polish Holy Mass there were a great many French ",
+  "last": "y own impressions, which might have been one-sided, but taking into account the audience's behavior.",
+  "written": true
+ },
+ "pl": {
+  "src": "script-PL-tts-reflowed.txt",
+  "dropped_fragment": null,
+  "captions": [],
+  "pagenums": [],
+  "dates_prepended": 0,
+  "items": 89,
+  "digits_left": [],
+  "longest": 452,
+  "first": "szesnastego marca tysiąc dziewięćset czterdziestego. pierwszego roku Niedziela Na polskiej mszy świę",
+  "last": " swoje wrażenia które mogły by być jedno stronne, ale wziołem pod uwagę zachowanie się publiczności.",
+  "written": true
+ },
+ "pl_replacements": {
+  "applied": 0,
+  "unmatched": []
+ }
+}

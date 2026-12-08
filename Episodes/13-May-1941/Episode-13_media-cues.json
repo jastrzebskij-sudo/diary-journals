@@ -1,0 +1,315 @@
+[
+    {
+        "chunk_id":  "e13en000",
+        "also_chunks":  [
+                            "e13en001"
+                        ],
+        "cue":  "Intro: Greece retreat and evacuation; Athens 27 Apr",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\13-May-1941\\clips\\candidates\\ep13_intro_1_awm_1941-04-27_greece-retreat-and-evacuation.mp4",
+        "candidate_url":  "https://www.awm.gov.au/collection/F00994",
+        "licence":  "AWM F00994, copyright expired, Public Domain Mark; silent",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e13en005",
+        "also_chunks":  [
+                            "e13en006",
+                            "e13en007"
+                        ],
+        "cue":  "In-journal photo: first harbinger of the Sahara",
+        "type":  "portrait",
+        "have":  "in-journal: page 3-27 scan",
+        "candidate_url":  null,
+        "licence":  "family journal",
+        "risk":  "none",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e13en011",
+        "also_chunks":  [
+                            "e13en009",
+                            "e13en012",
+                            "e13en013",
+                            "e13en014",
+                            "e13en015",
+                            "e13en016",
+                            "e13en018"
+                        ],
+        "cue":  "Labour camp uniforms refused; Fuzeau: Poles are friends; mine work",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT: Vichy foreign labour groups / Kenadsa mines 1941",
+        "risk":  "none-found",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e13en022",
+        "also_chunks":  [
+                            "e13en023"
+                        ],
+        "cue":  "Mourning for Legion commander Gen. Rollet (died 16 Apr 1941; ceremony 25 Apr)",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  "https://foreignlegion.info/general-paul-frederic-rollet/",
+        "licence":  "Fan site; image rights unverified",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e13en034",
+        "also_chunks":  [
+                            "e13en035",
+                            "e13en036"
+                        ],
+        "cue":  "Wiarus Polski clipping pasted in",
+        "type":  "document",
+        "have":  "in-journal: page 3-30 scan",
+        "candidate_url":  null,
+        "licence":  "family journal",
+        "risk":  "none",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e13en037",
+        "also_chunks":  [
+                            "e13en029",
+                            "e13en030",
+                            "e13en038",
+                            "e13en039",
+                            "e13en040",
+                            "e13en041"
+                        ],
+        "cue":  "Foreign Legion Day 30 Apr: Camerone, parade, wreaths",
+        "type":  "archival-photo",
+        "have":  "D:\\Claude\\Projects\\Diary\\Archival-Images\\General\\free-french-foreign-legion-north-africa-1942.jpg",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Battle_of_Camerone.jpg",
+        "licence":  "Held: LoC FSA/OWI public domain per manifest (dated 1942, generic). Commons Camerone painting: PD by age expected, confirm",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e13en040",
+        "also_chunks":  [
+                            "e13en057"
+                        ],
+        "cue":  "In-journal photo: Saida 30 Apr 1941 wreaths at legionnaires monument",
+        "type":  "location-photo",
+        "have":  "in-journal: page 3-31 scan",
+        "candidate_url":  null,
+        "licence":  "family journal",
+        "risk":  "none",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e13en043",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "Film The Tsars Courier (Michel Strogoff 1936)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/Category:Illustrations_from_Michael_Strogoff_by_Jules_F%C3%A9rat",
+        "licence":  "Fallback 19th-century book illustrations; film still NEED-AGENT; unverified",
+        "risk":  "check",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e13en044",
+        "also_chunks":  [
+                            "e13en045"
+                        ],
+        "cue":  "1 May: Marshal Petain name day",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:P%C3%A9tain_-_Portrait_photographique_1941.jpg",
+        "licence":  "Commons; licence unverified",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e13en051",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "3 May Constitution Day",
+        "type":  "portrait",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Jan_Matejko_-_Konstytucja_3_maja_1791.jpg",
+        "licence":  "Matejko painting 1891; PD by age; confirm on file page; alt Polona",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e13en052",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "3 May: uprising in Iraq",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Fordson_Armoured_Car_Iraq.jpg",
+        "licence":  "IWM photo on Commons; licence to confirm",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e13en070",
+        "also_chunks":  [
+                            "e13en071",
+                            "e13en072",
+                            "e13en073",
+                            "e13en074",
+                            "e13en075"
+                        ],
+        "cue":  "11 May Joan of Arc day; parade; wreaths",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT: Vichy Joan of Arc day 1941; Commons Imagerie de la Revolution nationale unverified",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e13en077",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "12 May Pilsudski death anniversary",
+        "type":  "portrait",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\03-South-to-the-Vaucluse\\images\\archival\\pilsudski-portrait-AGAD-1425.jpg",
+        "candidate_url":  "https://szukajwarchiwach.gov.pl/",
+        "licence":  "AGAD; rights field Brak danych (unspecified)",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e13en078",
+        "also_chunks":  [
+                            "e13en077",
+                            "e13en079"
+                        ],
+        "cue":  "Hess flies to Scotland (landed 10 May)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Rudolf_Hess_-_Bf_110D_Werk_Nr_3869_-_Wreckage_-_Bonnyton_Moor.jpg",
+        "licence":  "Commons; IWM-origin photo; licence to confirm; IWM page 205227850 non-commercial terms likely",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e13en080",
+        "also_chunks":  [
+                            "e13en081",
+                            "e13en116"
+                        ],
+        "cue":  "Trans-Saharan transport column; Nigeria border",
+        "type":  "map",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "NEED-AGENT: Mediterranean-Niger / Colomb-Bechar map (shared with Ep17)",
+        "risk":  "none-found",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e13en088",
+        "also_chunks":  [
+                            "e13en089"
+                        ],
+        "cue":  "Rumours France ceded Syrian bases; RAF bombs Syrian airfields",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://www.awm.gov.au/syrian-campaign",
+        "licence":  "AWM page; terms to check; Darlan-Hitler 11 May NEED-AGENT",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e13en097",
+        "also_chunks":  [
+                            "e13en098",
+                            "e13en099",
+                            "e13en105",
+                            "e13en106",
+                            "e13en107",
+                            "e13en108",
+                            "e13en109",
+                            "e13en110"
+                        ],
+        "cue":  "Choir and sports team in Mascara; prefect; 700 francs for POWs",
+        "type":  "location-photo",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "none found (Mascara postcards: Gallica/ANOM)",
+        "risk":  "none-found",
+        "priority":  3
+    },
+    {
+        "chunk_id":  "e13en100",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "22 May: fighting on Crete; outro clip; paratroop stills",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Projects\\Diary\\Episodes\\13-May-1941\\clips\\candidates\\ep13_outro_1_ina-actualites-mondiales_1941-05-20_conquest-of-crete.mp4",
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-0864,_Kreta,_Landung_von_Fallschirmj%C3%A4gern.jpg",
+        "licence":  "Clip: INA via IA AFE85000566, RIGHTS UNCLEAR (Axis propaganda newsreel). Stills: Bundesarchiv CC BY-SA 3.0 de pattern, confirm",
+        "risk":  "check",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e13en101",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "23 May: Royal Navy sinks convoys to Crete",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://www.iwm.org.uk/collections/item/object/12026",
+        "licence":  "IWM; terms unverified",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e13en102",
+        "also_chunks":  [
+                            "e13en111"
+                        ],
+        "cue":  "24 May Hood sunk; 27 May Bismarck sunk",
+        "type":  "newsreel",
+        "have":  "D:\\Claude\\Assets\\Diary\\newsreel\\candidates\\_sources\\nara_adc1780_bismarck-sunk.mp4",
+        "candidate_url":  "https://ibiblio.org/hyperwar/OnlineLibrary/photos/images/h69000/h69728c.htm",
+        "licence":  "Held: NARA/US Army ADC-1780, IA Public Domain Mark; silent. Photo NH 69728: US Naval Historical Center, no copyright statement on page",
+        "risk":  "clear",
+        "priority":  1
+    },
+    {
+        "chunk_id":  "e13en117",
+        "also_chunks":  [
+
+                        ],
+        "cue":  "28 May: Mass for Poles fallen in Norway (Narvik)",
+        "type":  "archival-photo",
+        "have":  null,
+        "candidate_url":  "https://commons.wikimedia.org/wiki/File:The_Polish_Army_in_Norway,_1940_HU93734.jpg",
+        "licence":  "IWM photo on Commons; licence to confirm",
+        "risk":  "check",
+        "priority":  2
+    },
+    {
+        "chunk_id":  "e13en121",
+        "also_chunks":  [
+                            "e13en123",
+                            "e13en124"
+                        ],
+        "cue":  "Polish Red Cross dissolved; German Red Cross from 1 July",
+        "type":  "document",
+        "have":  null,
+        "candidate_url":  null,
+        "licence":  "No media found; flag as unverified claim",
+        "risk":  "none-found",
+        "priority":  3
+    }
+]

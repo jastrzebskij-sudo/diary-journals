@@ -1,0 +1,32 @@
+# Episode 1: Invasion and Flight (final)
+
+Declared complete by Jim on 2026-11-30. Both videos are build "v8" (see `NOTES.md`). Working files stay in `D:\Claude\Assets\Diary\lab\video\ep1\` and `...\lab\out\`; a full pre-v8 snapshot is in `D:\Claude\Assets\Diary\_backup_2026-11-26`.
+
+| File | What it is |
+|---|---|
+| `Episode-01_EN_Invasion-and-Flight.mp4` | English version, 27:50 |
+| `Episode-01_PL_Inwazja-i-ucieczka.mp4` | Polish version, 24:48 |
+| `description-EN.txt`, `description-PL.txt` | YouTube title, description, chapters and credits, one per version |
+| `subtitles/Episode-01_EN-video.en.srt` / `.pl.srt` | English video: English / Polish subtitles |
+| `subtitles/Episode-01_PL-video.pl.srt` / `.en.srt` | Polish video: Polish / English subtitles |
+| `subtitles/transcript-EN.txt`, `transcript-PL.txt` | Plain subtitle text, no timings |
+
+## Notes on the subtitles
+- Text comes from the clean scripts (`Episodes/01-Invasion-and-Flight/script-EN.txt`, `script-PL.txt`), so names are spelled correctly. The audio uses phonetic respellings for some names, and the dates are spoken in full ("December seventeenth") where the subtitles show "December 17".
+- The scripts stop mid-sentence at the very end ("…in the cinema hall, I"), but the audio continues. The subtitles are completed from the diary text (Diary-PL.txt): "I am performing. In the evening we pool money for three liters of wine. We go to sleep at 9:30." / the Polish equivalent. The script files themselves were not changed.
+- Timing for the video's own language is aligned word by word to the audio. The other-language subtitles are timed by mapping the two scripts onto each other, so they can drift by a second or two. Check them before publishing.
+
+## Rights
+The descriptions state that all rights to the journal materials and accompanying photographs belong to Stefan's descendants (third-party archival material excepted, as credited).
+
+## Open rights items (not resolved)
+- IWM HU 106377 (used on the tears beat): Commons marks it public domain, "verify attribution". My on-screen caption "Polish soldiers and civilians" is a guess at what the photo shows.
+- Ruins photo ("A testimony of senseless Polish destruction"): Commons says public domain (US Navy museum), "verify provenance". The video credit only says Wikimedia Commons.
+- BA-10 armoured cars: Commons says public domain, author unknown. Same short credit.
+- NYPL "Poland in photographs": NYPL says rights could not be conclusively determined.
+- Paris-soir clipping (from the notebook, 1939 French newspaper): no rights review done.
+- Bundesarchiv Bild 183-1987-1210-502: CC BY-SA 3.0 de. The credit with the licence name is shown on screen; add the licence link if you want to be strict.
+- Footage: War Department Film Bulletin No. 48, via USHMM. Government work, but USHMM's own terms were not checked.
+- Music: all marked public domain or CC0. Several PD marks on the 78s are uploader marks, not rights-holder statements, and YouTube Content ID can still flag old recordings.
+- Polish captions and the Polish title card are my own translations.
+- Select YouTube's altered/synthetic-content disclosure when uploading.

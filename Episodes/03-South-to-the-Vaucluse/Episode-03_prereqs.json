@@ -1,0 +1,163 @@
+{
+ "episode": 3,
+ "title": "South to the Vaucluse",
+ "generated": "2026-12-08",
+ "ready_for_voice": false,
+ "ready_for_video": false,
+ "open_voice": [
+  "flags",
+  "text_gate",
+  "respell"
+ ],
+ "open_questions": 2,
+ "open_confirmations": 1,
+ "global_events": [
+  {
+   "role": "INTRO #1",
+   "event": "Soviet breakthrough of Mannerheim Line (captured fortifications)",
+   "date": "1940-02-11"
+  },
+  {
+   "role": "OUTRO #1",
+   "event": "Winter War ends; Soviets enter Vyborg; Moscow Peace",
+   "date": "1940-03-13"
+  }
+ ],
+ "items": [
+  {
+   "id": "scope",
+   "label": "Scope and boundaries set (partition.json)",
+   "state": "done",
+   "auto": true,
+   "blocks": "voice",
+   "note": "30 Jan – 23 Mar, pages 2-15 → 2-26",
+   "lesson": ""
+  },
+  {
+   "id": "script_cut",
+   "label": "Scripts (EN/PL) start and end at the partition's first and last entry",
+   "state": "done",
+   "auto": true,
+   "blocks": "voice",
+   "note": "script 30 Jan – 23 Mar",
+   "lesson": ""
+  },
+  {
+   "id": "boundary",
+   "label": "Previous episode's last entry precedes this episode's first entry",
+   "state": "done",
+   "auto": true,
+   "blocks": "voice",
+   "note": "Ep2 ends 29 Jan; this starts 30 Jan",
+   "lesson": ""
+  },
+  {
+   "id": "title",
+   "label": "Title confirmed (not a working title)",
+   "state": "done",
+   "auto": true,
+   "blocks": "release",
+   "note": "South to the Vaucluse",
+   "lesson": ""
+  },
+  {
+   "id": "jobs",
+   "label": "Spoken-text jobs generated (EN and PL)",
+   "state": "done",
+   "auto": true,
+   "blocks": "voice",
+   "note": "",
+   "lesson": ""
+  },
+  {
+   "id": "text_flow",
+   "label": "Text-only flow files generated (EN and PL)",
+   "state": "done",
+   "auto": true,
+   "blocks": "voice",
+   "note": "",
+   "lesson": ""
+  },
+  {
+   "id": "flags",
+   "label": "All flow-file questions (Q:) answered in the JIM cell",
+   "state": "open",
+   "auto": true,
+   "blocks": "voice",
+   "note": "2 open question(s) (Q:) on e03en012, e03en014; 1 confirmation(s) (C:, default yes)",
+   "lesson": ""
+  },
+  {
+   "id": "text_gate",
+   "label": "Gate 1: text flow reviewed by Jim (spoken text, dates, numbers, names)",
+   "state": "open",
+   "auto": false,
+   "blocks": "voice",
+   "note": "",
+   "lesson": ""
+  },
+  {
+   "id": "respell",
+   "label": "New names/places reviewed for EN respellings",
+   "state": "open",
+   "auto": false,
+   "blocks": "voice",
+   "note": "",
+   "lesson": "Ep2: names keep plain Polish spelling in EN voice; places get respellings"
+  },
+  {
+   "id": "audio_gate",
+   "label": "Gate 2: audio flow reviewed by Jim (clips played, pronunciation, pauses)",
+   "state": "open",
+   "auto": false,
+   "blocks": "video",
+   "note": "",
+   "lesson": "Ep2: 4 review rounds, most audio; review audio before any video render"
+  },
+  {
+   "id": "intro_outro",
+   "label": "Intro/outro newsreel chosen from the global events (and clip trimmed)",
+   "state": "open",
+   "auto": false,
+   "blocks": "video",
+   "note": "",
+   "lesson": ""
+  },
+  {
+   "id": "rights",
+   "label": "Rights Register entries for intro/outro audio, images and clippings",
+   "state": "open",
+   "auto": false,
+   "blocks": "video",
+   "note": "",
+   "lesson": ""
+  },
+  {
+   "id": "photos",
+   "label": "Photo/image cues listed (Episode-NN_photos.json) or confirmed none",
+   "state": "open",
+   "auto": false,
+   "blocks": "video",
+   "note": "",
+   "lesson": "Ep2: cue indices differ per language; check each cue against caption text"
+  },
+  {
+   "id": "journal_pages",
+   "label": "Journal page half-pages and scroll alignment checked (pages_pl.json vs audio)",
+   "state": "open",
+   "auto": false,
+   "blocks": "release",
+   "note": "",
+   "lesson": "Ep2: page flips drifted after audio edits; remap after every audio change"
+  },
+  {
+   "id": "release_gate",
+   "label": "Gate 3: video candidate reviewed (image choices, page/audio alignment)",
+   "state": "open",
+   "auto": false,
+   "blocks": "release",
+   "note": "",
+   "lesson": ""
+  }
+ ]
+}
